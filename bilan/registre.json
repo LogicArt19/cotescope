@@ -18123,13 +18123,101 @@
    "p": 0.2333,
    "start": "2026-12-05T17:30:00+00:00",
    "hash": "d47e0460bf44c6b706503e14859a2e5a9df72608873cb09c69df082e3b536d25"
+  },
+  {
+   "n": 1496,
+   "uid": "d3d47b94324eb7cde85bd93993437d1c|x|o4.5",
+   "recorded": "2026-11-29T10:39:22+00:00",
+   "match": "Udinese - Fiorentina",
+   "selection": "Plus de 4,5 buts",
+   "odds": 5.2,
+   "p": 0.2323,
+   "start": "2026-11-29T11:30:00+00:00",
+   "hash": "f25fc72682b2623d3ad642406b1e42b2a6ddf9d662188580e1d8cec1c2d0c384"
+  },
+  {
+   "n": 1497,
+   "uid": "e12585885a7f135127f276b7f1ecdf89|totals|Under|2.5",
+   "recorded": "2026-11-29T10:39:22+00:00",
+   "match": "Crystal Palace - Hull City",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.23,
+   "p": 0.4918,
+   "start": "2026-11-29T14:05:00+00:00",
+   "hash": "0c62600a84509eead8e3d0f8f85d1de686daddebd812222a6642751e5fe9ccab"
+  },
+  {
+   "n": 1498,
+   "uid": "ca8aa566e27e1d05b47e8151b2066f9a|x|u3.5",
+   "recorded": "2026-11-29T10:39:22+00:00",
+   "match": "Lyon - AS Monaco",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.35,
+   "p": 0.8046,
+   "start": "2026-11-29T19:45:00+00:00",
+   "hash": "7b0ffa09eb755ddc680206b854346d09a5481871123cf9bb77f5ca931da38d69"
+  },
+  {
+   "n": 1499,
+   "uid": "st8586552|totals|Under|2.5",
+   "recorded": "2026-11-29T10:39:22+00:00",
+   "match": "Real Sociedad - Séville",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.13,
+   "p": 0.5,
+   "start": "2026-11-29T23:00:00+00:00",
+   "hash": "0399c52e84e163ea6295d668690575b71a24178811b68db9cee576ca3f439e21"
+  },
+  {
+   "n": 1500,
+   "uid": "3876ad367184af2f8fc04a544fc894aa|h2h|Juventus",
+   "recorded": "2026-11-29T10:39:22+00:00",
+   "match": "Como - Juventus",
+   "selection": "Victoire Juventus",
+   "odds": 3.83,
+   "p": 0.2748,
+   "start": "2026-11-29T19:45:00+00:00",
+   "hash": "fbab7d3191155ab77553c4da00f06da8de2b1e9977bdb0d0b4c967afe457b783"
+  },
+  {
+   "n": 1501,
+   "uid": "e12585885a7f135127f276b7f1ecdf89|x|u3.5",
+   "recorded": "2026-11-29T10:39:22+00:00",
+   "match": "Crystal Palace - Hull City",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.47,
+   "p": 0.7125,
+   "start": "2026-11-29T14:05:00+00:00",
+   "hash": "ab394695adbe6014dc41bb79ba3a518409b07d33ad3f5769c2e5757364d1b3b9"
+  },
+  {
+   "n": 1502,
+   "uid": "69fc06d019491be2aa1bf69b8f8041e3|x|bttsY",
+   "recorded": "2026-11-29T10:39:22+00:00",
+   "match": "Deportivo La Coruña - Barcelona",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.56,
+   "p": 0.6597,
+   "start": "2026-11-29T15:15:00+00:00",
+   "hash": "f4dd98fa77b5544fb33634a915480ae2e73e1fec070553eaf7635bfc3c5efa68"
+  },
+  {
+   "n": 1503,
+   "uid": "st8532513|x|dc1N",
+   "recorded": "2026-11-29T10:39:22+00:00",
+   "match": "ESTAC Troyes - Lyon",
+   "selection": "ESTAC Troyes ou nul (1N)",
+   "odds": 1.76,
+   "p": 0.5796,
+   "start": "2026-12-06T15:00:00+00:00",
+   "hash": "f1abac3be0a4c50ee59b8a2abe7afdbfa9956985fe0721f2bb09bdd44284bdad"
   }
  ],
  "summary": {
-  "updated": "2026-11-29T02:21:02+00:00",
+  "updated": "2026-11-29T10:39:22+00:00",
   "n": 826,
   "wins": 342,
   "roi": -0.0386,
-  "pending": 656
+  "pending": 664
  }
 }
