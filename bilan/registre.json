@@ -20102,13 +20102,222 @@
    "p": 0.5864,
    "start": "2026-12-13T15:15:00+00:00",
    "hash": "85a35d47f0389c0bb254759b54b783d8049de79f386ef3b7642ea866e6859d5d"
+  },
+  {
+   "n": 1649,
+   "uid": "st8742115|h2h|Milwaukee Bucks",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Milwaukee Bucks - San Antonio Spurs",
+   "selection": "Victoire Milwaukee Bucks",
+   "odds": 6.0,
+   "p": 0.3213,
+   "start": "2026-12-01T01:00:00+00:00",
+   "hash": "d9265785916058eb55f6ab16e27cd27d82d144b41bf14e842bb19080f4ab8810"
+  },
+  {
+   "n": 1650,
+   "uid": "st8741823|h2h|Brooklyn Nets",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Brooklyn Nets - Oklahoma City Thunder",
+   "selection": "Victoire Brooklyn Nets",
+   "odds": 3.5,
+   "p": 0.4681,
+   "start": "2026-12-01T00:30:00+00:00",
+   "hash": "c66a2e0ebe87d6badd111f8428e6b8d24ee15e3da6389f77603c7cdf216e07af"
+  },
+  {
+   "n": 1651,
+   "uid": "st8596096|h2h|Hambourg",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Hambourg - Schalke 04",
+   "selection": "Victoire Hambourg",
+   "odds": 2.28,
+   "p": 0.5559,
+   "start": "2026-12-11T22:30:00+00:00",
+   "hash": "ed33c50581d8464bfdbe43db4f9d9f6e2b2361161e822a7680929a89e8625fab"
+  },
+  {
+   "n": 1652,
+   "uid": "st8741825|h2h|Dallas Mavericks",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Dallas Mavericks - Boston Celtics",
+   "selection": "Victoire Dallas Mavericks",
+   "odds": 2.23,
+   "p": 0.5287,
+   "start": "2026-12-01T01:00:00+00:00",
+   "hash": "ce953bb079e7aeecf35de7d5d012d7a2ea7f72a8e8c6996b993d5b1778ec5f40"
+  },
+  {
+   "n": 1653,
+   "uid": "st8742116|h2h|Sacramento Kings",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Sacramento Kings - New Orleans Pelicans",
+   "selection": "Victoire Sacramento Kings",
+   "odds": 2.15,
+   "p": 0.5446,
+   "start": "2026-12-01T03:00:00+00:00",
+   "hash": "f839e9ac6a2d50a0f4729d177ac5a880810e77dd7d1ba201e0e5cf2e0552447b"
+  },
+  {
+   "n": 1654,
+   "uid": "st8787028|x|u1.5",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Jagiellonia Białystok - Crystal Palace",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.5,
+   "p": 0.2674,
+   "start": "2026-12-10T20:45:00+00:00",
+   "hash": "d49f61c727b0861d07ef83336d85d83abed64e84d7cdd4f0b7e61a412c3974b3"
+  },
+  {
+   "n": 1655,
+   "uid": "st8742114|h2h|Detroit Pistons",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Detroit Pistons - Denver Nuggets",
+   "selection": "Victoire Detroit Pistons",
+   "odds": 1.76,
+   "p": 0.6406,
+   "start": "2026-12-01T00:00:00+00:00",
+   "hash": "f44c1ee75c4962693d27789b1476bb5be3f5bf46f5a36bf0bdf696a62c715726"
+  },
+  {
+   "n": 1656,
+   "uid": "st8596087|x|u1.5",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Augsbourg - Cologne",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.3,
+   "p": 0.2674,
+   "start": "2026-12-05T17:30:00+00:00",
+   "hash": "1436dd2cc63aadf53352ee377f932344a9a30fa81a65ee056edb83c4b088c56a"
+  },
+  {
+   "n": 1657,
+   "uid": "st8787149|x|bttsN",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Trabzonspor - FK Jablonec",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.13,
+   "p": 0.5276,
+   "start": "2026-12-10T17:45:00+00:00",
+   "hash": "70e67ea33ce2049e4e65f4fd57c54784c23eaeb6af45894d2e84db6159733e27"
+  },
+  {
+   "n": 1658,
+   "uid": "st8522229|x|u1.5",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Milan AC - Parme",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.2,
+   "p": 0.2674,
+   "start": "2026-12-06T19:45:00+00:00",
+   "hash": "3dd1dce6b5c1da2e21b8b870ab06622f0b6e7e67642329885d77a6b184eb1814"
+  },
+  {
+   "n": 1659,
+   "uid": "cd4d6b19f7f06ffc538fbbb6984fb4c4|h2h|FC Schalke 04",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "FC Schalke 04 - Borussia Dortmund",
+   "selection": "Victoire FC Schalke 04",
+   "odds": 4.4,
+   "p": 0.2472,
+   "start": "2026-12-06T14:30:00+00:00",
+   "hash": "8684716a26f595b8a51a1f7d6561530a35542666a287987eff2633a7e6010d21"
+  },
+  {
+   "n": 1660,
+   "uid": "st8787147|x|bttsN",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Fribourg - Panathinaïkos",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.18,
+   "p": 0.4979,
+   "start": "2026-12-10T17:45:00+00:00",
+   "hash": "762069a15c13d2700403f3227ea4026134ecfd0b277d02cf7eececd1c11f375f"
+  },
+  {
+   "n": 1661,
+   "uid": "dc10f5ff4125d724e0fbfe7efe6d86aa|x|dc1N",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Real Sociedad - Real Madrid",
+   "selection": "Real Sociedad ou nul (1N)",
+   "odds": 2.78,
+   "p": 0.3842,
+   "start": "2026-12-02T18:00:00+00:00",
+   "hash": "9101030db1232910d9c83b048186e05eab10e4296edb2f847f380520bb9cbf6f"
+  },
+  {
+   "n": 1662,
+   "uid": "st8787151|x|bttsN",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Brighton - Monaco",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.03,
+   "p": 0.5302,
+   "start": "2026-12-10T20:00:00+00:00",
+   "hash": "5ae9cf99824cdfa8295737209d8f96f2fc3b749a89a69f8a0626cddc7ec4361d"
+  },
+  {
+   "n": 1663,
+   "uid": "st8787150|h2h|Draw",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "AGF Aarhus - Twente",
+   "selection": "Match nul",
+   "odds": 3.9,
+   "p": 0.27,
+   "start": "2026-12-10T20:00:00+00:00",
+   "hash": "e32322dd98e9d05086939c1cbc480a58cf9339804b5f62d68e7916bd4391e586"
+  },
+  {
+   "n": 1664,
+   "uid": "st8596096|h2h|Draw",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Hambourg - Schalke 04",
+   "selection": "Match nul",
+   "odds": 3.3,
+   "p": 0.316,
+   "start": "2026-12-11T22:30:00+00:00",
+   "hash": "662509040949a9242f08c1d3c38edb88d2fc5cec0a7b963f9af7865cfa97508b"
+  },
+  {
+   "n": 1665,
+   "uid": "st8596085|h2h|Draw",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Fribourg - Hoffenheim",
+   "selection": "Match nul",
+   "odds": 3.8,
+   "p": 0.2731,
+   "start": "2026-12-05T17:30:00+00:00",
+   "hash": "85bc76777808443c1fef86cbdd2ce465fd2e3f4558176821d4ac29ba4ca1c1c3"
+  },
+  {
+   "n": 1666,
+   "uid": "st8786684|h2h|Draw",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Aston Villa - PSG",
+   "selection": "Match nul",
+   "odds": 4.1,
+   "p": 0.2493,
+   "start": "2026-12-08T23:00:00+00:00",
+   "hash": "dd3c532f8ec3cd3e0830f2c42f42213d54a91aec6b738888ab5891dc838659ce"
+  },
+  {
+   "n": 1667,
+   "uid": "st8522229|x|dcN2",
+   "recorded": "2026-11-30T11:56:54+00:00",
+   "match": "Milan AC - Parme",
+   "selection": "Nul ou Parme (N2)",
+   "odds": 3.98,
+   "p": 0.2576,
+   "start": "2026-12-06T19:45:00+00:00",
+   "hash": "0f70c6df953e5ac04ddb8288a5157bcbc4ebb45f359bcdd6e82a7d6eb4544c0c"
   }
  ],
  "summary": {
-  "updated": "2026-11-30T02:08:51+00:00",
+  "updated": "2026-11-30T11:56:54+00:00",
   "n": 971,
   "wins": 391,
   "roi": -0.0651,
-  "pending": 661
+  "pending": 680
  }
 }
