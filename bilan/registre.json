@@ -12758,7 +12758,9 @@
    "odds": 2.3,
    "p": 0.4868,
    "start": "2026-12-01T20:00:00+00:00",
-   "hash": "c8747170dc552ac23b71832e5a7e855e6cdc04c0496e6274a579746cf44ea016"
+   "hash": "c8747170dc552ac23b71832e5a7e855e6cdc04c0496e6274a579746cf44ea016",
+   "status": "lost",
+   "score": "2-0"
   },
   {
    "n": 1006,
@@ -14085,7 +14087,9 @@
    "odds": 4.0,
    "p": 0.3258,
    "start": "2026-12-01T20:00:00+00:00",
-   "hash": "f216977d71204f07a52506dfbc2c0333e9b2d80138ea67201bec7864236a4df0"
+   "hash": "f216977d71204f07a52506dfbc2c0333e9b2d80138ea67201bec7864236a4df0",
+   "status": "lost",
+   "score": "2-0"
   },
   {
    "n": 1117,
@@ -14436,7 +14440,9 @@
    "odds": 1.6,
    "p": 0.7258,
    "start": "2026-12-01T20:00:00+00:00",
-   "hash": "e38b6b5c166d76d3b482f13dfcda671d0a2e29679a5e1998a3a83da08f461699"
+   "hash": "e38b6b5c166d76d3b482f13dfcda671d0a2e29679a5e1998a3a83da08f461699",
+   "status": "lost",
+   "score": "2-0"
   },
   {
    "n": 1148,
@@ -14697,7 +14703,9 @@
    "odds": 2.13,
    "p": 0.5191,
    "start": "2026-12-01T20:00:00+00:00",
-   "hash": "974d494e2da2ad8f525704441229787e258e6bdb7c68a74e94766809741ca8fa"
+   "hash": "974d494e2da2ad8f525704441229787e258e6bdb7c68a74e94766809741ca8fa",
+   "status": "won",
+   "score": "2-0"
   },
   {
    "n": 1171,
@@ -15137,7 +15145,9 @@
    "odds": 1.51,
    "p": 0.7028,
    "start": "2026-12-01T20:00:00+00:00",
-   "hash": "d4ad004711855e5d5b511bad9d339112c596e7875fe980c82d608381acf06fe9"
+   "hash": "d4ad004711855e5d5b511bad9d339112c596e7875fe980c82d608381acf06fe9",
+   "status": "lost",
+   "score": "2-0"
   },
   {
    "n": 1209,
@@ -20040,7 +20050,9 @@
    "odds": 1.56,
    "p": 0.6609,
    "start": "2026-12-01T20:00:00+00:00",
-   "hash": "0958017f549d7bc2ea1c3d3ba3527b02c46e7ed06cf1c2c6d7adc7a71e7dbaa5"
+   "hash": "0958017f549d7bc2ea1c3d3ba3527b02c46e7ed06cf1c2c6d7adc7a71e7dbaa5",
+   "status": "won",
+   "score": "2-0"
   },
   {
    "n": 1640,
@@ -22516,13 +22528,233 @@
    "p": 0.5127,
    "start": "2026-12-13T20:00:00+00:00",
    "hash": "517dfaca90522ffa39283fba1b5c7fb96014cebed8d4662c9b2a37596d051c22"
+  },
+  {
+   "n": 1865,
+   "uid": "st8742129|h2h|Milwaukee Bucks",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Milwaukee Bucks - New York Knicks",
+   "selection": "Victoire Milwaukee Bucks",
+   "odds": 3.37,
+   "p": 0.5064,
+   "start": "2026-12-03T03:00:00+00:00",
+   "hash": "442f61d9d8b9db258897bea7a964a2e1ebd3a52ac35de476cbd145c047fe257d"
+  },
+  {
+   "n": 1866,
+   "uid": "st8742130|h2h|New Orleans Pelicans",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "New Orleans Pelicans - Los Angeles Lakers",
+   "selection": "Victoire New Orleans Pelicans",
+   "odds": 3.85,
+   "p": 0.4239,
+   "start": "2026-12-03T03:00:00+00:00",
+   "hash": "0db80a085168a1645a2ec55f529924e34a7587d0f644fa18f8a5d04f5f9d19d0"
+  },
+  {
+   "n": 1867,
+   "uid": "st8742131|h2h|Brooklyn Nets",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Oklahoma City Thunder - Brooklyn Nets",
+   "selection": "Victoire Brooklyn Nets",
+   "odds": 5.1,
+   "p": 0.3185,
+   "start": "2026-12-03T03:00:00+00:00",
+   "hash": "b1f576334eb5a28c2604ae8eb22ec203ae3e7dc4089565a43a7a6995228811c5"
+  },
+  {
+   "n": 1868,
+   "uid": "st8742137|h2h|Toronto Raptors",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "San Antonio Spurs - Toronto Raptors",
+   "selection": "Victoire Toronto Raptors",
+   "odds": 5.5,
+   "p": 0.2769,
+   "start": "2026-12-03T03:00:00+00:00",
+   "hash": "6008c90cd3e9650dee2c9aba59d0d9231853c8562d03d96145e216c879be8caa"
+  },
+  {
+   "n": 1869,
+   "uid": "st8742127|h2h|Charlotte Hornets",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Boston Celtics - Charlotte Hornets",
+   "selection": "Victoire Charlotte Hornets",
+   "odds": 5.35,
+   "p": 0.2769,
+   "start": "2026-12-03T02:30:00+00:00",
+   "hash": "57b943c36a54ecfcf802f86c2eb6f49312a77ff9b685af20824854d80611405e"
+  },
+  {
+   "n": 1870,
+   "uid": "st8742125|h2h|Memphis Grizzlies",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Detroit Pistons - Memphis Grizzlies",
+   "selection": "Victoire Memphis Grizzlies",
+   "odds": 2.97,
+   "p": 0.4809,
+   "start": "2026-12-03T02:00:00+00:00",
+   "hash": "e3e837a74581d443b72213c1cd70e6eb377c02d6724308be9e9cd66d15eaf6e3"
+  },
+  {
+   "n": 1871,
+   "uid": "0c1ccc010b185ada698661a21316696c|totals|Under|2.5",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Tottenham Hotspur - Fulham",
+   "selection": "Moins de 2,5 buts",
+   "odds": 1.94,
+   "p": 0.7108,
+   "start": "2026-12-03T20:00:00+00:00",
+   "hash": "58139797e3e75f207df1e4e99c726fb01eff725f8a3e89495c2c6c47969343b2"
+  },
+  {
+   "n": 1872,
+   "uid": "a0779dbc294bff027431b9ab20c1ef45|x|o4.5",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Málaga - Barcelona",
+   "selection": "Plus de 4,5 buts",
+   "odds": 2.0,
+   "p": 0.6013,
+   "start": "2026-12-12T17:30:00+00:00",
+   "hash": "756791f2a3ed1cdf5b775ee600027776be1971037a0dfecf5c6b48534775fb5f"
+  },
+  {
+   "n": 1873,
+   "uid": "52a005e23716872fc40b6471bdfcc80f|x|u3.5",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Real Betis - Real Racing Club de Santander",
+   "selection": "Moins de 3,5 buts",
+   "odds": 2.03,
+   "p": 0.5723,
+   "start": "2026-12-12T20:00:00+00:00",
+   "hash": "c8b1e67d56935d905bb23d26a183d95488b78a378e293fb931a6f9bb55e8b4b8"
+  },
+  {
+   "n": 1874,
+   "uid": "a0779dbc294bff027431b9ab20c1ef45|x|o3.5",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Málaga - Barcelona",
+   "selection": "Plus de 3,5 buts",
+   "odds": 1.45,
+   "p": 0.7667,
+   "start": "2026-12-12T17:30:00+00:00",
+   "hash": "928d9f63043df44943a92cde002858bd68cdf498230abc78a4236acc3ee4f9c6"
+  },
+  {
+   "n": 1875,
+   "uid": "st8742128|h2h|Orlando Magic",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Dallas Mavericks - Orlando Magic",
+   "selection": "Victoire Orlando Magic",
+   "odds": 2.0,
+   "p": 0.5541,
+   "start": "2026-12-03T03:00:00+00:00",
+   "hash": "10fc1b03342193085577fbb8ebfbac564c3865445eb622eff3c7295f464a6116"
+  },
+  {
+   "n": 1876,
+   "uid": "b8a455b28ca30fd95640228161c7c5c5|x|bttsY",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Barcelona - Atlético Madrid",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.51,
+   "p": 0.7262,
+   "start": "2026-12-02T20:30:00+00:00",
+   "hash": "8597e39fd07e0a3939d327302e7bf46201d0fed7955c7d89a5ab18bde26f6415"
+  },
+  {
+   "n": 1877,
+   "uid": "52a005e23716872fc40b6471bdfcc80f|totals|Under|2.5",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Real Betis - Real Racing Club de Santander",
+   "selection": "Moins de 2,5 buts",
+   "odds": 3.0,
+   "p": 0.3522,
+   "start": "2026-12-12T20:00:00+00:00",
+   "hash": "6ef3d66fb6840aae3f9b970bf74e2282beb191f6a077eb0e0d9530dc9a20ee6d"
+  },
+  {
+   "n": 1878,
+   "uid": "b8a455b28ca30fd95640228161c7c5c5|x|o4.5",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Barcelona - Atlético Madrid",
+   "selection": "Plus de 4,5 buts",
+   "odds": 2.9,
+   "p": 0.364,
+   "start": "2026-12-02T20:30:00+00:00",
+   "hash": "24551ef20ac274ecfbe35ef1d7563f70d3a5b02948f8f72a094f664ea8948779"
+  },
+  {
+   "n": 1879,
+   "uid": "b98705db1a69c7166527803c3fb333fb|x|bttsN",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Villarreal - Rayo Vallecano",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.13,
+   "p": 0.4899,
+   "start": "2026-12-12T15:15:00+00:00",
+   "hash": "cb4e4cee0164260f48cf0a601294791bd7b0fab8d3e06b20ae252f0996ca04ef"
+  },
+  {
+   "n": 1880,
+   "uid": "a58eaac8980a07528ed33f8cca1c581b|x|o3.5",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Inter Milan - Torino",
+   "selection": "Plus de 3,5 buts",
+   "odds": 1.94,
+   "p": 0.5355,
+   "start": "2026-12-13T14:00:00+00:00",
+   "hash": "eb0b34f3cb68eafddd5f5f6d24a21dfa7e18d062a0fb87b92673db88d1fe34e5"
+  },
+  {
+   "n": 1881,
+   "uid": "52a005e23716872fc40b6471bdfcc80f|x|u4.5",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Real Betis - Real Racing Club de Santander",
+   "selection": "Moins de 4,5 buts",
+   "odds": 1.37,
+   "p": 0.7559,
+   "start": "2026-12-12T20:00:00+00:00",
+   "hash": "a43c656d12202b41f164367bd98338a9039c19ec4bdfdfb4e529fa61fde74797"
+  },
+  {
+   "n": 1882,
+   "uid": "a58eaac8980a07528ed33f8cca1c581b|x|bttsY",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Inter Milan - Torino",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.69,
+   "p": 0.6086,
+   "start": "2026-12-13T14:00:00+00:00",
+   "hash": "9bb3fdfef98fd162f0efaccb8c418008fe0ce8b2a188b1961abf5d5518b1da95"
+  },
+  {
+   "n": 1883,
+   "uid": "b8a455b28ca30fd95640228161c7c5c5|x|o3.5",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Barcelona - Atlético Madrid",
+   "selection": "Plus de 3,5 buts",
+   "odds": 1.84,
+   "p": 0.5593,
+   "start": "2026-12-02T20:30:00+00:00",
+   "hash": "865b46c08919229dd81ea9e635e4441d48b31069a234ce86782cf50e7a24f164"
+  },
+  {
+   "n": 1884,
+   "uid": "24d5861f7f820bd4e070deaaa063fac9|x|dcN2",
+   "recorded": "2026-12-02T16:27:39+00:00",
+   "match": "Atlético Madrid - Real Betis",
+   "selection": "Nul ou Real Betis (N2)",
+   "odds": 2.19,
+   "p": 0.4662,
+   "start": "2026-12-06T20:00:00+00:00",
+   "hash": "2ade243f84ffa5b398075fb977f5e214551c784037369c82f77f8d9e81f5938c"
   }
  ],
  "summary": {
-  "updated": "2026-12-01T19:44:53+00:00",
-  "n": 989,
-  "wins": 398,
-  "roi": -0.0701,
-  "pending": 858
+  "updated": "2026-12-02T16:27:39+00:00",
+  "n": 995,
+  "wins": 400,
+  "roi": -0.072,
+  "pending": 872
  }
 }
