@@ -11698,7 +11698,9 @@
    "odds": 3.45,
    "p": 0.3308,
    "start": "2026-12-03T23:00:00+00:00",
-   "hash": "6baaf85bb477549b839340d8f046939d827ad0d7934db568f6830a8aa80d532a"
+   "hash": "6baaf85bb477549b839340d8f046939d827ad0d7934db568f6830a8aa80d532a",
+   "status": "won",
+   "score": "1-1"
   },
   {
    "n": 916,
@@ -11928,7 +11930,9 @@
    "odds": 1.9,
    "p": 0.6553,
    "start": "2026-12-03T20:00:00+00:00",
-   "hash": "d6eb3a798318acf5c967480beb4977dcdb0d220d0273ebb31e3a0aabf4ea8609"
+   "hash": "d6eb3a798318acf5c967480beb4977dcdb0d220d0273ebb31e3a0aabf4ea8609",
+   "status": "lost",
+   "score": "1-1"
   },
   {
    "n": 934,
@@ -12004,7 +12008,9 @@
    "odds": 3.45,
    "p": 0.3307,
    "start": "2026-12-03T20:00:00+00:00",
-   "hash": "a5840b7bd1f4c86b1c5d693aff372534754767511f4cf0bf06093d31504a2a0f"
+   "hash": "a5840b7bd1f4c86b1c5d693aff372534754767511f4cf0bf06093d31504a2a0f",
+   "status": "won",
+   "score": "1-1"
   },
   {
    "n": 940,
@@ -14406,7 +14412,9 @@
    "odds": 1.31,
    "p": 0.905,
    "start": "2026-12-03T20:00:00+00:00",
-   "hash": "b7714bf4e02a4043b407fcab63ac73f4a77ad3ff567ed1767be946764bf5a93d"
+   "hash": "b7714bf4e02a4043b407fcab63ac73f4a77ad3ff567ed1767be946764bf5a93d",
+   "status": "won",
+   "score": "1-1"
   },
   {
    "n": 1138,
@@ -20509,7 +20517,9 @@
    "odds": 3.45,
    "p": 0.4435,
    "start": "2026-12-03T20:00:00+00:00",
-   "hash": "6065d1c85d58bfac2e8bd6c6fa5a3f3c38c24ee02bc223b8eb388adfd3954c16"
+   "hash": "6065d1c85d58bfac2e8bd6c6fa5a3f3c38c24ee02bc223b8eb388adfd3954c16",
+   "status": "lost",
+   "score": "1-1"
   },
   {
    "n": 1671,
@@ -22726,7 +22736,9 @@
    "odds": 1.94,
    "p": 0.7108,
    "start": "2026-12-03T20:00:00+00:00",
-   "hash": "58139797e3e75f207df1e4e99c726fb01eff725f8a3e89495c2c6c47969343b2"
+   "hash": "58139797e3e75f207df1e4e99c726fb01eff725f8a3e89495c2c6c47969343b2",
+   "status": "won",
+   "score": "1-1"
   },
   {
    "n": 1872,
@@ -24163,13 +24175,101 @@
    "p": 0.5025,
    "start": "2026-12-10T17:45:00+00:00",
    "hash": "a2952a63fd9309332704ebb5ae0b26d269dfdaae3ab80826cbea58093ef7029c"
+  },
+  {
+   "n": 2002,
+   "uid": "547d4be26857a5298eebdcb3e90b2ffa|x|o3.5",
+   "recorded": "2026-12-04T10:03:43+00:00",
+   "match": "Crystal Palace - Manchester United",
+   "selection": "Plus de 3,5 buts",
+   "odds": 2.42,
+   "p": 0.5218,
+   "start": "2026-12-13T19:00:00+00:00",
+   "hash": "cb5e714be70f094fe22023358e66394631cab0280bdf0d18c242ecf2b8e4d4b5"
+  },
+  {
+   "n": 2003,
+   "uid": "547d4be26857a5298eebdcb3e90b2ffa|totals|Over|2.5",
+   "recorded": "2026-12-04T10:03:43+00:00",
+   "match": "Crystal Palace - Manchester United",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.51,
+   "p": 0.7274,
+   "start": "2026-12-13T19:00:00+00:00",
+   "hash": "76292d85d72eff4ca1c8f0dd3c4526e1306022f73a73b48133af876fb671f623"
+  },
+  {
+   "n": 2004,
+   "uid": "0664eb46841c1e73a465bfca504b9b54|x|dcN2",
+   "recorded": "2026-12-04T10:03:43+00:00",
+   "match": "Lille - Auxerre",
+   "selection": "Nul ou Auxerre (N2)",
+   "odds": 2.44,
+   "p": 0.4483,
+   "start": "2026-12-05T16:15:00+00:00",
+   "hash": "a83938e8c944901d333363f4c95538645824a4532adbb551a45b7cd10b33fa20"
+  },
+  {
+   "n": 2005,
+   "uid": "df7807df6be2c01cc46b590122c1cd7c|x|o3.5",
+   "recorded": "2026-12-04T10:03:43+00:00",
+   "match": "Coventry City - Aston Villa",
+   "selection": "Plus de 3,5 buts",
+   "odds": 2.42,
+   "p": 0.4378,
+   "start": "2026-12-13T16:30:00+00:00",
+   "hash": "aabb35266aec84e2a0c429c88ecd3b02e423d0bf8fb288bdbd5f94a8a796eaaa"
+  },
+  {
+   "n": 2006,
+   "uid": "st8787153|h2h|Draw",
+   "recorded": "2026-12-04T10:03:43+00:00",
+   "match": "Heart of Midlothian - FK Borac Banja Luka",
+   "selection": "Match nul",
+   "odds": 3.9,
+   "p": 0.27,
+   "start": "2026-12-10T20:00:00+00:00",
+   "hash": "7b729b51041bb233826301d6c92fe48030a9387eef058718096f0241111f0bc5"
+  },
+  {
+   "n": 2007,
+   "uid": "st8786696|h2h|Draw",
+   "recorded": "2026-12-04T10:03:43+00:00",
+   "match": "Lens - Bodo/Glimt",
+   "selection": "Match nul",
+   "odds": 3.9,
+   "p": 0.27,
+   "start": "2026-12-09T23:00:00+00:00",
+   "hash": "731579940a9f872b6fd27d973a6f5314130f14d2327bd2bf9d8ebc9feab62b3c"
+  },
+  {
+   "n": 2008,
+   "uid": "547d4be26857a5298eebdcb3e90b2ffa|x|bttsY",
+   "recorded": "2026-12-04T10:03:43+00:00",
+   "match": "Crystal Palace - Manchester United",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.47,
+   "p": 0.7073,
+   "start": "2026-12-13T19:00:00+00:00",
+   "hash": "18db624231aa66ace2b1a0b1efe50820d4fa41341827bd5f75ba1e22a64b2b5c"
+  },
+  {
+   "n": 2009,
+   "uid": "dfaf905afe62b3d0dbfe1757da362f21|h2h|Draw",
+   "recorded": "2026-12-04T10:03:43+00:00",
+   "match": "Nottingham Forest - Brighton and Hove Albion",
+   "selection": "Match nul",
+   "odds": 3.35,
+   "p": 0.3068,
+   "start": "2026-12-05T17:30:00+00:00",
+   "hash": "e027676555967c4feaa452b4db10d20b4620083246953a1dac1f687e178c5a03"
   }
  ],
  "summary": {
-  "updated": "2026-12-03T18:31:22+00:00",
-  "n": 1056,
-  "wins": 428,
-  "roi": -0.0739,
-  "pending": 925
+  "updated": "2026-12-04T10:03:43+00:00",
+  "n": 1062,
+  "wins": 432,
+  "roi": -0.0696,
+  "pending": 927
  }
 }
