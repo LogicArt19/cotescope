@@ -24263,13 +24263,68 @@
    "p": 0.3068,
    "start": "2026-12-05T17:30:00+00:00",
    "hash": "e027676555967c4feaa452b4db10d20b4620083246953a1dac1f687e178c5a03"
+  },
+  {
+   "n": 2010,
+   "uid": "3687b7421ae896a7d4f204ac3a424207|x|dc1N",
+   "recorded": "2026-12-04T19:20:30+00:00",
+   "match": "Hull City - Tottenham Hotspur",
+   "selection": "Hull City ou nul (1N)",
+   "odds": 2.04,
+   "p": 0.6761,
+   "start": "2026-12-14T20:00:00+00:00",
+   "hash": "e10d08121995650003b76294413da8e8337fb9eec1c278f913e1c3b356e80454"
+  },
+  {
+   "n": 2011,
+   "uid": "d8cb57580af2597eaa8fff65dce6c22f|x|dnb2",
+   "recorded": "2026-12-04T19:20:30+00:00",
+   "match": "Borussia Dortmund - Augsburg",
+   "selection": "Augsburg (remboursé si nul)",
+   "odds": 4.15,
+   "p": 0.3047,
+   "start": "2026-12-12T14:30:00+00:00",
+   "hash": "d509661436616e3934fae875ccc5ae158a20429be54a50551cb6900a0e951c26"
+  },
+  {
+   "n": 2012,
+   "uid": "47bfe91f9fbf172b58a05ba2416f2f32|x|bttsY",
+   "recorded": "2026-12-04T19:20:30+00:00",
+   "match": "Elche CF - Sevilla",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.74,
+   "p": 0.6117,
+   "start": "2026-12-11T20:00:00+00:00",
+   "hash": "e45040d5d964da242df613c2b3932aee58c2abfff3a122781c80b3ff07976820"
+  },
+  {
+   "n": 2013,
+   "uid": "7d32e6e9bbd769e7d505467971c4d7ca|x|bttsN",
+   "recorded": "2026-12-04T19:20:30+00:00",
+   "match": "Napoli - Lecce",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 1.84,
+   "p": 0.5594,
+   "start": "2026-12-05T19:45:00+00:00",
+   "hash": "59b8c295b6d1d19776b7ccb1be906a371852744ac1c8c1a6f296562aa1b09105"
+  },
+  {
+   "n": 2014,
+   "uid": "d8cb57580af2597eaa8fff65dce6c22f|x|bttsN",
+   "recorded": "2026-12-04T19:20:30+00:00",
+   "match": "Borussia Dortmund - Augsburg",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.54,
+   "p": 0.4044,
+   "start": "2026-12-12T14:30:00+00:00",
+   "hash": "da9c3090f8987c2598ff2aa52ba737630ea388b8ac018d34635ddb52acb10fae"
   }
  ],
  "summary": {
-  "updated": "2026-12-04T10:03:43+00:00",
+  "updated": "2026-12-04T19:20:30+00:00",
   "n": 1062,
   "wins": 432,
   "roi": -0.0696,
-  "pending": 927
+  "pending": 932
  }
 }
