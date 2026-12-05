@@ -24412,13 +24412,277 @@
    "p": 0.3271,
    "start": "2026-12-11T20:00:00+00:00",
    "hash": "43fdca7db49c66e2d082793a150e35d615fb8f7bb268c4f30209cd1c5c314fcc"
+  },
+  {
+   "n": 2019,
+   "uid": "st9092380|h2h|Washington Wizards",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "New York Knicks - Washington Wizards",
+   "selection": "Victoire Washington Wizards",
+   "odds": 4.95,
+   "p": 0.3099,
+   "start": "2026-12-07T02:00:00+00:00",
+   "hash": "11717467fafcf027440fe42eeeb87c6d1908ceb056c8af776870cfd5f27b9dc8"
+  },
+  {
+   "n": 2020,
+   "uid": "st8596099|h2h|SC Paderborn 07",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "SC Paderborn 07 - SpVgg 07 Elversberg",
+   "selection": "Victoire SC Paderborn 07",
+   "odds": 2.08,
+   "p": 0.6887,
+   "start": "2026-12-12T17:30:00+00:00",
+   "hash": "549ecd2e7feae056ea6536859ffde439c632470779dfc9cd8c25a0922305edad"
+  },
+  {
+   "n": 2021,
+   "uid": "st8787040|totals|Under|2.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Levski Sofia - Lillestrom SK",
+   "selection": "Moins de 2,5 buts",
+   "odds": 1.94,
+   "p": 0.68,
+   "start": "2026-12-10T23:00:00+00:00",
+   "hash": "00e2bb8c2c5b416f3b46d60155f8f395e2f2428b8c1bbf401704bfa9dcb877fe"
+  },
+  {
+   "n": 2022,
+   "uid": "st9092377|h2h|Phoenix Suns",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Houston Rockets - Phoenix Suns",
+   "selection": "Victoire Phoenix Suns",
+   "odds": 3.97,
+   "p": 0.3128,
+   "start": "2026-12-06T20:30:00+00:00",
+   "hash": "b84f76bbc9baa32b4bed26e91c17cd0467ca0d71cfc2da75933152fa2e78d98e"
+  },
+  {
+   "n": 2023,
+   "uid": "st8586557|x|u1.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Barcelone - Celta Vigo",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.75,
+   "p": 0.2674,
+   "start": "2026-12-05T23:00:00+00:00",
+   "hash": "3f77b7ce1dad0c389ace44531bd747be51bb76c9304657f60abe1fcbeaa22a66"
+  },
+  {
+   "n": 2024,
+   "uid": "st8596083|x|u1.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Leipzig - Mayence",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.75,
+   "p": 0.2674,
+   "start": "2026-12-05T17:30:00+00:00",
+   "hash": "bf137b41df18c7baad54f0b21e6b3e59017ba92d1d4b8d14aca1ff27058b3a58"
+  },
+  {
+   "n": 2025,
+   "uid": "st8586557|x|u3.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Barcelone - Celta Vigo",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.72,
+   "p": 0.736,
+   "start": "2026-12-05T23:00:00+00:00",
+   "hash": "072a0dee24ad606be33d573b39a3b5979fe3fbcd2b2088f7576f691fcf2f9caf"
+  },
+  {
+   "n": 2026,
+   "uid": "st8787155|x|u1.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Saint-Trond - Ajax",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.7,
+   "p": 0.2674,
+   "start": "2026-12-10T20:00:00+00:00",
+   "hash": "d9cb870d8ed7be4359e9f84b0295db6662182a61ec55603829bad933aa71a4f0"
+  },
+  {
+   "n": 2027,
+   "uid": "st8787032|totals|Under|2.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Rennes - Dinamo Zagreb",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.13,
+   "p": 0.56,
+   "start": "2026-12-10T20:45:00+00:00",
+   "hash": "953624cb21e815cdc283bfe45e689245bda8724eecc84188504652d1a840e4d0"
+  },
+  {
+   "n": 2028,
+   "uid": "st8787148|totals|Under|2.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "SK Brann - Sporting Braga",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.03,
+   "p": 0.56,
+   "start": "2026-12-10T17:45:00+00:00",
+   "hash": "aa54e8ab94339394001d074dfe36a55369c71cc4f78af4a069102b5df4e77b75"
+  },
+  {
+   "n": 2029,
+   "uid": "378d4432ce400c83859123281c1189de|h2h|Villarreal",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Villarreal - Real Sociedad",
+   "selection": "Victoire Villarreal",
+   "odds": 1.99,
+   "p": 0.5519,
+   "start": "2026-12-05T17:30:00+00:00",
+   "hash": "ca4bc56b6f542efd5ca8c1faf1bcbf9013142f04fae2f2cf596c19697ea00f53"
+  },
+  {
+   "n": 2030,
+   "uid": "st9092379|h2h|Orlando Magic",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Cleveland Cavaliers - Orlando Magic",
+   "selection": "Victoire Orlando Magic",
+   "odds": 2.13,
+   "p": 0.5191,
+   "start": "2026-12-07T02:00:00+00:00",
+   "hash": "b4e2998303c5cf33d91e289fd91e1bffe05dadbc6726f7a5eec1717ecff931d6"
+  },
+  {
+   "n": 2031,
+   "uid": "st8787033|totals|Under|2.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Milan AC - Sunderland",
+   "selection": "Moins de 2,5 buts",
+   "odds": 1.94,
+   "p": 0.56,
+   "start": "2026-12-10T23:00:00+00:00",
+   "hash": "71bf6377ef2b9a3ab441a1f25dc0b83f02c34876eb9293ab40c0c53092a98f92"
+  },
+  {
+   "n": 2032,
+   "uid": "st8787038|totals|Under|2.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "NK Celje - Olympiakós Le Pirée",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.13,
+   "p": 0.5,
+   "start": "2026-12-10T20:45:00+00:00",
+   "hash": "1dce273b66137a5749781e5dfa58997ec9500a7961b783d1e3347f900c7ca219"
+  },
+  {
+   "n": 2033,
+   "uid": "st8787151|x|u1.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Brighton - Monaco",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.0,
+   "p": 0.2674,
+   "start": "2026-12-10T20:00:00+00:00",
+   "hash": "f5b918f55b4cd3f8f5c7aaa39a12ebf1821cbfef5730f79cea179304382e20a4"
+  },
+  {
+   "n": 2034,
+   "uid": "st8787143|x|u1.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "CF Getafe - Inter Escaldes",
+   "selection": "Moins de 1,5 buts",
+   "odds": 3.95,
+   "p": 0.2674,
+   "start": "2026-12-10T17:45:00+00:00",
+   "hash": "5be6ae8e298fca48a96551414b605ee1d8295491e8ef88bae15e3beb019ca9ba"
+  },
+  {
+   "n": 2035,
+   "uid": "0914c4bf6d6a0d17ddd946b34b4e8912|x|bttsN",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Brentford - Manchester City",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.54,
+   "p": 0.411,
+   "start": "2026-12-05T20:00:00+00:00",
+   "hash": "1dbb9c6b8c84f7bbcd69a5861304bb3a9b0c8a4d5cfa7158db77e3c5bf143861"
+  },
+  {
+   "n": 2036,
+   "uid": "86f732609723b7b8d7aceda97a57073f|h2h|Draw",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "VfB Stuttgart - Union Berlin",
+   "selection": "Match nul",
+   "odds": 5.6,
+   "p": 0.1862,
+   "start": "2026-12-12T14:30:00+00:00",
+   "hash": "f3be392df3e0dd306d7c78f834a5fa6b6c56fcc4e2d121dc4d8a82e085076193"
+  },
+  {
+   "n": 2037,
+   "uid": "st8787029|totals|Over|2.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Marseille - Celta Vigo",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.84,
+   "p": 0.56,
+   "start": "2026-12-10T20:45:00+00:00",
+   "hash": "5de754979a1016d0361078319d846628b8737178beccf76e3ce2c179051a7234"
+  },
+  {
+   "n": 2038,
+   "uid": "st8787147|totals|Over|2.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Fribourg - Panathinaïkos",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.66,
+   "p": 0.62,
+   "start": "2026-12-10T17:45:00+00:00",
+   "hash": "9a869b20748401f19e811aa05c106e8d15c20535e74990181c5e4801db7f86b5"
+  },
+  {
+   "n": 2039,
+   "uid": "st8787037|totals|Over|2.5",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Lech Poznań - Ferencvaros TC",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.66,
+   "p": 0.62,
+   "start": "2026-12-10T23:00:00+00:00",
+   "hash": "c128063d0b703f1b0d87c296228fe53ba5bad1e094d372924db94093161cd228"
+  },
+  {
+   "n": 2040,
+   "uid": "1f5686124b17d6802d5f8ed5cbbfa1b1|x|dcN2",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Levante - Alavés",
+   "selection": "Nul ou Alavés (N2)",
+   "odds": 1.42,
+   "p": 0.72,
+   "start": "2026-12-12T13:00:00+00:00",
+   "hash": "2985903ed487fb90c70179998f17b3aed6308a60a554c00fafe5022ae58f785a"
+  },
+  {
+   "n": 2041,
+   "uid": "188e30796d25595e117480df1cfb19b8|x|bttsN",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Rayo Vallecano - Levante",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.13,
+   "p": 0.4863,
+   "start": "2026-12-05T15:15:00+00:00",
+   "hash": "5107ee61af388749442aa8b5ce99f7a50612bb9ac86160b7a7ed0d6b6cfb5b40"
+  },
+  {
+   "n": 2042,
+   "uid": "st8787145|x|dc1N",
+   "recorded": "2026-12-05T10:58:50+00:00",
+   "match": "Lincoln Red Imps - FC Midtjylland",
+   "selection": "Lincoln Red Imps ou nul (1N)",
+   "odds": 3.25,
+   "p": 0.3206,
+   "start": "2026-12-10T17:45:00+00:00",
+   "hash": "8142fc3cabfc9ba31bb1905b24c0b4580a45992619da3967b99ee4a2373168d6"
   }
  ],
  "summary": {
-  "updated": "2026-12-05T02:07:22+00:00",
+  "updated": "2026-12-05T10:58:50+00:00",
   "n": 1086,
   "wins": 440,
   "roi": -0.0693,
-  "pending": 911
+  "pending": 935
  }
 }
