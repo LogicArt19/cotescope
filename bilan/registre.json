@@ -12922,7 +12922,9 @@
    "odds": 3.55,
    "p": 0.2973,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "3415c5fc1242c920dbd44938895eb731048e030c15c13753b1c154b2be55a7c1"
+   "hash": "3415c5fc1242c920dbd44938895eb731048e030c15c13753b1c154b2be55a7c1",
+   "status": "lost",
+   "score": "3-1"
   },
   {
    "n": 1012,
@@ -13182,7 +13184,9 @@
    "odds": 3.3,
    "p": 0.3327,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "f7f5819b50ca2191bb6be53b2be46cbe991029193e7a8a7f72611ff6b7387ded"
+   "hash": "f7f5819b50ca2191bb6be53b2be46cbe991029193e7a8a7f72611ff6b7387ded",
+   "status": "won",
+   "score": "0-2"
   },
   {
    "n": 1034,
@@ -13193,7 +13197,9 @@
    "odds": 5.0,
    "p": 0.2201,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "fa5b101affc7c4acb84d4a4aca2f4a324621a5cb92869b334d3b5da7f8eff64f"
+   "hash": "fa5b101affc7c4acb84d4a4aca2f4a324621a5cb92869b334d3b5da7f8eff64f",
+   "status": "lost",
+   "score": "2-1"
   },
   {
    "n": 1035,
@@ -13702,7 +13708,9 @@
    "odds": 3.9,
    "p": 0.2887,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "529ca7e888daec3428d517c8670a9342be23097bed80feceec144ddb5f3f9d78"
+   "hash": "529ca7e888daec3428d517c8670a9342be23097bed80feceec144ddb5f3f9d78",
+   "status": "lost",
+   "score": "2-0"
   },
   {
    "n": 1076,
@@ -13713,7 +13721,9 @@
    "odds": 4.3,
    "p": 0.2622,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "3e1892a6ce78f6615e5036be951df54cd5886f3e9030ccce2eecf24a851f32be"
+   "hash": "3e1892a6ce78f6615e5036be951df54cd5886f3e9030ccce2eecf24a851f32be",
+   "status": "lost",
+   "score": "1-3"
   },
   {
    "n": 1077,
@@ -13737,7 +13747,9 @@
    "odds": 1.96,
    "p": 0.5618,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "34ef1c6bed798dc17a9f30a30d558fee77b73ed9db0bceabc2649e33ab6ed2ed"
+   "hash": "34ef1c6bed798dc17a9f30a30d558fee77b73ed9db0bceabc2649e33ab6ed2ed",
+   "status": "lost",
+   "score": "1-1"
   },
   {
    "n": 1079,
@@ -13800,7 +13812,9 @@
    "odds": 3.78,
    "p": 0.2887,
    "start": "2026-12-05T20:30:00+00:00",
-   "hash": "753418decbf8394dd199d9059d94f49711370090083093297fd92b1d871aa16a"
+   "hash": "753418decbf8394dd199d9059d94f49711370090083093297fd92b1d871aa16a",
+   "status": "lost",
+   "score": "2-1"
   },
   {
    "n": 1084,
@@ -14139,7 +14153,9 @@
    "odds": 4.13,
    "p": 0.3274,
    "start": "2026-12-05T20:00:00+00:00",
-   "hash": "a09ee879a1fdd87eb73ff72559ab95775785416e40d17b1999c1036465099fc1"
+   "hash": "a09ee879a1fdd87eb73ff72559ab95775785416e40d17b1999c1036465099fc1",
+   "status": "lost",
+   "score": "4-1"
   },
   {
    "n": 1111,
@@ -14198,7 +14214,9 @@
    "odds": 4.8,
    "p": 0.2705,
    "start": "2026-12-05T22:45:00+00:00",
-   "hash": "319aa7cd8da667dd54dcf9fee1685da996a8353b20c6ea9abfa0eafc821c459e"
+   "hash": "319aa7cd8da667dd54dcf9fee1685da996a8353b20c6ea9abfa0eafc821c459e",
+   "status": "lost",
+   "score": "0-1"
   },
   {
    "n": 1116,
@@ -14318,7 +14336,9 @@
    "odds": 2.3,
    "p": 0.5443,
    "start": "2026-12-05T20:00:00+00:00",
-   "hash": "a48dc4080aa4d7a8f7613bde84780afb89a00213bdeb4af40b504f2ab4254845"
+   "hash": "a48dc4080aa4d7a8f7613bde84780afb89a00213bdeb4af40b504f2ab4254845",
+   "status": "lost",
+   "score": "4-1"
   },
   {
    "n": 1126,
@@ -14342,7 +14362,9 @@
    "odds": 1.74,
    "p": 0.736,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "3a9287ccf8c54f2f3fda32982cf892ed2b39adff1ed9bcbef7603aaa03622573"
+   "hash": "3a9287ccf8c54f2f3fda32982cf892ed2b39adff1ed9bcbef7603aaa03622573",
+   "status": "lost",
+   "score": "1-3"
   },
   {
    "n": 1128,
@@ -14353,7 +14375,9 @@
    "odds": 1.74,
    "p": 0.736,
    "start": "2026-12-05T20:30:00+00:00",
-   "hash": "403d71275aae1d9c042258f8400ee8677ef011d5984176514c11750c0760be99"
+   "hash": "403d71275aae1d9c042258f8400ee8677ef011d5984176514c11750c0760be99",
+   "status": "won",
+   "score": "2-1"
   },
   {
    "n": 1129,
@@ -14364,7 +14388,9 @@
    "odds": 2.67,
    "p": 0.4779,
    "start": "2026-12-05T20:30:00+00:00",
-   "hash": "6574173a71db04e31ee2c9c2406b9a64c83f3086105a93b0ad79f964ae67e7eb"
+   "hash": "6574173a71db04e31ee2c9c2406b9a64c83f3086105a93b0ad79f964ae67e7eb",
+   "status": "lost",
+   "score": "2-1"
   },
   {
    "n": 1130,
@@ -14375,7 +14401,9 @@
    "odds": 1.78,
    "p": 0.7153,
    "start": "2026-12-05T23:00:00+00:00",
-   "hash": "53c84ab284aed514504e1a80b5841c8f4117b7b33f7aec583c7e73547d5a3056"
+   "hash": "53c84ab284aed514504e1a80b5841c8f4117b7b33f7aec583c7e73547d5a3056",
+   "status": "lost",
+   "score": "4-1"
   },
   {
    "n": 1131,
@@ -14399,7 +14427,9 @@
    "odds": 2.67,
    "p": 0.4753,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "714cfea63c3b5bdf1a4aa0c6ce1fc7aad69693d7f62862fc96e3fed8167c0115"
+   "hash": "714cfea63c3b5bdf1a4aa0c6ce1fc7aad69693d7f62862fc96e3fed8167c0115",
+   "status": "won",
+   "score": "2-0"
   },
   {
    "n": 1133,
@@ -14508,7 +14538,9 @@
    "odds": 2.35,
    "p": 0.5213,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "cd225e0838e621dd0a6240e93eca367857c66c559629f8f868a3cfd47550ce8a"
+   "hash": "cd225e0838e621dd0a6240e93eca367857c66c559629f8f868a3cfd47550ce8a",
+   "status": "lost",
+   "score": "1-3"
   },
   {
    "n": 1142,
@@ -14519,7 +14551,9 @@
    "odds": 1.66,
    "p": 0.736,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "be373d540b0140f05d7e69cdb92c5d6fcfa743cc60c2285c3fe676384a408bbb"
+   "hash": "be373d540b0140f05d7e69cdb92c5d6fcfa743cc60c2285c3fe676384a408bbb",
+   "status": "won",
+   "score": "2-0"
   },
   {
    "n": 1143,
@@ -14543,7 +14577,9 @@
    "odds": 2.54,
    "p": 0.477,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "81bf98149e93f03ce83d824a68f1de25e184559bf47f4ca585cd515c7218ec93"
+   "hash": "81bf98149e93f03ce83d824a68f1de25e184559bf47f4ca585cd515c7218ec93",
+   "status": "lost",
+   "score": "1-1"
   },
   {
    "n": 1145,
@@ -14604,7 +14640,9 @@
    "odds": 2.3,
    "p": 0.5042,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "c5d542b534671bdcd6b5068a359839c9ac4752f8dafd411db5a57c7ac6dc88f3"
+   "hash": "c5d542b534671bdcd6b5068a359839c9ac4752f8dafd411db5a57c7ac6dc88f3",
+   "status": "lost",
+   "score": "0-1"
   },
   {
    "n": 1150,
@@ -14722,7 +14760,9 @@
    "odds": 4.4,
    "p": 0.2674,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "f1b10d9d12af9d1256fcbda5fad3fa4ecd271418b9c17c39ba623f0992809748"
+   "hash": "f1b10d9d12af9d1256fcbda5fad3fa4ecd271418b9c17c39ba623f0992809748",
+   "status": "lost",
+   "score": "1-1"
   },
   {
    "n": 1160,
@@ -14746,7 +14786,9 @@
    "odds": 1.55,
    "p": 0.7321,
    "start": "2026-12-05T20:00:00+00:00",
-   "hash": "8aa50742b006dbe67178a9fed2a896ef17e622370fe201308151df91ee460edd"
+   "hash": "8aa50742b006dbe67178a9fed2a896ef17e622370fe201308151df91ee460edd",
+   "status": "lost",
+   "score": "4-1"
   },
   {
    "n": 1162,
@@ -14781,7 +14823,9 @@
    "odds": 3.6,
    "p": 0.3113,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "ce56be87ccc30a1da84d29fcbbd7432369105f21e9daf653d3cdddd317fb978f"
+   "hash": "ce56be87ccc30a1da84d29fcbbd7432369105f21e9daf653d3cdddd317fb978f",
+   "status": "lost",
+   "score": "0-1"
   },
   {
    "n": 1165,
@@ -14803,7 +14847,9 @@
    "odds": 5.7,
    "p": 0.2033,
    "start": "2026-12-05T23:00:00+00:00",
-   "hash": "e9b2c8e484bebf036374df254e83cdd3b6efdfc6282ea2a2d2b7f61d7036a71c"
+   "hash": "e9b2c8e484bebf036374df254e83cdd3b6efdfc6282ea2a2d2b7f61d7036a71c",
+   "status": "lost",
+   "score": "4-1"
   },
   {
    "n": 1167,
@@ -14840,7 +14886,9 @@
    "odds": 2.54,
    "p": 0.438,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "9dbf00bf155d8369e1b9a1e96e3eac46edbf17954c935ac0d3e107fd5eeb989e"
+   "hash": "9dbf00bf155d8369e1b9a1e96e3eac46edbf17954c935ac0d3e107fd5eeb989e",
+   "status": "won",
+   "score": "1-2"
   },
   {
    "n": 1170,
@@ -14949,7 +14997,9 @@
    "odds": 1.55,
    "p": 0.736,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "633ad7645510c2187e9cf10cc5299d25ddb70bb28279142c3f6d6513d6900800"
+   "hash": "633ad7645510c2187e9cf10cc5299d25ddb70bb28279142c3f6d6513d6900800",
+   "status": "won",
+   "score": "1-1"
   },
   {
    "n": 1179,
@@ -14960,7 +15010,9 @@
    "odds": 1.3,
    "p": 0.8774,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "62406050b74454e50ff6c4e49943340efd72b373f1b7001d76fe71044173360d"
+   "hash": "62406050b74454e50ff6c4e49943340efd72b373f1b7001d76fe71044173360d",
+   "status": "won",
+   "score": "1-3"
   },
   {
    "n": 1180,
@@ -15158,7 +15210,9 @@
    "odds": 2.32,
    "p": 0.4679,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "e6a97d8590d0a589036f4d32f98d99ccee1946fb0452de2a0c955270a2d539ec"
+   "hash": "e6a97d8590d0a589036f4d32f98d99ccee1946fb0452de2a0c955270a2d539ec",
+   "status": "won",
+   "score": "0-2"
   },
   {
    "n": 1196,
@@ -15230,7 +15284,9 @@
    "odds": 3.15,
    "p": 0.3428,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "33894423c7ee03c82e47392a808c33bf3498125da6607dd297517518f3cbfde9"
+   "hash": "33894423c7ee03c82e47392a808c33bf3498125da6607dd297517518f3cbfde9",
+   "status": "lost",
+   "score": "2-1"
   },
   {
    "n": 1202,
@@ -15278,7 +15334,9 @@
    "odds": 2.88,
    "p": 0.374,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "710b1f762bcea0b8d2c1551186c7f576d38197e09b8acd90b2453c2302b9bd2f"
+   "hash": "710b1f762bcea0b8d2c1551186c7f576d38197e09b8acd90b2453c2302b9bd2f",
+   "status": "lost",
+   "score": "2-1"
   },
   {
    "n": 1206,
@@ -15363,7 +15421,9 @@
    "odds": 1.84,
    "p": 0.5906,
    "start": "2026-12-05T22:45:00+00:00",
-   "hash": "fe79c15309081acc0ad72ae06a44dfd31513f6879f529bf59efde52545ba3872"
+   "hash": "fe79c15309081acc0ad72ae06a44dfd31513f6879f529bf59efde52545ba3872",
+   "status": "won",
+   "score": "0-1"
   },
   {
    "n": 1213,
@@ -15596,7 +15656,9 @@
    "odds": 1.44,
    "p": 0.736,
    "start": "2026-12-05T22:45:00+00:00",
-   "hash": "d9ad37cebbda970a78e3636b0a4da9bf0f01a43afe45400e798bda5477148a7a"
+   "hash": "d9ad37cebbda970a78e3636b0a4da9bf0f01a43afe45400e798bda5477148a7a",
+   "status": "won",
+   "score": "0-1"
   },
   {
    "n": 1232,
@@ -15683,7 +15745,9 @@
    "odds": 3.95,
    "p": 0.2674,
    "start": "2026-12-05T22:45:00+00:00",
-   "hash": "9c31ecffbdffe3c778691e96a0e2a74ba1113e04d9f4e351de956f0f4cc79cb0"
+   "hash": "9c31ecffbdffe3c778691e96a0e2a74ba1113e04d9f4e351de956f0f4cc79cb0",
+   "status": "won",
+   "score": "0-1"
   },
   {
    "n": 1239,
@@ -15707,7 +15771,9 @@
    "odds": 3.15,
    "p": 0.3323,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "17043995fe05d2ccad3ab1da45233465d064f8a316b8f1b653946d75aeb997e4"
+   "hash": "17043995fe05d2ccad3ab1da45233465d064f8a316b8f1b653946d75aeb997e4",
+   "status": "lost",
+   "score": "3-1"
   },
   {
    "n": 1241,
@@ -15907,7 +15973,9 @@
    "odds": 1.74,
    "p": 0.5879,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "891457e24d3492e7b1df4c63289036151e168753db04078daf177e53e95b3681"
+   "hash": "891457e24d3492e7b1df4c63289036151e168753db04078daf177e53e95b3681",
+   "status": "won",
+   "score": "0-2"
   },
   {
    "n": 1257,
@@ -15957,7 +16025,9 @@
    "odds": 2.18,
    "p": 0.4713,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "79267e5121a7fb8669dedf645d45c22f89fd166e5723cd78fc57e62efcdabb77"
+   "hash": "79267e5121a7fb8669dedf645d45c22f89fd166e5723cd78fc57e62efcdabb77",
+   "status": "lost",
+   "score": "1-2"
   },
   {
    "n": 1261,
@@ -16177,7 +16247,9 @@
    "odds": 1.55,
    "p": 0.6975,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "89ef3b059d496c194dc6d8e4d71748193c12f999682a1ad565df0fabdff420d3"
+   "hash": "89ef3b059d496c194dc6d8e4d71748193c12f999682a1ad565df0fabdff420d3",
+   "status": "won",
+   "score": "2-1"
   },
   {
    "n": 1279,
@@ -16240,7 +16312,9 @@
    "odds": 1.46,
    "p": 0.712,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "792d8357a71eb16da4d5dabccc5132394c05b8e6a0658fef44b04a027e163792"
+   "hash": "792d8357a71eb16da4d5dabccc5132394c05b8e6a0658fef44b04a027e163792",
+   "status": "lost",
+   "score": "0-1"
   },
   {
    "n": 1284,
@@ -16251,7 +16325,9 @@
    "odds": 2.2,
    "p": 0.4754,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "e1797ed6a13463f7b4ae0576b427c9613aaddd1bfeb4a8398d3cf8334287a0d3"
+   "hash": "e1797ed6a13463f7b4ae0576b427c9613aaddd1bfeb4a8398d3cf8334287a0d3",
+   "status": "lost",
+   "score": "2-1"
   },
   {
    "n": 1285,
@@ -16275,7 +16351,9 @@
    "odds": 4.4,
    "p": 0.2354,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "19e5ef64a04844fb570c2fafbf455156d13c0a8171f867d0711b7b5e450699f9"
+   "hash": "19e5ef64a04844fb570c2fafbf455156d13c0a8171f867d0711b7b5e450699f9",
+   "status": "lost",
+   "score": "2-1"
   },
   {
    "n": 1287,
@@ -16518,7 +16596,9 @@
    "odds": 2.09,
    "p": 0.4938,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "0279be624b46a21be3a8f2815c822c7bf1f6173c679236f0930943c51a799020"
+   "hash": "0279be624b46a21be3a8f2815c822c7bf1f6173c679236f0930943c51a799020",
+   "status": "lost",
+   "score": "2-1"
   },
   {
    "n": 1306,
@@ -17726,7 +17806,9 @@
    "odds": 4.95,
    "p": 0.2072,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "57aef429f8bb3b461ebccd492974efa74b475caa4e2fd711772124328883d434"
+   "hash": "57aef429f8bb3b461ebccd492974efa74b475caa4e2fd711772124328883d434",
+   "status": "lost",
+   "score": "0-1"
   },
   {
    "n": 1412,
@@ -18650,7 +18732,9 @@
    "odds": 2.98,
    "p": 0.3564,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "aba297f87579f8ecfcd1fa54e2191670cd9e90a5aa831600618438d5ca8ef059"
+   "hash": "aba297f87579f8ecfcd1fa54e2191670cd9e90a5aa831600618438d5ca8ef059",
+   "status": "lost",
+   "score": "2-0"
   },
   {
    "n": 1494,
@@ -18661,7 +18745,9 @@
    "odds": 5.9,
    "p": 0.1801,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "e9fc91001011ef2ee0ae6bfcd70ab337582c55c1d8a930d0724a892d49f68f7f"
+   "hash": "e9fc91001011ef2ee0ae6bfcd70ab337582c55c1d8a930d0724a892d49f68f7f",
+   "status": "won",
+   "score": "0-1"
   },
   {
    "n": 1495,
@@ -18672,7 +18758,9 @@
    "odds": 4.55,
    "p": 0.2333,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "d47e0460bf44c6b706503e14859a2e5a9df72608873cb09c69df082e3b536d25"
+   "hash": "d47e0460bf44c6b706503e14859a2e5a9df72608873cb09c69df082e3b536d25",
+   "status": "won",
+   "score": "1-3"
   },
   {
    "n": 1496,
@@ -18840,7 +18928,9 @@
    "odds": 3.02,
    "p": 0.4643,
    "start": "2026-12-05T18:00:00+00:00",
-   "hash": "4ad5caee4cf8e3b7cac35f1cc161940ae0c73a1e5521c948ee7ca4645126bb69"
+   "hash": "4ad5caee4cf8e3b7cac35f1cc161940ae0c73a1e5521c948ee7ca4645126bb69",
+   "status": "won",
+   "score": "0-2"
   },
   {
    "n": 1510,
@@ -18862,7 +18952,9 @@
    "odds": 3.45,
    "p": 0.3714,
    "start": "2026-12-05T18:00:00+00:00",
-   "hash": "0dfbdff02fb564e58c99d2244da51af8b0cee7494cf39ad92e3f167d2150b2ee"
+   "hash": "0dfbdff02fb564e58c99d2244da51af8b0cee7494cf39ad92e3f167d2150b2ee",
+   "status": "lost",
+   "score": "3-1"
   },
   {
    "n": 1512,
@@ -18884,7 +18976,9 @@
    "odds": 1.54,
    "p": 0.8109,
    "start": "2026-12-05T23:00:00+00:00",
-   "hash": "ee418bc04965619f8b182ce16643f4d561fd5e8c795f408bccb0f40e9d7a10f4"
+   "hash": "ee418bc04965619f8b182ce16643f4d561fd5e8c795f408bccb0f40e9d7a10f4",
+   "status": "won",
+   "score": "1-1"
   },
   {
    "n": 1514,
@@ -18950,7 +19044,9 @@
    "odds": 2.13,
    "p": 0.546,
    "start": "2026-12-05T20:30:00+00:00",
-   "hash": "3a15e901aa0924479d4ce41fe1db892011d588ea8327c284860254a6a9d5b7e5"
+   "hash": "3a15e901aa0924479d4ce41fe1db892011d588ea8327c284860254a6a9d5b7e5",
+   "status": "won",
+   "score": "0-0"
   },
   {
    "n": 1520,
@@ -18972,7 +19068,9 @@
    "odds": 2.42,
    "p": 0.4657,
    "start": "2026-12-05T20:30:00+00:00",
-   "hash": "f31c5be46987ab22c761a277dcfdd64bbcd5953bad63b1a3b853299811c6d9e0"
+   "hash": "f31c5be46987ab22c761a277dcfdd64bbcd5953bad63b1a3b853299811c6d9e0",
+   "status": "lost",
+   "score": "0-0"
   },
   {
    "n": 1522,
@@ -18983,7 +19081,9 @@
    "odds": 3.75,
    "p": 0.3023,
    "start": "2026-12-05T18:00:00+00:00",
-   "hash": "16b1e1e2a912f20b77e019219db2c8db71f3622dd78ca0598ddf80421e954b36"
+   "hash": "16b1e1e2a912f20b77e019219db2c8db71f3622dd78ca0598ddf80421e954b36",
+   "status": "lost",
+   "score": "0-2"
   },
   {
    "n": 1523,
@@ -19051,7 +19151,9 @@
    "odds": 1.42,
    "p": 0.7728,
    "start": "2026-12-05T18:00:00+00:00",
-   "hash": "a1aaa680bcc812800524b22c064a04099bc46c3fc08c13ed54dcc16a7b347092"
+   "hash": "a1aaa680bcc812800524b22c064a04099bc46c3fc08c13ed54dcc16a7b347092",
+   "status": "won",
+   "score": "0-2"
   },
   {
    "n": 1529,
@@ -19062,7 +19164,9 @@
    "odds": 1.47,
    "p": 0.712,
    "start": "2026-12-05T18:00:00+00:00",
-   "hash": "32ec397a431140406512db80893989e9dea74b27c3b8b8869a05d5ac7883a72c"
+   "hash": "32ec397a431140406512db80893989e9dea74b27c3b8b8869a05d5ac7883a72c",
+   "status": "won",
+   "score": "3-1"
   },
   {
    "n": 1530,
@@ -19097,7 +19201,9 @@
    "odds": 2.13,
    "p": 0.4908,
    "start": "2026-12-05T18:00:00+00:00",
-   "hash": "33683345d24b028f4c4672ccbb2034d1b7082f9adf815a9fc1fa6e2372c9e706"
+   "hash": "33683345d24b028f4c4672ccbb2034d1b7082f9adf815a9fc1fa6e2372c9e706",
+   "status": "won",
+   "score": "3-3"
   },
   {
    "n": 1533,
@@ -19152,7 +19258,9 @@
    "odds": 3.1,
    "p": 0.3306,
    "start": "2026-12-05T18:00:00+00:00",
-   "hash": "5e94bc2f8d1d760219ed19666966064d9c024da938ba23c4611c909927666695"
+   "hash": "5e94bc2f8d1d760219ed19666966064d9c024da938ba23c4611c909927666695",
+   "status": "lost",
+   "score": "3-1"
   },
   {
    "n": 1538,
@@ -19231,7 +19339,9 @@
    "odds": 1.37,
    "p": 0.7468,
    "start": "2026-12-05T20:30:00+00:00",
-   "hash": "d3fe9db1ff391b4fb9f951611f653664818fe7e0ef8002be62fcbcb64046454f"
+   "hash": "d3fe9db1ff391b4fb9f951611f653664818fe7e0ef8002be62fcbcb64046454f",
+   "status": "won",
+   "score": "0-0"
   },
   {
    "n": 1545,
@@ -19264,7 +19374,9 @@
    "odds": 2.04,
    "p": 0.5013,
    "start": "2026-12-05T18:00:00+00:00",
-   "hash": "06c175a414b044ab813253a06f3b3eed2510fb973943914ba2a277cfa522a7df"
+   "hash": "06c175a414b044ab813253a06f3b3eed2510fb973943914ba2a277cfa522a7df",
+   "status": "lost",
+   "score": "3-1"
   },
   {
    "n": 1548,
@@ -19556,7 +19668,9 @@
    "odds": 4.13,
    "p": 0.3276,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "b33568ef16ddcdefcf43af2e9be3e36cd4caf0314c5bc4282689420cdb5e710c"
+   "hash": "b33568ef16ddcdefcf43af2e9be3e36cd4caf0314c5bc4282689420cdb5e710c",
+   "status": "won",
+   "score": "0-0"
   },
   {
    "n": 1574,
@@ -19760,7 +19874,9 @@
    "odds": 2.03,
    "p": 0.5923,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "660eddd3c69e23cf8b66518fb082088e854c1211a4482dabc8e02c52b5f3c138"
+   "hash": "660eddd3c69e23cf8b66518fb082088e854c1211a4482dabc8e02c52b5f3c138",
+   "status": "won",
+   "score": "0-0"
   },
   {
    "n": 1592,
@@ -19874,7 +19990,9 @@
    "odds": 2.13,
    "p": 0.546,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "dc0dac33f5c41bd95fcb456066ab73a16d586e5155521184efe14fdb2018c0b4"
+   "hash": "dc0dac33f5c41bd95fcb456066ab73a16d586e5155521184efe14fdb2018c0b4",
+   "status": "won",
+   "score": "0-0"
   },
   {
    "n": 1602,
@@ -19918,7 +20036,9 @@
    "odds": 2.42,
    "p": 0.4655,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "6775fc489b68483920d5ff57d5a124c266df7548ce6253cf5814a496c8fdc000"
+   "hash": "6775fc489b68483920d5ff57d5a124c266df7548ce6253cf5814a496c8fdc000",
+   "status": "lost",
+   "score": "0-0"
   },
   {
    "n": 1606,
@@ -20065,7 +20185,9 @@
    "odds": 1.39,
    "p": 0.7965,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "4c166a25a13b356e397963ff30a0ccc3011114d26afb701b64f35651c5307fa8"
+   "hash": "4c166a25a13b356e397963ff30a0ccc3011114d26afb701b64f35651c5307fa8",
+   "status": "won",
+   "score": "0-0"
   },
   {
    "n": 1619,
@@ -20109,7 +20231,9 @@
    "odds": 1.67,
    "p": 0.6513,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "51b680155b0f4543820317b7564bf4952c9edcf7bcd8861222c21198d3060082"
+   "hash": "51b680155b0f4543820317b7564bf4952c9edcf7bcd8861222c21198d3060082",
+   "status": "void",
+   "score": "0-0"
   },
   {
    "n": 1623,
@@ -20370,7 +20494,9 @@
    "odds": 1.37,
    "p": 0.7467,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "1cba494dfa8132f670ccc83e511248b91862d8e2810797b356bc1da50447306f"
+   "hash": "1cba494dfa8132f670ccc83e511248b91862d8e2810797b356bc1da50447306f",
+   "status": "won",
+   "score": "0-0"
   },
   {
    "n": 1646,
@@ -20392,7 +20518,9 @@
    "odds": 5.0,
    "p": 0.2041,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "713f854381237ae0006e4b5fdbf989039d6237ea662210d4922cb8fe1f2d0a27"
+   "hash": "713f854381237ae0006e4b5fdbf989039d6237ea662210d4922cb8fe1f2d0a27",
+   "status": "void",
+   "score": "0-0"
   },
   {
    "n": 1648,
@@ -20491,7 +20619,9 @@
    "odds": 4.3,
    "p": 0.2674,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "1436dd2cc63aadf53352ee377f932344a9a30fa81a65ee056edb83c4b088c56a"
+   "hash": "1436dd2cc63aadf53352ee377f932344a9a30fa81a65ee056edb83c4b088c56a",
+   "status": "lost",
+   "score": "2-0"
   },
   {
    "n": 1657,
@@ -20592,7 +20722,9 @@
    "odds": 3.8,
    "p": 0.2731,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "85bc76777808443c1fef86cbdd2ce465fd2e3f4558176821d4ac29ba4ca1c1c3"
+   "hash": "85bc76777808443c1fef86cbdd2ce465fd2e3f4558176821d4ac29ba4ca1c1c3",
+   "status": "won",
+   "score": "1-1"
   },
   {
    "n": 1666,
@@ -21009,7 +21141,9 @@
    "odds": 2.57,
    "p": 0.4272,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "f4d9785034247391bbc95a26083fee3d2c5a87abf93e127440a9027b46d0a13b"
+   "hash": "f4d9785034247391bbc95a26083fee3d2c5a87abf93e127440a9027b46d0a13b",
+   "status": "won",
+   "score": "0-0"
   },
   {
    "n": 1703,
@@ -21055,7 +21189,9 @@
    "odds": 1.69,
    "p": 0.6402,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "373908b17a3a8a950a7540a5397402fbc0163e4ae69e3804417e0a6ab630b8b3"
+   "hash": "373908b17a3a8a950a7540a5397402fbc0163e4ae69e3804417e0a6ab630b8b3",
+   "status": "lost",
+   "score": "0-1"
   },
   {
    "n": 1707,
@@ -21208,7 +21344,9 @@
    "odds": 4.65,
    "p": 0.2288,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "147c81bfb9682d2c159e44b060a56080690ae26246f5675fd869d06be2deabb4"
+   "hash": "147c81bfb9682d2c159e44b060a56080690ae26246f5675fd869d06be2deabb4",
+   "status": "won",
+   "score": "0-0"
   },
   {
    "n": 1720,
@@ -21300,7 +21438,9 @@
    "odds": 1.35,
    "p": 0.7648,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "247264551562d28073aa211943b37788372b9f2b17ec28cbb35b0c9592d6f9c6"
+   "hash": "247264551562d28073aa211943b37788372b9f2b17ec28cbb35b0c9592d6f9c6",
+   "status": "lost",
+   "score": "0-1"
   },
   {
    "n": 1728,
@@ -21381,7 +21521,9 @@
    "odds": 2.23,
    "p": 0.462,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "2e963b5974e6a263c6a7b490eb2b867e550116d6eec6cf0af460944b4b2eb7b9"
+   "hash": "2e963b5974e6a263c6a7b490eb2b867e550116d6eec6cf0af460944b4b2eb7b9",
+   "status": "lost",
+   "score": "2-1"
   },
   {
    "n": 1735,
@@ -22091,7 +22233,9 @@
    "odds": 4.5,
    "p": 0.2674,
    "start": "2026-12-05T20:30:00+00:00",
-   "hash": "eec5a81975386993f3b599e1078dc54621b630aad8fb1f63608492818b17f39b"
+   "hash": "eec5a81975386993f3b599e1078dc54621b630aad8fb1f63608492818b17f39b",
+   "status": "lost",
+   "score": "2-1"
   },
   {
    "n": 1799,
@@ -22759,7 +22903,9 @@
    "odds": 1.89,
    "p": 0.5485,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "b4ffa6bb9f269b5ae43bd21b06f26301870e56c76e159aa28b43351ec2ff4c7f"
+   "hash": "b4ffa6bb9f269b5ae43bd21b06f26301870e56c76e159aa28b43351ec2ff4c7f",
+   "status": "won",
+   "score": "2-1"
   },
   {
    "n": 1859,
@@ -23330,7 +23476,9 @@
    "odds": 1.47,
    "p": 0.8774,
    "start": "2026-12-05T22:00:00+00:00",
-   "hash": "b4602f775ef672c98f766c830c872231d15807f47006a5f0cba2d708c3053bb0"
+   "hash": "b4602f775ef672c98f766c830c872231d15807f47006a5f0cba2d708c3053bb0",
+   "status": "lost",
+   "score": "4-1"
   },
   {
    "n": 1910,
@@ -23484,7 +23632,9 @@
    "odds": 4.75,
    "p": 0.2565,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "9619d1be7690e6d0def8a8d3462b51d30854bd2e1df57f6f93bae4027c8ac804"
+   "hash": "9619d1be7690e6d0def8a8d3462b51d30854bd2e1df57f6f93bae4027c8ac804",
+   "status": "won",
+   "score": "0-1"
   },
   {
    "n": 1924,
@@ -23596,7 +23746,9 @@
    "odds": 2.3,
    "p": 0.5042,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "6fa6752ad6df7e413822d472502b6bd925f42f95a82c57baeb730c34fef23aeb"
+   "hash": "6fa6752ad6df7e413822d472502b6bd925f42f95a82c57baeb730c34fef23aeb",
+   "status": "won",
+   "score": "0-1"
   },
   {
    "n": 1934,
@@ -24014,7 +24166,9 @@
    "odds": 1.51,
    "p": 0.7235,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "76a7e656addba39a33a6813e9ea415803cf34dc48301e348ce7753afe588d9a1"
+   "hash": "76a7e656addba39a33a6813e9ea415803cf34dc48301e348ce7753afe588d9a1",
+   "status": "won",
+   "score": "0-1"
   },
   {
    "n": 1972,
@@ -24440,7 +24594,9 @@
    "odds": 3.35,
    "p": 0.3068,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "e027676555967c4feaa452b4db10d20b4620083246953a1dac1f687e178c5a03"
+   "hash": "e027676555967c4feaa452b4db10d20b4620083246953a1dac1f687e178c5a03",
+   "status": "won",
+   "score": "0-0"
   },
   {
    "n": 2010,
@@ -24484,7 +24640,9 @@
    "odds": 1.84,
    "p": 0.5594,
    "start": "2026-12-05T19:45:00+00:00",
-   "hash": "59b8c295b6d1d19776b7ccb1be906a371852744ac1c8c1a6f296562aa1b09105"
+   "hash": "59b8c295b6d1d19776b7ccb1be906a371852744ac1c8c1a6f296562aa1b09105",
+   "status": "won",
+   "score": "0-1"
   },
   {
    "n": 2014,
@@ -24594,7 +24752,9 @@
    "odds": 4.75,
    "p": 0.2674,
    "start": "2026-12-05T23:00:00+00:00",
-   "hash": "3f77b7ce1dad0c389ace44531bd747be51bb76c9304657f60abe1fcbeaa22a66"
+   "hash": "3f77b7ce1dad0c389ace44531bd747be51bb76c9304657f60abe1fcbeaa22a66",
+   "status": "lost",
+   "score": "4-1"
   },
   {
    "n": 2024,
@@ -24605,7 +24765,9 @@
    "odds": 4.75,
    "p": 0.2674,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "bf137b41df18c7baad54f0b21e6b3e59017ba92d1d4b8d14aca1ff27058b3a58"
+   "hash": "bf137b41df18c7baad54f0b21e6b3e59017ba92d1d4b8d14aca1ff27058b3a58",
+   "status": "lost",
+   "score": "1-3"
   },
   {
    "n": 2025,
@@ -24616,7 +24778,9 @@
    "odds": 1.72,
    "p": 0.736,
    "start": "2026-12-05T23:00:00+00:00",
-   "hash": "072a0dee24ad606be33d573b39a3b5979fe3fbcd2b2088f7576f691fcf2f9caf"
+   "hash": "072a0dee24ad606be33d573b39a3b5979fe3fbcd2b2088f7576f691fcf2f9caf",
+   "status": "lost",
+   "score": "4-1"
   },
   {
    "n": 2026,
@@ -24660,7 +24824,9 @@
    "odds": 1.99,
    "p": 0.5519,
    "start": "2026-12-05T17:30:00+00:00",
-   "hash": "ca4bc56b6f542efd5ca8c1faf1bcbf9013142f04fae2f2cf596c19697ea00f53"
+   "hash": "ca4bc56b6f542efd5ca8c1faf1bcbf9013142f04fae2f2cf596c19697ea00f53",
+   "status": "won",
+   "score": "3-1"
   },
   {
    "n": 2030,
@@ -24726,7 +24892,9 @@
    "odds": 2.54,
    "p": 0.411,
    "start": "2026-12-05T20:00:00+00:00",
-   "hash": "1dbb9c6b8c84f7bbcd69a5861304bb3a9b0c8a4d5cfa7158db77e3c5bf143861"
+   "hash": "1dbb9c6b8c84f7bbcd69a5861304bb3a9b0c8a4d5cfa7158db77e3c5bf143861",
+   "status": "lost",
+   "score": "1-1"
   },
   {
    "n": 2036,
@@ -24919,10 +25087,10 @@
   }
  ],
  "summary": {
-  "updated": "2026-12-05T19:33:45+00:00",
-  "n": 1148,
-  "wins": 469,
-  "roi": -0.0563,
-  "pending": 880
+  "updated": "2026-12-06T01:54:37+00:00",
+  "n": 1230,
+  "wins": 506,
+  "roi": -0.0454,
+  "pending": 796
  }
 }
