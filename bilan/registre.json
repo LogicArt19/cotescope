@@ -25084,13 +25084,134 @@
    "p": 0.4602,
    "start": "2026-12-12T15:00:00+00:00",
    "hash": "b15d1280a419a4a4135c8eeeb8495bf6f70927f7753352efd4208c5c9fcbe572"
+  },
+  {
+   "n": 2053,
+   "uid": "st9155560|h2h|Memphis Grizzlies",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "Memphis Grizzlies - San Antonio Spurs",
+   "selection": "Victoire Memphis Grizzlies",
+   "odds": 3.2,
+   "p": 0.5382,
+   "start": "2026-12-09T05:30:00+00:00",
+   "hash": "21d2eb3372213ea29986263d5687cdc1d641739f9fba241a985cb64254c4dd76"
+  },
+  {
+   "n": 2054,
+   "uid": "69e8360e54f526b39c6a48eb5082592d|x|dnb2",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "Juventus - Monza",
+   "selection": "Monza (remboursé si nul)",
+   "odds": 5.45,
+   "p": 0.2672,
+   "start": "2026-12-14T19:45:00+00:00",
+   "hash": "f6d1339bc84ca2e4ba3072f677028160264a5ef68646604a06cf83ef71f596b8"
+  },
+  {
+   "n": 2055,
+   "uid": "st9155545|h2h|Atlanta Hawks",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "Atlanta Hawks - Boston Celtics",
+   "selection": "Victoire Atlanta Hawks",
+   "odds": 2.16,
+   "p": 0.6194,
+   "start": "2026-12-09T03:00:00+00:00",
+   "hash": "5d65accafc80efad1d1553ba963cbe3adb5e109f2289e2ce1ee5817e3fa9bb06"
+  },
+  {
+   "n": 2056,
+   "uid": "st8586570|x|bttsN",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "Malaga CF - Barcelone",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 1.92,
+   "p": 0.6766,
+   "start": "2026-12-12T20:30:00+00:00",
+   "hash": "2243dec945859dd05cdd5bec16a7432b3e81484c8cb0799903440b392d182a42"
+  },
+  {
+   "n": 2057,
+   "uid": "st8586570|x|u4.5",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "Malaga CF - Barcelone",
+   "selection": "Moins de 4,5 buts",
+   "odds": 1.46,
+   "p": 0.8774,
+   "start": "2026-12-12T20:30:00+00:00",
+   "hash": "489d057b1c1ce1b83650f2e588f1b67631148a1d993b81876bad79ccab41dea0"
+  },
+  {
+   "n": 2058,
+   "uid": "7c5bfc26c8bcf7406d9ef8aa7dda19f1|totals|Over|2.5",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "Juventus - Udinese",
+   "selection": "Plus de 2,5 buts",
+   "odds": 2.03,
+   "p": 0.5619,
+   "start": "2026-12-06T17:00:00+00:00",
+   "hash": "f16a40fa2839d333c6d7f0e2678e49c52ccbef60b16ace4ee8ba4dc039749ebe"
+  },
+  {
+   "n": 2059,
+   "uid": "719efb642d4e7a8c77f8eb9bd37e0039|h2h|Ipswich Town",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "Ipswich Town - Newcastle United",
+   "selection": "Victoire Ipswich Town",
+   "odds": 3.15,
+   "p": 0.3561,
+   "start": "2026-12-12T15:00:00+00:00",
+   "hash": "bf0b72df78296fa2305b2d786bfc64b5a8dee84f7e2c34384f52bd04afb49d9f"
+  },
+  {
+   "n": 2060,
+   "uid": "st8787039|totals|Under|2.5",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "Lyon - Union Saint-Gilloise",
+   "selection": "Moins de 2,5 buts",
+   "odds": 1.94,
+   "p": 0.56,
+   "start": "2026-12-10T23:00:00+00:00",
+   "hash": "f1d63ee4b42ca21a8b4e92a72045be88ce56c4451d0ce741f7f4eab5affd3988"
+  },
+  {
+   "n": 2061,
+   "uid": "b3ecf4f05571a5c613459857c9b3f7b0|totals|Over|2.5",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "CA Osasuna - Elche CF",
+   "selection": "Plus de 2,5 buts",
+   "odds": 2.13,
+   "p": 0.4959,
+   "start": "2026-12-06T13:00:00+00:00",
+   "hash": "49a4680f7112cdfe4f9bfcf24e0799d360441668a4788b8a93c3651a6649ea32"
+  },
+  {
+   "n": 2062,
+   "uid": "7c5bfc26c8bcf7406d9ef8aa7dda19f1|x|o3.5",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "Juventus - Udinese",
+   "selection": "Plus de 3,5 buts",
+   "odds": 3.1,
+   "p": 0.338,
+   "start": "2026-12-06T17:00:00+00:00",
+   "hash": "829f995d0fb6d344e0b4f578215f58a398b54e5840b768ae384253776139e9a7"
+  },
+  {
+   "n": 2063,
+   "uid": "388c70bbc3bc49af4a2245b4caebd730|totals|Over|2.5",
+   "recorded": "2026-12-06T10:47:42+00:00",
+   "match": "Genoa - Torino",
+   "selection": "Plus de 2,5 buts",
+   "odds": 2.3,
+   "p": 0.4438,
+   "start": "2026-12-06T11:30:00+00:00",
+   "hash": "750d354d11fd64e46839b9b9b85413ba280b1c856466aeebdcb199e5088e08a0"
   }
  ],
  "summary": {
-  "updated": "2026-12-06T01:54:37+00:00",
+  "updated": "2026-12-06T10:47:42+00:00",
   "n": 1230,
   "wins": 506,
   "roi": -0.0454,
-  "pending": 796
+  "pending": 807
  }
 }
