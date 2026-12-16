@@ -32918,13 +32918,123 @@
    "p": 0.5263,
    "start": "2026-12-17T23:00:00+00:00",
    "hash": "a59bfda7d79cbd49458f53f43291e983a1bc8851dcd89e65002627b1af0fe828"
+  },
+  {
+   "n": 2633,
+   "uid": "st8741826|h2h|Sacramento Kings",
+   "recorded": "2026-12-16T18:14:58+00:00",
+   "match": "Oklahoma City Thunder - Sacramento Kings",
+   "selection": "Victoire Sacramento Kings",
+   "odds": 5.75,
+   "p": 0.2823,
+   "start": "2026-12-17T01:00:00+00:00",
+   "hash": "f0d224ea5c261c366b9f37ceceff111bd9bb7f2aa3763528607dde05add4c2d3"
+  },
+  {
+   "n": 2634,
+   "uid": "99bda48fd8bed04e7157ac15a1b50a9a|x|o3.5",
+   "recorded": "2026-12-16T18:14:58+00:00",
+   "match": "Chelsea - Aston Villa",
+   "selection": "Plus de 3,5 buts",
+   "odds": 2.23,
+   "p": 0.6049,
+   "start": "2026-12-21T20:00:00+00:00",
+   "hash": "cb0406f21aad1ab8d3edc39686088ac057483953470b6ff6c632345d4b1c9a51"
+  },
+  {
+   "n": 2635,
+   "uid": "st8742170|h2h|Orlando Magic",
+   "recorded": "2026-12-16T18:14:58+00:00",
+   "match": "Orlando Magic - Cleveland Cavaliers",
+   "selection": "Victoire Orlando Magic",
+   "odds": 1.58,
+   "p": 0.8106,
+   "start": "2026-12-17T01:00:00+00:00",
+   "hash": "09e6f0c512fe793829512babcdca3f551aed110d707e3d3ea43b7c8d6f852909"
+  },
+  {
+   "n": 2636,
+   "uid": "99bda48fd8bed04e7157ac15a1b50a9a|totals|Over|2.5",
+   "recorded": "2026-12-16T18:14:58+00:00",
+   "match": "Chelsea - Aston Villa",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.45,
+   "p": 0.79,
+   "start": "2026-12-21T20:00:00+00:00",
+   "hash": "2b3ad757a8130742f89030f3b22dad896d9784fdbabe56b20fb05540cb1e274a"
+  },
+  {
+   "n": 2637,
+   "uid": "st8586586|x|dc1N",
+   "recorded": "2026-12-16T18:14:58+00:00",
+   "match": "Espanyol - Barcelone",
+   "selection": "Espanyol ou nul (1N)",
+   "odds": 3.98,
+   "p": 0.293,
+   "start": "2027-01-02T23:00:00+00:00",
+   "hash": "7afffd4fb2cb015151176686ddb9e7e0b38f476b46ada062edc28b5716df979c"
+  },
+  {
+   "n": 2638,
+   "uid": "st8742171|h2h|Brooklyn Nets",
+   "recorded": "2026-12-16T18:14:58+00:00",
+   "match": "Brooklyn Nets - Dallas Mavericks",
+   "selection": "Victoire Brooklyn Nets",
+   "odds": 2.48,
+   "p": 0.4459,
+   "start": "2026-12-17T00:30:00+00:00",
+   "hash": "6f583f5d9b3a7660bff9c2e9f697fa0771afd188edbe61a9b648dd777123dacf"
+  },
+  {
+   "n": 2639,
+   "uid": "st8787165|h2h|Riga FC",
+   "recorded": "2026-12-16T18:14:58+00:00",
+   "match": "FK Borac Banja Luka - Riga FC",
+   "selection": "Victoire Riga FC",
+   "odds": 3.65,
+   "p": 0.3006,
+   "start": "2026-12-17T23:00:00+00:00",
+   "hash": "bc06552c06981ee8f95c1f3436237e97c3708f4285be772922b80abfac05ff9a"
+  },
+  {
+   "n": 2640,
+   "uid": "st8742173|h2h|Chicago Bulls",
+   "recorded": "2026-12-16T18:14:58+00:00",
+   "match": "Chicago Bulls - Utah Jazz",
+   "selection": "Victoire Chicago Bulls",
+   "odds": 1.82,
+   "p": 0.5824,
+   "start": "2026-12-17T01:00:00+00:00",
+   "hash": "639071c3f91a023b0fadab68bacb10db7bc3d3bdfe9381662b4164b46a42b428"
+  },
+  {
+   "n": 2641,
+   "uid": "st8787164|x|dcN2",
+   "recorded": "2026-12-16T18:14:58+00:00",
+   "match": "Twente - Kairat Almaty",
+   "selection": "Nul ou Kairat Almaty (N2)",
+   "odds": 5.0,
+   "p": 0.2137,
+   "start": "2026-12-17T23:00:00+00:00",
+   "hash": "8a9bcc295cc1a567bd30785e951a99745257e9c9aaad38d93faca81847aff8e4"
+  },
+  {
+   "n": 2642,
+   "uid": "st8596103|h2h|Stuttgart",
+   "recorded": "2026-12-16T18:14:58+00:00",
+   "match": "Fribourg - Stuttgart",
+   "selection": "Victoire Stuttgart",
+   "odds": 3.55,
+   "p": 0.2994,
+   "start": "2026-12-20T17:30:00+00:00",
+   "hash": "dcb829932d32b43846a11697fd7f5855fa0373c643d3165127fe126058fd5544"
   }
  ],
  "summary": {
-  "updated": "2026-12-16T06:55:54+00:00",
+  "updated": "2026-12-16T18:14:58+00:00",
   "n": 1944,
   "wins": 782,
   "roi": -0.0413,
-  "pending": 649
+  "pending": 659
  }
 }
