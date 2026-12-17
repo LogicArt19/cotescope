@@ -33171,13 +33171,112 @@
    "p": 0.27,
    "start": "2026-12-17T23:00:00+00:00",
    "hash": "fb16f0f189b390199061dc009d4c0fe55b69293be820eb67c4876a30a9155a24"
+  },
+  {
+   "n": 2656,
+   "uid": "f39ad3b2d7ee539f8c661ce41b931a29|x|u3.5",
+   "recorded": "2026-12-17T18:41:03+00:00",
+   "match": "Deportivo La Coruña - Real Madrid",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.84,
+   "p": 0.6291,
+   "start": "2026-12-20T20:00:00+00:00",
+   "hash": "a2181da3fb2dbb7441246ceacd82eab2b9a74a0b5eceba7e301400589f70150b"
+  },
+  {
+   "n": 2657,
+   "uid": "f39ad3b2d7ee539f8c661ce41b931a29|totals|Under|2.5",
+   "recorded": "2026-12-17T18:41:03+00:00",
+   "match": "Deportivo La Coruña - Real Madrid",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.8,
+   "p": 0.4053,
+   "start": "2026-12-20T20:00:00+00:00",
+   "hash": "e987e11f4d58b2b7cec7b06b12fa2d606a08cdca95e18131d042ea5b1045cb40"
+  },
+  {
+   "n": 2658,
+   "uid": "2e239394231e332cde58e71075761dab|x|u1.5",
+   "recorded": "2026-12-17T18:41:03+00:00",
+   "match": "Union Berlin - TSG Hoffenheim",
+   "selection": "Moins de 1,5 buts",
+   "odds": 5.2,
+   "p": 0.2211,
+   "start": "2026-12-20T16:30:00+00:00",
+   "hash": "ec799c8283efc5205f6de387d062cd0e361398104b162e019a60a3924d3c7928"
+  },
+  {
+   "n": 2659,
+   "uid": "2e239394231e332cde58e71075761dab|x|u3.5",
+   "recorded": "2026-12-17T18:41:03+00:00",
+   "match": "Union Berlin - TSG Hoffenheim",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.66,
+   "p": 0.6787,
+   "start": "2026-12-20T16:30:00+00:00",
+   "hash": "83833c19932a7a1113633a3917fca0e02b09c8a32dc2939addc11ad53b394b25"
+  },
+  {
+   "n": 2660,
+   "uid": "e659a79df5633ddadf312a6330fbc67b|totals|Under|2.5",
+   "recorded": "2026-12-17T18:41:03+00:00",
+   "match": "Brighton and Hove Albion - Ipswich Town",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.25,
+   "p": 0.4915,
+   "start": "2026-12-20T14:00:00+00:00",
+   "hash": "e5d579cfb9d3ab2cbc380e3103d0a31dd0649e48d6a0863730a7c2ac4b8ce458"
+  },
+  {
+   "n": 2661,
+   "uid": "2e239394231e332cde58e71075761dab|totals|Under|2.5",
+   "recorded": "2026-12-17T18:41:03+00:00",
+   "match": "Union Berlin - TSG Hoffenheim",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.4,
+   "p": 0.4554,
+   "start": "2026-12-20T16:30:00+00:00",
+   "hash": "469af33c0e30d59e0aa16b128c6a9fcd2aefa02c5ba046d0625916892d6aeb16"
+  },
+  {
+   "n": 2662,
+   "uid": "f39ad3b2d7ee539f8c661ce41b931a29|x|u4.5",
+   "recorded": "2026-12-17T18:41:03+00:00",
+   "match": "Deportivo La Coruña - Real Madrid",
+   "selection": "Moins de 4,5 buts",
+   "odds": 1.35,
+   "p": 0.8015,
+   "start": "2026-12-20T20:00:00+00:00",
+   "hash": "7a95c59c4112b42eb00286103c70ae987844e11fd1d0e6f4599debed5ed3c7d9"
+  },
+  {
+   "n": 2663,
+   "uid": "2e239394231e332cde58e71075761dab|x|bttsN",
+   "recorded": "2026-12-17T18:41:03+00:00",
+   "match": "Union Berlin - TSG Hoffenheim",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.54,
+   "p": 0.426,
+   "start": "2026-12-20T16:30:00+00:00",
+   "hash": "cf5a6588908ca2e91ecb42dc85de6ae28bf2f3117d9cab05ad69d5fce5802d4f"
+  },
+  {
+   "n": 2664,
+   "uid": "2876473402d898662157c4c2fbf7a033|x|o1.5",
+   "recorded": "2026-12-17T18:41:03+00:00",
+   "match": "Genoa - Udinese",
+   "selection": "Plus de 1,5 buts",
+   "odds": 1.35,
+   "p": 0.7589,
+   "start": "2026-12-20T17:00:00+00:00",
+   "hash": "f86a51571189b9def3675806adf10b32ebf53d103e01e20eb72ef2f8545f1c65"
   }
  ],
  "summary": {
-  "updated": "2026-12-17T13:29:10+00:00",
+  "updated": "2026-12-17T18:41:03+00:00",
   "n": 1944,
   "wins": 782,
   "roi": -0.0413,
-  "pending": 672
+  "pending": 681
  }
 }
