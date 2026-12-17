@@ -33028,13 +33028,79 @@
    "p": 0.2994,
    "start": "2026-12-20T17:30:00+00:00",
    "hash": "dcb829932d32b43846a11697fd7f5855fa0373c643d3165127fe126058fd5544"
+  },
+  {
+   "n": 2643,
+   "uid": "st8787167|totals|Under|2.5",
+   "recorded": "2026-12-17T00:27:36+00:00",
+   "match": "FK Jablonec - FC Iberia 1999",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.13,
+   "p": 0.68,
+   "start": "2026-12-17T23:00:00+00:00",
+   "hash": "bc53994e61b8c1fbd8b37034b53c0f65d79bebc38448c3f3ec7f28677fd25814"
+  },
+  {
+   "n": 2644,
+   "uid": "93366399c3dcfe51628430ae56bb543d|totals|Under|2.5",
+   "recorded": "2026-12-17T00:27:36+00:00",
+   "match": "Bayer Leverkusen - Eintracht Frankfurt",
+   "selection": "Moins de 2,5 buts",
+   "odds": 4.13,
+   "p": 0.2762,
+   "start": "2026-12-19T14:30:00+00:00",
+   "hash": "539b32b7965243801e4c6a7cbcbf7bbeb32d2c86212d9ce138b196982d65a591"
+  },
+  {
+   "n": 2645,
+   "uid": "93366399c3dcfe51628430ae56bb543d|x|bttsN",
+   "recorded": "2026-12-17T00:27:36+00:00",
+   "match": "Bayer Leverkusen - Eintracht Frankfurt",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 3.1,
+   "p": 0.3656,
+   "start": "2026-12-19T14:30:00+00:00",
+   "hash": "fef3a5f69057af9f4ef1691c058f37f8136af82b10d76afc3d38a383933a2dd6"
+  },
+  {
+   "n": 2646,
+   "uid": "93366399c3dcfe51628430ae56bb543d|x|u3.5",
+   "recorded": "2026-12-17T00:27:36+00:00",
+   "match": "Bayer Leverkusen - Eintracht Frankfurt",
+   "selection": "Moins de 3,5 buts",
+   "odds": 2.23,
+   "p": 0.4828,
+   "start": "2026-12-19T14:30:00+00:00",
+   "hash": "6bca6158c11615ec7e007d1d772023b2a796003122be5ec2a374d764d5db5ba8"
+  },
+  {
+   "n": 2647,
+   "uid": "e00b62b544ba4129ded230c9b0070d16|x|dnb1",
+   "recorded": "2026-12-17T00:27:36+00:00",
+   "match": "Torino - Cagliari",
+   "selection": "Torino (remboursé si nul)",
+   "odds": 1.36,
+   "p": 0.7659,
+   "start": "2026-12-20T14:00:00+00:00",
+   "hash": "358267dbce2a9fa525161ff86c05b6a4e209c31804ab5a024790da7c4a342087"
+  },
+  {
+   "n": 2648,
+   "uid": "93366399c3dcfe51628430ae56bb543d|x|u4.5",
+   "recorded": "2026-12-17T00:27:36+00:00",
+   "match": "Bayer Leverkusen - Eintracht Frankfurt",
+   "selection": "Moins de 4,5 buts",
+   "odds": 1.55,
+   "p": 0.6766,
+   "start": "2026-12-19T14:30:00+00:00",
+   "hash": "868232a915d9b35886e95f2eea4995646aff58e48e64378fb496d003ea512bf5"
   }
  ],
  "summary": {
-  "updated": "2026-12-16T18:14:58+00:00",
+  "updated": "2026-12-17T00:27:36+00:00",
   "n": 1944,
   "wins": 782,
   "roi": -0.0413,
-  "pending": 659
+  "pending": 665
  }
 }
