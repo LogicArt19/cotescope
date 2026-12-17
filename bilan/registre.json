@@ -33270,13 +33270,24 @@
    "p": 0.7589,
    "start": "2026-12-20T17:00:00+00:00",
    "hash": "f86a51571189b9def3675806adf10b32ebf53d103e01e20eb72ef2f8545f1c65"
+  },
+  {
+   "n": 2665,
+   "uid": "st8741834|h2h|Washington Wizards",
+   "recorded": "2026-12-17T23:03:25+00:00",
+   "match": "Washington Wizards - New York Knicks",
+   "selection": "Victoire Washington Wizards",
+   "odds": 3.0,
+   "p": 0.484,
+   "start": "2026-12-19T03:00:00+00:00",
+   "hash": "a217192bf9c65f3f4dd2a9952011d40b1a249f9b4d7a8148889f6b70f2ab366b"
   }
  ],
  "summary": {
-  "updated": "2026-12-17T18:41:03+00:00",
+  "updated": "2026-12-17T23:03:25+00:00",
   "n": 1944,
   "wins": 782,
   "roi": -0.0413,
-  "pending": 681
+  "pending": 682
  }
 }
