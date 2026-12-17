@@ -33138,13 +33138,46 @@
    "p": 0.27,
    "start": "2026-12-17T23:00:00+00:00",
    "hash": "faacb59ad90b61b4e12a066233697387087df2b34a8b4193194692fef707cc1f"
+  },
+  {
+   "n": 2653,
+   "uid": "st8739084|h2h|Minnesota Timberwolves",
+   "recorded": "2026-12-17T13:29:10+00:00",
+   "match": "Minnesota Timberwolves - Oklahoma City Thunder",
+   "selection": "Victoire Minnesota Timberwolves",
+   "odds": 2.29,
+   "p": 0.6376,
+   "start": "2026-12-26T01:00:00+00:00",
+   "hash": "5e7e2157f057ef7cf2f89b09ffb4cdc0f78a9a553da58b39f3362cefc8601e38"
+  },
+  {
+   "n": 2654,
+   "uid": "st8787168|totals|Over|2.5",
+   "recorded": "2026-12-17T13:29:10+00:00",
+   "match": "Kauno Zalgiris - Fribourg",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.66,
+   "p": 0.68,
+   "start": "2026-12-17T23:00:00+00:00",
+   "hash": "49e503606ebd461340fc665c7bac3afe6d91de13a68d9cd829fdd17377462109"
+  },
+  {
+   "n": 2655,
+   "uid": "st8787172|h2h|Draw",
+   "recorded": "2026-12-17T13:29:10+00:00",
+   "match": "Panathinaïkos - Brighton",
+   "selection": "Match nul",
+   "odds": 3.8,
+   "p": 0.27,
+   "start": "2026-12-17T23:00:00+00:00",
+   "hash": "fb16f0f189b390199061dc009d4c0fe55b69293be820eb67c4876a30a9155a24"
   }
  ],
  "summary": {
-  "updated": "2026-12-17T06:08:36+00:00",
+  "updated": "2026-12-17T13:29:10+00:00",
   "n": 1944,
   "wins": 782,
   "roi": -0.0413,
-  "pending": 669
+  "pending": 672
  }
 }
