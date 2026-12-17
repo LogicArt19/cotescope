@@ -33094,13 +33094,57 @@
    "p": 0.6766,
    "start": "2026-12-19T14:30:00+00:00",
    "hash": "868232a915d9b35886e95f2eea4995646aff58e48e64378fb496d003ea512bf5"
+  },
+  {
+   "n": 2649,
+   "uid": "st8741829|h2h|Indiana Pacers",
+   "recorded": "2026-12-17T06:08:36+00:00",
+   "match": "Indiana Pacers - Portland Trail Blazers",
+   "selection": "Victoire Indiana Pacers",
+   "odds": 1.94,
+   "p": 0.6495,
+   "start": "2026-12-18T02:00:00+00:00",
+   "hash": "8d4196629412a0bf1bbe5f8ae4165df0de606c0ec2ad00a641c81d3b8e0bdb08"
+  },
+  {
+   "n": 2650,
+   "uid": "st8741831|h2h|Atlanta Hawks",
+   "recorded": "2026-12-17T06:08:36+00:00",
+   "match": "Denver Nuggets - Atlanta Hawks",
+   "selection": "Victoire Atlanta Hawks",
+   "odds": 2.5,
+   "p": 0.5032,
+   "start": "2026-12-18T04:00:00+00:00",
+   "hash": "3caba2ecaddba9daa360f34a1348152b0d420fb84c65ab173f3141ee6a89184e"
+  },
+  {
+   "n": 2651,
+   "uid": "st8787161|h2h|Draw",
+   "recorded": "2026-12-17T06:08:36+00:00",
+   "match": "FC Lugano - Saint-Trond",
+   "selection": "Match nul",
+   "odds": 3.83,
+   "p": 0.27,
+   "start": "2026-12-17T23:00:00+00:00",
+   "hash": "a3b1ae35acf6b53979f79240d2b316d1cf93bb472b31f37fb73ac55d0b743888"
+  },
+  {
+   "n": 2652,
+   "uid": "st8787165|h2h|Draw",
+   "recorded": "2026-12-17T06:08:36+00:00",
+   "match": "FK Borac Banja Luka - Riga FC",
+   "selection": "Match nul",
+   "odds": 3.78,
+   "p": 0.27,
+   "start": "2026-12-17T23:00:00+00:00",
+   "hash": "faacb59ad90b61b4e12a066233697387087df2b34a8b4193194692fef707cc1f"
   }
  ],
  "summary": {
-  "updated": "2026-12-17T00:27:36+00:00",
+  "updated": "2026-12-17T06:08:36+00:00",
   "n": 1944,
   "wins": 782,
   "roi": -0.0413,
-  "pending": 665
+  "pending": 669
  }
 }
