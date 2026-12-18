@@ -33523,13 +33523,35 @@
    "p": 0.5128,
    "start": "2026-12-19T03:30:00+00:00",
    "hash": "83f0bddcee92f75a1bef634057131c9b0817b6b64b1664efc556d68fa70ca85a"
+  },
+  {
+   "n": 2674,
+   "uid": "st8741838|h2h|Toronto Raptors",
+   "recorded": "2026-12-18T09:53:29+00:00",
+   "match": "Toronto Raptors - Golden State Warriors",
+   "selection": "Victoire Toronto Raptors",
+   "odds": 1.88,
+   "p": 0.573,
+   "start": "2026-12-19T02:00:00+00:00",
+   "hash": "53401973111fad62ae7a2516075ed744c7c167dd0948b92afcbff1bb2aed648a"
+  },
+  {
+   "n": 2675,
+   "uid": "97932228df42d4a81f22f3863058756c|h2h|Borussia Dortmund",
+   "recorded": "2026-12-18T09:53:29+00:00",
+   "match": "RB Leipzig - Borussia Dortmund",
+   "selection": "Victoire Borussia Dortmund",
+   "odds": 3.15,
+   "p": 0.3285,
+   "start": "2026-12-19T17:30:00+00:00",
+   "hash": "46d2daddccd3e0263a2e392a7956c27a650827d67a7978357fb3c17e464b7b15"
   }
  ],
  "summary": {
-  "updated": "2026-12-18T02:35:23+00:00",
+  "updated": "2026-12-18T09:53:29+00:00",
   "n": 2021,
   "wins": 817,
   "roi": -0.0371,
-  "pending": 613
+  "pending": 615
  }
 }
