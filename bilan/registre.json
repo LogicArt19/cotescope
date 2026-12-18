@@ -33545,13 +33545,46 @@
    "p": 0.3285,
    "start": "2026-12-19T17:30:00+00:00",
    "hash": "46d2daddccd3e0263a2e392a7956c27a650827d67a7978357fb3c17e464b7b15"
+  },
+  {
+   "n": 2676,
+   "uid": "st8596104|h2h|SC Paderborn 07",
+   "recorded": "2026-12-18T16:33:29+00:00",
+   "match": "Augsbourg - SC Paderborn 07",
+   "selection": "Victoire SC Paderborn 07",
+   "odds": 4.75,
+   "p": 0.2315,
+   "start": "2026-12-19T16:30:00+00:00",
+   "hash": "fdc6af082cfe56b17d93f1f387b1b107b67fc15c7a9449a0eea0977d914e84e0"
+  },
+  {
+   "n": 2677,
+   "uid": "2d1953b6e59e78fc4fa48b33501f0ed4|x|o3.5",
+   "recorded": "2026-12-18T16:33:29+00:00",
+   "match": "Lecce - Inter Milan",
+   "selection": "Plus de 3,5 buts",
+   "odds": 2.13,
+   "p": 0.4972,
+   "start": "2026-12-18T19:45:00+00:00",
+   "hash": "a9fbe5f57cd66c347348351534a72a846e3bbea065555ad83baead51d4c147da"
+  },
+  {
+   "n": 2678,
+   "uid": "f5e520d67f4c776f3b24ba967e835d4c|totals|Over|2.5",
+   "recorded": "2026-12-18T16:33:29+00:00",
+   "match": "Bournemouth - Coventry City",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.48,
+   "p": 0.6952,
+   "start": "2026-12-19T15:00:00+00:00",
+   "hash": "215d9e104d4153e281e81f76ab517a032eefaf09f47333ca72e2f53b39a737c3"
   }
  ],
  "summary": {
-  "updated": "2026-12-18T09:53:29+00:00",
+  "updated": "2026-12-18T16:33:29+00:00",
   "n": 2021,
   "wins": 817,
   "roi": -0.0371,
-  "pending": 615
+  "pending": 618
  }
 }
