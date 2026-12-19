@@ -33674,13 +33674,57 @@
    "p": 0.2622,
    "start": "2027-01-08T22:30:00+00:00",
    "hash": "75d08885547664b11a0c5b7d82228934569201c15da62e4df813189d14c01dda"
+  },
+  {
+   "n": 2685,
+   "uid": "st8741847|h2h|Los Angeles Lakers",
+   "recorded": "2026-12-19T06:27:26+00:00",
+   "match": "Denver Nuggets - Los Angeles Lakers",
+   "selection": "Victoire Los Angeles Lakers",
+   "odds": 2.33,
+   "p": 0.5699,
+   "start": "2026-12-20T05:00:00+00:00",
+   "hash": "8e0b98f7238cf99ef8323606767aeadf0edf751cc4e33bd09996d5f24e6d8635"
+  },
+  {
+   "n": 2686,
+   "uid": "st8741845|h2h|Orlando Magic",
+   "recorded": "2026-12-19T06:27:26+00:00",
+   "match": "Atlanta Hawks - Orlando Magic",
+   "selection": "Victoire Orlando Magic",
+   "odds": 2.55,
+   "p": 0.5096,
+   "start": "2026-12-20T03:00:00+00:00",
+   "hash": "ec5d909dd70397b094caab1170a475f5667507fbecfc41df151788f7fe9def21"
+  },
+  {
+   "n": 2687,
+   "uid": "st8741846|h2h|Chicago Bulls",
+   "recorded": "2026-12-19T06:27:26+00:00",
+   "match": "Dallas Mavericks - Chicago Bulls",
+   "selection": "Victoire Chicago Bulls",
+   "odds": 2.75,
+   "p": 0.3928,
+   "start": "2026-12-20T04:00:00+00:00",
+   "hash": "0c0d4fc8975ca901c7912a97b3c79c96678e10b9a28b5c648ea61ac898ef80c3"
+  },
+  {
+   "n": 2688,
+   "uid": "97932228df42d4a81f22f3863058756c|x|dcN2",
+   "recorded": "2026-12-19T06:27:26+00:00",
+   "match": "RB Leipzig - Borussia Dortmund",
+   "selection": "Nul ou Borussia Dortmund (N2)",
+   "odds": 1.9,
+   "p": 0.5512,
+   "start": "2026-12-19T17:30:00+00:00",
+   "hash": "b72703dee3b3ba09f95fabd9daf81702a9e949a07b9b4a8110e85b0047209d6a"
   }
  ],
  "summary": {
-  "updated": "2026-12-19T00:45:03+00:00",
+  "updated": "2026-12-19T06:27:26+00:00",
   "n": 2036,
   "wins": 824,
   "roi": -0.036,
-  "pending": 609
+  "pending": 613
  }
 }
