@@ -33718,13 +33718,24 @@
    "p": 0.5512,
    "start": "2026-12-19T17:30:00+00:00",
    "hash": "b72703dee3b3ba09f95fabd9daf81702a9e949a07b9b4a8110e85b0047209d6a"
+  },
+  {
+   "n": 2689,
+   "uid": "4e063d889e9d5d8bc623315204500961|h2h|Draw",
+   "recorded": "2026-12-19T12:43:09+00:00",
+   "match": "Sevilla - Real Racing Club de Santander",
+   "selection": "Match nul",
+   "odds": 4.9,
+   "p": 0.2142,
+   "start": "2026-12-19T13:00:00+00:00",
+   "hash": "7cbf2bbc52f04646c8973b038c439758921b357aca7f9ff950d352f2fe5f06b3"
   }
  ],
  "summary": {
-  "updated": "2026-12-19T06:27:26+00:00",
+  "updated": "2026-12-19T12:43:09+00:00",
   "n": 2036,
   "wins": 824,
   "roi": -0.036,
-  "pending": 613
+  "pending": 614
  }
 }
