@@ -34675,13 +34675,200 @@
    "p": 0.4083,
    "start": "2026-12-20T21:00:00+00:00",
    "hash": "bed19cf2b3d0930508ea2334f3b7e4d632f800b2b88d8b81a7606fd546992200"
+  },
+  {
+   "n": 2756,
+   "uid": "st8558988|h2h|Hull City",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Hull City - Leeds",
+   "selection": "Victoire Hull City",
+   "odds": 4.3,
+   "p": 0.4268,
+   "start": "2026-12-29T22:30:00+00:00",
+   "hash": "1c6944ac728c7f6143bbcb55671082b1c3379d2585bd68d51ffd5a44ef00099d"
+  },
+  {
+   "n": 2757,
+   "uid": "ffc65ae8ead9100f9beb4b2f1733b70f|h2h|Hull City",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Sunderland - Hull City",
+   "selection": "Victoire Hull City",
+   "odds": 3.65,
+   "p": 0.4722,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "659812d60ec8ad380c92dd1e8ec22572cea24b256863807a470360932eef97bf"
+  },
+  {
+   "n": 2758,
+   "uid": "st8522266|h2h|Torino",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Juventus - Torino",
+   "selection": "Victoire Torino",
+   "odds": 5.6,
+   "p": 0.2384,
+   "start": "2027-01-06T14:30:00+00:00",
+   "hash": "5061e0a6edcff8ebc767fb5b474cab90fa37f2a871d0101b015686f8bdb18c17"
+  },
+  {
+   "n": 2759,
+   "uid": "st8558992|x|bttsN",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Tottenham - Brighton",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 1.99,
+   "p": 0.6558,
+   "start": "2026-12-29T22:30:00+00:00",
+   "hash": "bcea6d4704b1d5eb460c7bb6576c3ca0604e3a5e48c2ba8e20c57c186889f080"
+  },
+  {
+   "n": 2760,
+   "uid": "st8522270|h2h|Draw",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Naples - Cagliari Calcio",
+   "selection": "Match nul",
+   "odds": 4.6,
+   "p": 0.2827,
+   "start": "2027-01-07T22:45:00+00:00",
+   "hash": "448be428ff41b2740577a0cf5a9aaa909587d8749021fe6ca86d13aa1ec6ad2e"
+  },
+  {
+   "n": 2761,
+   "uid": "st8522266|x|bttsY",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Juventus - Torino",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.89,
+   "p": 0.6159,
+   "start": "2027-01-06T14:30:00+00:00",
+   "hash": "9470421bd8d6ff854c28997644a44b1f8ed416145e7c798bc55b4ea78db06707"
+  },
+  {
+   "n": 2762,
+   "uid": "st8558988|x|bttsN",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Hull City - Leeds",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 1.84,
+   "p": 0.6088,
+   "start": "2026-12-29T22:30:00+00:00",
+   "hash": "6e7a4fef752be308cb8a4bedcb14d8a59eeac834810feadbfb77b536d96f0955"
+  },
+  {
+   "n": 2763,
+   "uid": "st8558992|h2h|Draw",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Tottenham - Brighton",
+   "selection": "Match nul",
+   "odds": 3.2,
+   "p": 0.3442,
+   "start": "2026-12-29T22:30:00+00:00",
+   "hash": "4479876d65b8ca36346cd0be6310ce5b4fe8eeee59412e28abd14dc469deda8a"
+  },
+  {
+   "n": 2764,
+   "uid": "st8522268|h2h|Parme",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Lecce - Parme",
+   "selection": "Victoire Parme",
+   "odds": 3.7,
+   "p": 0.295,
+   "start": "2027-01-06T17:00:00+00:00",
+   "hash": "0473b6d331b1716567047ef8b6617e44058bde55c7956e59c0e66f232220828f"
+  },
+  {
+   "n": 2765,
+   "uid": "st8558988|h2h|Draw",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Hull City - Leeds",
+   "selection": "Match nul",
+   "odds": 3.45,
+   "p": 0.3145,
+   "start": "2026-12-29T22:30:00+00:00",
+   "hash": "4cb2588684f0872566f11f0f4663ff16432cf878f92eeaeb66b8697586a5f7c8"
+  },
+  {
+   "n": 2766,
+   "uid": "4f187b95a94aa710c1110225c05a7313|x|dnb1",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Nottingham Forest - Everton",
+   "selection": "Nottingham Forest (remboursé si nul)",
+   "odds": 1.66,
+   "p": 0.6484,
+   "start": "2026-12-20T14:00:00+00:00",
+   "hash": "d9349d7eaeba59a335572207c04c75515eb57ccf4dd2abba03202e1e9397d8ef"
+  },
+  {
+   "n": 2767,
+   "uid": "d77966ec6ba0c8de6c15541c939b1485|x|dnb1",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Sunderland - Crystal Palace",
+   "selection": "Sunderland (remboursé si nul)",
+   "odds": 1.72,
+   "p": 0.6224,
+   "start": "2026-12-20T14:00:00+00:00",
+   "hash": "94c2f711fd99fc5c347008ed03bd77dcfc6e3058650572ce406032db814926ff"
+  },
+  {
+   "n": 2768,
+   "uid": "st8522266|x|dcN2",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Juventus - Torino",
+   "selection": "Nul ou Torino (N2)",
+   "odds": 2.32,
+   "p": 0.4597,
+   "start": "2027-01-06T14:30:00+00:00",
+   "hash": "ea07d6cf8fef831cc4d7c18e5ad14b52394a2757836664da08d83ff99e7e07b1"
+  },
+  {
+   "n": 2769,
+   "uid": "d77966ec6ba0c8de6c15541c939b1485|x|bttsY",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Sunderland - Crystal Palace",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.84,
+   "p": 0.5794,
+   "start": "2026-12-20T14:00:00+00:00",
+   "hash": "2df2c74bfbb5e736a249e78f5e16350bd716edb1fd1b591a8232c86e32e591e2"
+  },
+  {
+   "n": 2770,
+   "uid": "st8522264|x|u3.5",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Frosinone - Bologne",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.47,
+   "p": 0.736,
+   "start": "2027-01-06T17:00:00+00:00",
+   "hash": "072b0c7c677e297795756bc0a3e10adb86af9895339b2eab23f00286f511741a"
+  },
+  {
+   "n": 2771,
+   "uid": "d77966ec6ba0c8de6c15541c939b1485|x|o1.5",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "Sunderland - Crystal Palace",
+   "selection": "Plus de 1,5 buts",
+   "odds": 1.35,
+   "p": 0.7888,
+   "start": "2026-12-20T14:00:00+00:00",
+   "hash": "59d66d34c422a1eec3f17e753bcebd517889468ad6226f047712f40f3987dee2"
+  },
+  {
+   "n": 2772,
+   "uid": "ee0009f28c6f14f1b2a19ced97417757|x|o4.5",
+   "recorded": "2026-12-20T13:36:21+00:00",
+   "match": "SC Freiburg - VfB Stuttgart",
+   "selection": "Plus de 4,5 buts",
+   "odds": 4.3,
+   "p": 0.2388,
+   "start": "2026-12-20T14:30:00+00:00",
+   "hash": "8fb3100eb5f3ecfc3fc64707be6c030743b440e27c745c99bd0c2caee702faa8"
   }
  ],
  "summary": {
-  "updated": "2026-12-20T06:34:44+00:00",
+  "updated": "2026-12-20T13:36:21+00:00",
   "n": 2146,
   "wins": 852,
   "roi": -0.0596,
-  "pending": 570
+  "pending": 587
  }
 }
