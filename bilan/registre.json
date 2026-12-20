@@ -27662,7 +27662,9 @@
    "odds": 5.9,
    "p": 0.2109,
    "start": "2026-12-19T23:00:00+00:00",
-   "hash": "e842517b40f8231149d9e88edbf3ab5be99a79e4129c2aa219e5c3db803e171d"
+   "hash": "e842517b40f8231149d9e88edbf3ab5be99a79e4129c2aa219e5c3db803e171d",
+   "status": "lost",
+   "score": "3-0"
   },
   {
    "n": 2160,
@@ -34552,13 +34554,134 @@
    "p": 0.7745,
    "start": "2026-12-30T19:30:00+00:00",
    "hash": "4fac9e3cc8a8668e4bcb98f387ee1c21a9452db89fd4763880b94be42122be48"
+  },
+  {
+   "n": 2745,
+   "uid": "st8741854|h2h|New Orleans Pelicans",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "New Orleans Pelicans - San Antonio Spurs",
+   "selection": "Victoire New Orleans Pelicans",
+   "odds": 4.3,
+   "p": 0.4618,
+   "start": "2026-12-21T00:00:00+00:00",
+   "hash": "e04d05e3de53c73476decf78d826a40526db4d93a531ea665a457122e0518a4a"
+  },
+  {
+   "n": 2746,
+   "uid": "st8741851|h2h|Utah Jazz",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "Cleveland Cavaliers - Utah Jazz",
+   "selection": "Victoire Utah Jazz",
+   "odds": 3.33,
+   "p": 0.4968,
+   "start": "2026-12-20T23:00:00+00:00",
+   "hash": "22ca8de69e3f1e09b9be343da26d7287e5e18276297ed777adad7d0425eae8b6"
+  },
+  {
+   "n": 2747,
+   "uid": "st8741849|h2h|Toronto Raptors",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "Toronto Raptors - Houston Rockets",
+   "selection": "Victoire Toronto Raptors",
+   "odds": 3.18,
+   "p": 0.4239,
+   "start": "2026-12-20T20:30:00+00:00",
+   "hash": "309412a4e13d7366f0e46cba52567171413b2883d8f3506d27c720ac9a84358f"
+  },
+  {
+   "n": 2748,
+   "uid": "st8741853|h2h|Atlanta Hawks",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "Atlanta Hawks - Oklahoma City Thunder",
+   "selection": "Victoire Atlanta Hawks",
+   "odds": 2.05,
+   "p": 0.5948,
+   "start": "2026-12-21T00:00:00+00:00",
+   "hash": "aee196c70a31646f4bb27699d91c455119c9d5653013632144c28bceb9caa6ce"
+  },
+  {
+   "n": 2749,
+   "uid": "st8741852|h2h|Sacramento Kings",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "Miami Heat - Sacramento Kings",
+   "selection": "Victoire Sacramento Kings",
+   "odds": 5.6,
+   "p": 0.2119,
+   "start": "2026-12-20T23:00:00+00:00",
+   "hash": "6b2fe545d6a12ae119034430a6f75e74b29922b6895a6d63aebc009e88eb3ee1"
+  },
+  {
+   "n": 2750,
+   "uid": "st8741848|h2h|Brooklyn Nets",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "Brooklyn Nets - Washington Wizards",
+   "selection": "Victoire Brooklyn Nets",
+   "odds": 1.62,
+   "p": 0.7013,
+   "start": "2026-12-20T20:00:00+00:00",
+   "hash": "16f2c6ce075e725d0c85751f3d522b3732112d19955583fc34c4196671b221f3"
+  },
+  {
+   "n": 2751,
+   "uid": "st8741856|h2h|Milwaukee Bucks",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "Milwaukee Bucks - Golden State Warriors",
+   "selection": "Victoire Milwaukee Bucks",
+   "odds": 2.62,
+   "p": 0.4333,
+   "start": "2026-12-21T01:00:00+00:00",
+   "hash": "b9d0e0445d9d48c31fa3a9b39c187ffd8d232b54e753baa4a664a7e833b174e9"
+  },
+  {
+   "n": 2752,
+   "uid": "26db0f34cd9185b4ee432fa46b96cbcb|x|o1.5",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "Celta Vigo - Atlético Madrid",
+   "selection": "Plus de 1,5 buts",
+   "odds": 1.32,
+   "p": 0.8134,
+   "start": "2026-12-20T15:15:00+00:00",
+   "hash": "2cdb93ac6ffc63fbecd1e32b0eb9a086abd83bd6575e00e386dfbab5fec3c07d"
+  },
+  {
+   "n": 2753,
+   "uid": "28bfbdee12aebdbb2d7447d3b355f1ef|h2h|Draw",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "Rayo Vallecano - Málaga",
+   "selection": "Match nul",
+   "odds": 4.55,
+   "p": 0.2288,
+   "start": "2026-12-20T13:00:00+00:00",
+   "hash": "5c08398c9137ac405287112bfdee37d4e6e19e3a28610886a411aa45fe5142aa"
+  },
+  {
+   "n": 2754,
+   "uid": "4f187b95a94aa710c1110225c05a7313|h2h|Nottingham Forest",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "Nottingham Forest - Everton",
+   "selection": "Victoire Nottingham Forest",
+   "odds": 2.17,
+   "p": 0.4756,
+   "start": "2026-12-20T14:00:00+00:00",
+   "hash": "61eba95d3e263efdfa2fb23c8c97cf9e8c8335b8224ac57c6718d2aadc439954"
+  },
+  {
+   "n": 2755,
+   "uid": "st8741850|h2h|Phoenix Suns",
+   "recorded": "2026-12-20T06:34:44+00:00",
+   "match": "Memphis Grizzlies - Phoenix Suns",
+   "selection": "Victoire Phoenix Suns",
+   "odds": 2.52,
+   "p": 0.4083,
+   "start": "2026-12-20T21:00:00+00:00",
+   "hash": "bed19cf2b3d0930508ea2334f3b7e4d632f800b2b88d8b81a7606fd546992200"
   }
  ],
  "summary": {
-  "updated": "2026-12-20T01:08:31+00:00",
-  "n": 2145,
+  "updated": "2026-12-20T06:34:44+00:00",
+  "n": 2146,
   "wins": 852,
-  "roi": -0.0592,
-  "pending": 560
+  "roi": -0.0596,
+  "pending": 570
  }
 }
