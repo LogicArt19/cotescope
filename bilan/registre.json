@@ -35674,13 +35674,57 @@
    "p": 0.3129,
    "start": "2027-01-09T17:30:00+00:00",
    "hash": "042551643107db01542f847b31f3f4cec1a18e799c8fef92f3bc8cb799196c11"
+  },
+  {
+   "n": 2829,
+   "uid": "st8741863|h2h|Indiana Pacers",
+   "recorded": "2026-12-21T09:05:17+00:00",
+   "match": "Los Angeles Lakers - Indiana Pacers",
+   "selection": "Victoire Indiana Pacers",
+   "odds": 3.95,
+   "p": 0.4554,
+   "start": "2026-12-22T06:00:00+00:00",
+   "hash": "92125ee2d269c9b942c785194c727b6ad1b2fc143845fb082f98faf45588baf6"
+  },
+  {
+   "n": 2830,
+   "uid": "st8741860|h2h|Phoenix Suns",
+   "recorded": "2026-12-21T09:05:17+00:00",
+   "match": "Minnesota Timberwolves - Phoenix Suns",
+   "selection": "Victoire Phoenix Suns",
+   "odds": 3.68,
+   "p": 0.3959,
+   "start": "2026-12-22T04:00:00+00:00",
+   "hash": "a60a76393af37a85ddca272e81f39bc2c665dc4eda936a16a166a1c640821fc0"
+  },
+  {
+   "n": 2831,
+   "uid": "st8741861|h2h|New Orleans Pelicans",
+   "recorded": "2026-12-21T09:05:17+00:00",
+   "match": "New Orleans Pelicans - Memphis Grizzlies",
+   "selection": "Victoire New Orleans Pelicans",
+   "odds": 2.42,
+   "p": 0.5572,
+   "start": "2026-12-22T04:00:00+00:00",
+   "hash": "24286c1ba861a589a0ce2b6f387feb8803e6e001603011a35f0c8c53e32bd404"
+  },
+  {
+   "n": 2832,
+   "uid": "st8741859|h2h|Chicago Bulls",
+   "recorded": "2026-12-21T09:05:17+00:00",
+   "match": "Miami Heat - Chicago Bulls",
+   "selection": "Victoire Chicago Bulls",
+   "odds": 3.42,
+   "p": 0.3185,
+   "start": "2026-12-22T03:30:00+00:00",
+   "hash": "d7d7f4ec5a5f4974eb6f26ef31aaa760c344c9f363db734c313d7bb980ecfe76"
   }
  ],
  "summary": {
-  "updated": "2026-12-21T02:19:22+00:00",
+  "updated": "2026-12-21T09:05:17+00:00",
   "n": 2242,
   "wins": 888,
   "roi": -0.0675,
-  "pending": 545
+  "pending": 549
  }
 }
