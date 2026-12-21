@@ -27526,7 +27526,9 @@
    "odds": 2.9,
    "p": 0.43,
    "start": "2026-12-20T22:45:00+00:00",
-   "hash": "df0e650bd3567656c9d47262b10c300209cafcad1fa2fe95d7d572f669cb8b1b"
+   "hash": "df0e650bd3567656c9d47262b10c300209cafcad1fa2fe95d7d572f669cb8b1b",
+   "status": "lost",
+   "score": "2-2"
   },
   {
    "n": 2146,
@@ -27654,7 +27656,9 @@
    "odds": 4.7,
    "p": 0.2674,
    "start": "2026-12-20T22:45:00+00:00",
-   "hash": "92e974a95efbc6e9d63fcdfadbb9b7a5dcb232ef7fc99cc3b352ba7839f2f483"
+   "hash": "92e974a95efbc6e9d63fcdfadbb9b7a5dcb232ef7fc99cc3b352ba7839f2f483",
+   "status": "lost",
+   "score": "2-2"
   },
   {
    "n": 2156,
@@ -27806,7 +27810,9 @@
    "odds": 2.54,
    "p": 0.4756,
    "start": "2026-12-20T22:45:00+00:00",
-   "hash": "fc08c08ca094328d5651eef30ba63732bedb295544c34973c560f31ae7e839a8"
+   "hash": "fc08c08ca094328d5651eef30ba63732bedb295544c34973c560f31ae7e839a8",
+   "status": "lost",
+   "score": "2-2"
   },
   {
    "n": 2168,
@@ -27908,7 +27914,9 @@
    "odds": 1.6,
    "p": 0.736,
    "start": "2026-12-20T22:45:00+00:00",
-   "hash": "0110b8900e5daccca502bac57bc40b12ea5667b3140132422f902c40d43ce5bb"
+   "hash": "0110b8900e5daccca502bac57bc40b12ea5667b3140132422f902c40d43ce5bb",
+   "status": "lost",
+   "score": "2-2"
   },
   {
    "n": 2176,
@@ -35655,13 +35663,24 @@
    "p": 0.2915,
    "start": "2026-12-26T15:00:00+00:00",
    "hash": "354e8a6864eceb26bd6fb539b4a9cc415eb40b419895ad0196bc23715b8145ac"
+  },
+  {
+   "n": 2828,
+   "uid": "st8596112|h2h|Schalke 04",
+   "recorded": "2026-12-21T02:19:22+00:00",
+   "match": "Eintracht Francfort - Schalke 04",
+   "selection": "Victoire Schalke 04",
+   "odds": 4.55,
+   "p": 0.3129,
+   "start": "2027-01-09T17:30:00+00:00",
+   "hash": "042551643107db01542f847b31f3f4cec1a18e799c8fef92f3bc8cb799196c11"
   }
  ],
  "summary": {
-  "updated": "2026-12-20T22:34:56+00:00",
-  "n": 2238,
+  "updated": "2026-12-21T02:19:22+00:00",
+  "n": 2242,
   "wins": 888,
-  "roi": -0.0659,
-  "pending": 548
+  "roi": -0.0675,
+  "pending": 545
  }
 }
