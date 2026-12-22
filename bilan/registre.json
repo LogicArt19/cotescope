@@ -36615,13 +36615,90 @@
    "p": 0.2318,
    "start": "2027-01-03T19:45:00+00:00",
    "hash": "8e46d2448273677b9675de97807e8f86cce23abf614230da49a90acb1c74e55c"
+  },
+  {
+   "n": 2912,
+   "uid": "st8595980|x|u4.5",
+   "recorded": "2026-12-22T22:10:06+00:00",
+   "match": "Leipzig - Stuttgart",
+   "selection": "Moins de 4,5 buts",
+   "odds": 1.45,
+   "p": 0.8774,
+   "start": "2027-01-12T20:30:00+00:00",
+   "hash": "7eef06a71fe2861631ca44d180870709657c3d54c8b23370e842cfe2947adec3"
+  },
+  {
+   "n": 2913,
+   "uid": "st8595980|h2h|Stuttgart",
+   "recorded": "2026-12-22T22:10:06+00:00",
+   "match": "Leipzig - Stuttgart",
+   "selection": "Victoire Stuttgart",
+   "odds": 3.65,
+   "p": 0.3306,
+   "start": "2027-01-12T20:30:00+00:00",
+   "hash": "f6244120cda7fbdd3e3fb08e06df05273c35ff62d2f269ca0185a69ba4559f40"
+  },
+  {
+   "n": 2914,
+   "uid": "548e3a827dcbe0ca258fc8b87c6cf651|h2h|Frosinone",
+   "recorded": "2026-12-22T22:10:06+00:00",
+   "match": "AS Roma - Frosinone",
+   "selection": "Victoire Frosinone",
+   "odds": 6.0,
+   "p": 0.1742,
+   "start": "2027-01-02T17:00:00+00:00",
+   "hash": "cf2b679835cb32d51a5b09a0b075b20f7cbed1af9e9db2b5b7be099c250b7640"
+  },
+  {
+   "n": 2915,
+   "uid": "9c2249676e25040a6e28e430b8067ed3|x|bttsY",
+   "recorded": "2026-12-22T22:10:06+00:00",
+   "match": "Ipswich Town - Chelsea",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.55,
+   "p": 0.6734,
+   "start": "2026-12-30T20:15:00+00:00",
+   "hash": "40d42bfb6be3048de0c23c6227b68345bd91b9b583c6e0f1e0e3c0510c3e9e60"
+  },
+  {
+   "n": 2916,
+   "uid": "st8741867|h2h|Golden State Warriors",
+   "recorded": "2026-12-22T22:10:06+00:00",
+   "match": "Golden State Warriors - Dallas Mavericks",
+   "selection": "Victoire Golden State Warriors",
+   "odds": 2.15,
+   "p": 0.4809,
+   "start": "2026-12-23T03:30:00+00:00",
+   "hash": "64913cf865b0dd34adb94bbd59b0e22731cb7e76b98891c59eaaf2b04dc16a89"
+  },
+  {
+   "n": 2917,
+   "uid": "st8595980|h2h|Draw",
+   "recorded": "2026-12-22T22:10:06+00:00",
+   "match": "Leipzig - Stuttgart",
+   "selection": "Match nul",
+   "odds": 4.2,
+   "p": 0.2446,
+   "start": "2027-01-12T20:30:00+00:00",
+   "hash": "66036dd7b574fc653ce97edbccc1b847c85509e85878bd83bce6a8ce745d2fdc"
+  },
+  {
+   "n": 2918,
+   "uid": "59173e89b34c91bdb63264dfe7bc8d44|totals|Over|2.5",
+   "recorded": "2026-12-22T22:10:06+00:00",
+   "match": "Coventry City - Brentford",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.55,
+   "p": 0.6601,
+   "start": "2026-12-30T19:30:00+00:00",
+   "hash": "de81cd81f449dd5f73f5d0a19bc1ac10d1dff19b02495969858d68a6e628eb68"
   }
  ],
  "summary": {
-  "updated": "2026-12-22T16:57:57+00:00",
+  "updated": "2026-12-22T22:10:06+00:00",
   "n": 2256,
   "wins": 893,
   "roi": -0.0678,
-  "pending": 614
+  "pending": 621
  }
 }
