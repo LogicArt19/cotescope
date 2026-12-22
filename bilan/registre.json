@@ -36263,13 +36263,46 @@
    "p": 0.2967,
    "start": "2027-01-10T22:00:00+00:00",
    "hash": "be04215aeb56405e8545ad7fcbaeaf758cd13c64e4f83c975b177426016e7b31"
+  },
+  {
+   "n": 2880,
+   "uid": "st8741867|h2h|Dallas Mavericks",
+   "recorded": "2026-12-22T09:07:38+00:00",
+   "match": "Golden State Warriors - Dallas Mavericks",
+   "selection": "Victoire Dallas Mavericks",
+   "odds": 2.25,
+   "p": 0.5191,
+   "start": "2026-12-23T03:30:00+00:00",
+   "hash": "e33a65532c07a099a12e92036ec0d6b17589d2d36ebf6c44860443d3af23f6b2"
+  },
+  {
+   "n": 2881,
+   "uid": "st8741865|h2h|Toronto Raptors",
+   "recorded": "2026-12-22T09:07:38+00:00",
+   "match": "Washington Wizards - Toronto Raptors",
+   "selection": "Victoire Toronto Raptors",
+   "odds": 1.96,
+   "p": 0.5319,
+   "start": "2026-12-23T00:00:00+00:00",
+   "hash": "e4ac231df799dc36fc348c5a8da35fd62483397c81b9c25121d4e74f1abe0637"
+  },
+  {
+   "n": 2882,
+   "uid": "st8741866|h2h|Oklahoma City Thunder",
+   "recorded": "2026-12-22T09:07:38+00:00",
+   "match": "Oklahoma City Thunder - Detroit Pistons",
+   "selection": "Victoire Oklahoma City Thunder",
+   "odds": 1.7,
+   "p": 0.6072,
+   "start": "2026-12-23T01:00:00+00:00",
+   "hash": "5b12a0f9e7ffc14ad3be7a94a3a10214762b98d1f3b3d0b9dcd1858a99bbeeb9"
   }
  ],
  "summary": {
-  "updated": "2026-12-22T01:37:38+00:00",
+  "updated": "2026-12-22T09:07:38+00:00",
   "n": 2256,
   "wins": 893,
   "roi": -0.0678,
-  "pending": 582
+  "pending": 585
  }
 }
