@@ -36692,13 +36692,134 @@
    "p": 0.6601,
    "start": "2026-12-30T19:30:00+00:00",
    "hash": "de81cd81f449dd5f73f5d0a19bc1ac10d1dff19b02495969858d68a6e628eb68"
+  },
+  {
+   "n": 2919,
+   "uid": "st8742186|h2h|Milwaukee Bucks",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "Milwaukee Bucks - Minnesota Timberwolves",
+   "selection": "Victoire Milwaukee Bucks",
+   "odds": 4.27,
+   "p": 0.3684,
+   "start": "2026-12-24T02:00:00+00:00",
+   "hash": "9f8dbb48435a1baa9ae976679d4f68a6209f6a1b74e13afa1d0ad296a1882a98"
+  },
+  {
+   "n": 2920,
+   "uid": "st8742183|h2h|Utah Jazz",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "New York Knicks - Utah Jazz",
+   "selection": "Victoire Utah Jazz",
+   "odds": 3.15,
+   "p": 0.4207,
+   "start": "2026-12-24T01:30:00+00:00",
+   "hash": "f6bea6bb2a71799bd26b2ddfbf861d4b8b3da9dfaa41534a26f3a903e86b19cd"
+  },
+  {
+   "n": 2921,
+   "uid": "st8595982|x|u3.5",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "Augsbourg - Borussia Mönchengladbach",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.72,
+   "p": 0.736,
+   "start": "2027-01-12T22:30:00+00:00",
+   "hash": "00ae2c265e483bd6eaf4ab31755cfa316a995784e91f162a27b2a253425ad38d"
+  },
+  {
+   "n": 2922,
+   "uid": "st8595983|x|bttsN",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "Mayence - Hoffenheim",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.67,
+   "p": 0.4709,
+   "start": "2027-01-12T22:30:00+00:00",
+   "hash": "3741ffe0bf84b5236e13d3225acfa607849050fec394ceb1e2f1dd01b225b82b"
+  },
+  {
+   "n": 2923,
+   "uid": "st8595982|x|bttsN",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "Augsbourg - Borussia Mönchengladbach",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.45,
+   "p": 0.5015,
+   "start": "2027-01-12T22:30:00+00:00",
+   "hash": "8228ae42ceaade5931e21b214521e586cc342c402092fce078b11418f61f58fb"
+  },
+  {
+   "n": 2924,
+   "uid": "st8595985|x|bttsN",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "Cologne - Borussia Dortmund",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.54,
+   "p": 0.4832,
+   "start": "2027-01-12T22:30:00+00:00",
+   "hash": "7dbde5373e73456c1665aa53e73a6f57d59982078ca31b2342a545004b5a7f41"
+  },
+  {
+   "n": 2925,
+   "uid": "st8595983|x|u3.5",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "Mayence - Hoffenheim",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.66,
+   "p": 0.736,
+   "start": "2027-01-12T22:30:00+00:00",
+   "hash": "46e98b043d45865271fa1add25fb1372836beaaa216f82a4458e1dbc2075a26d"
+  },
+  {
+   "n": 2926,
+   "uid": "st8595985|x|u3.5",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "Cologne - Borussia Dortmund",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.6,
+   "p": 0.736,
+   "start": "2027-01-12T22:30:00+00:00",
+   "hash": "cd0f6554eb248f9dcf0126b9e6fcdd6645ef5928438c0f5654cb97a7b591287f"
+  },
+  {
+   "n": 2927,
+   "uid": "st8742182|h2h|Chicago Bulls",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "Miami Heat - Chicago Bulls",
+   "selection": "Victoire Chicago Bulls",
+   "odds": 3.4,
+   "p": 0.3099,
+   "start": "2026-12-24T01:30:00+00:00",
+   "hash": "fe8eaaf328900f8328ddc10e0f4fdc888900fd956e232bd72c915f8745228eed"
+  },
+  {
+   "n": 2928,
+   "uid": "st8741869|h2h|Orlando Magic",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "Orlando Magic - Charlotte Hornets",
+   "selection": "Victoire Orlando Magic",
+   "odds": 1.6,
+   "p": 0.6436,
+   "start": "2026-12-24T02:00:00+00:00",
+   "hash": "43c4664dd23e7253237861ddfddddafb3ac28f68679445241c57cfe85d2855c4"
+  },
+  {
+   "n": 2929,
+   "uid": "st8595985|h2h|Cologne",
+   "recorded": "2026-12-23T02:34:48+00:00",
+   "match": "Cologne - Borussia Dortmund",
+   "selection": "Victoire Cologne",
+   "odds": 3.2,
+   "p": 0.3205,
+   "start": "2027-01-12T22:30:00+00:00",
+   "hash": "9ffa5c0943b3766f94804659ae34cee44eb877f2015b9b279e8a26d4d7410ae3"
   }
  ],
  "summary": {
-  "updated": "2026-12-22T22:10:06+00:00",
+  "updated": "2026-12-23T02:34:48+00:00",
   "n": 2256,
   "wins": 893,
   "roi": -0.0678,
-  "pending": 621
+  "pending": 632
  }
 }
