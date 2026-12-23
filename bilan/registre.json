@@ -36868,13 +36868,101 @@
    "p": 0.6613,
    "start": "2026-12-24T04:00:00+00:00",
    "hash": "a091f88ad853999996e05500fdb4a9b6f3529a619508936d791587efe8acfa2b"
+  },
+  {
+   "n": 2935,
+   "uid": "st8595984|h2h|SC Paderborn 07",
+   "recorded": "2026-12-23T23:12:40+00:00",
+   "match": "Union Berlin - SC Paderborn 07",
+   "selection": "Victoire SC Paderborn 07",
+   "odds": 2.62,
+   "p": 0.4839,
+   "start": "2027-01-13T22:30:00+00:00",
+   "hash": "a5a6833376742cbf9dd4695c6b6a57e3bc851af6b224ba87fce0774bceb8cbdd"
+  },
+  {
+   "n": 2936,
+   "uid": "st8595987|x|u3.5",
+   "recorded": "2026-12-23T23:12:40+00:00",
+   "match": "SpVgg 07 Elversberg - Eintracht Francfort",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.74,
+   "p": 0.736,
+   "start": "2027-01-13T20:30:00+00:00",
+   "hash": "3fbef155d02627d3c0975d7fb5a32d0f2d8deb842cbd30779b19f823b78ff552"
+  },
+  {
+   "n": 2937,
+   "uid": "st8595987|x|bttsN",
+   "recorded": "2026-12-23T23:12:40+00:00",
+   "match": "SpVgg 07 Elversberg - Eintracht Francfort",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.7,
+   "p": 0.4708,
+   "start": "2027-01-13T20:30:00+00:00",
+   "hash": "499c3278aedbbb8ea3aaaeecf2928255245e84f9eb81238d2349393a53e04bc9"
+  },
+  {
+   "n": 2938,
+   "uid": "st8595979|h2h|Bayer Leverkusen",
+   "recorded": "2026-12-23T23:12:40+00:00",
+   "match": "Bayern Munich - Bayer Leverkusen",
+   "selection": "Victoire Bayer Leverkusen",
+   "odds": 4.0,
+   "p": 0.2997,
+   "start": "2027-01-13T22:30:00+00:00",
+   "hash": "f8724ba964c20fd88a2b45b8d48f9a3231cabb14e534c663a3c8914f48832f59"
+  },
+  {
+   "n": 2939,
+   "uid": "st8595979|x|dcN2",
+   "recorded": "2026-12-23T23:12:40+00:00",
+   "match": "Bayern Munich - Bayer Leverkusen",
+   "selection": "Nul ou Bayer Leverkusen (N2)",
+   "odds": 1.99,
+   "p": 0.5337,
+   "start": "2027-01-13T22:30:00+00:00",
+   "hash": "4fb89016a2a5ab65357e7feb47379989d1ffac98f695be9b704e4434541f6c2c"
+  },
+  {
+   "n": 2940,
+   "uid": "st8595984|x|dcN2",
+   "recorded": "2026-12-23T23:12:40+00:00",
+   "match": "Union Berlin - SC Paderborn 07",
+   "selection": "Nul ou SC Paderborn 07 (N2)",
+   "odds": 1.46,
+   "p": 0.7124,
+   "start": "2027-01-13T22:30:00+00:00",
+   "hash": "95fb187e16b90a8531b0b17856793b3a919918daa80b4803204b274e09f193c5"
+  },
+  {
+   "n": 2941,
+   "uid": "st8742187|h2h|New Orleans Pelicans",
+   "recorded": "2026-12-23T23:12:40+00:00",
+   "match": "New Orleans Pelicans - Oklahoma City Thunder",
+   "selection": "Victoire New Orleans Pelicans",
+   "odds": 2.1,
+   "p": 0.4968,
+   "start": "2026-12-24T03:00:00+00:00",
+   "hash": "d39dac46c3c82ccc186af33cd0c373bff5c957baaf17daa51e8cf5fc7dc41b01"
+  },
+  {
+   "n": 2942,
+   "uid": "st8595979|h2h|Draw",
+   "recorded": "2026-12-23T23:12:40+00:00",
+   "match": "Bayern Munich - Bayer Leverkusen",
+   "selection": "Match nul",
+   "odds": 4.3,
+   "p": 0.2403,
+   "start": "2027-01-13T22:30:00+00:00",
+   "hash": "0c4201d6ec81253e9897bda4843f5d8f28be88b2964f51b17f8ceee8f58fac7a"
   }
  ],
  "summary": {
-  "updated": "2026-12-23T17:32:22+00:00",
+  "updated": "2026-12-23T23:12:40+00:00",
   "n": 2256,
   "wins": 893,
   "roi": -0.0678,
-  "pending": 637
+  "pending": 645
  }
 }
