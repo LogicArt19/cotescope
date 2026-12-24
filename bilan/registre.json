@@ -36956,13 +36956,35 @@
    "p": 0.2403,
    "start": "2027-01-13T22:30:00+00:00",
    "hash": "0c4201d6ec81253e9897bda4843f5d8f28be88b2964f51b17f8ceee8f58fac7a"
+  },
+  {
+   "n": 2943,
+   "uid": "st8739084|h2h|Oklahoma City Thunder",
+   "recorded": "2026-12-24T11:42:38+00:00",
+   "match": "Minnesota Timberwolves - Oklahoma City Thunder",
+   "selection": "Victoire Oklahoma City Thunder",
+   "odds": 2.45,
+   "p": 0.4586,
+   "start": "2026-12-26T01:00:00+00:00",
+   "hash": "02f3558e4dc58255f13d77734367066eafec2c27d23cd58c768d49fe692a03f1"
+  },
+  {
+   "n": 2944,
+   "uid": "st8739081|h2h|New York Knicks",
+   "recorded": "2026-12-24T11:42:38+00:00",
+   "match": "New York Knicks - San Antonio Spurs",
+   "selection": "Victoire New York Knicks",
+   "odds": 2.42,
+   "p": 0.427,
+   "start": "2026-12-25T17:00:00+00:00",
+   "hash": "a4147a64f512646a8d4a800a715edc1f6a9fcdb2b62f4397037791ea8c187871"
   }
  ],
  "summary": {
-  "updated": "2026-12-24T03:30:06+00:00",
+  "updated": "2026-12-24T11:42:38+00:00",
   "n": 2256,
   "wins": 893,
   "roi": -0.0678,
-  "pending": 645
+  "pending": 647
  }
 }
