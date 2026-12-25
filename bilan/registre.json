@@ -36978,13 +36978,90 @@
    "p": 0.427,
    "start": "2026-12-25T17:00:00+00:00",
    "hash": "a4147a64f512646a8d4a800a715edc1f6a9fcdb2b62f4397037791ea8c187871"
+  },
+  {
+   "n": 2945,
+   "uid": "st8522267|x|dnb1",
+   "recorded": "2026-12-25T14:01:45+00:00",
+   "match": "Lazio Rome - Inter Milan",
+   "selection": "Lazio Rome (remboursé si nul)",
+   "odds": 1.94,
+   "p": 0.6731,
+   "start": "2027-01-06T22:45:00+00:00",
+   "hash": "1437a75bfe279b2faa29b934a786e8c17825d886bb23fbf4e3a379f4ff228696"
+  },
+  {
+   "n": 2946,
+   "uid": "st8595979|x|dnb2",
+   "recorded": "2026-12-25T14:01:45+00:00",
+   "match": "Bayern Munich - Bayer Leverkusen",
+   "selection": "Bayer Leverkusen (remboursé si nul)",
+   "odds": 3.02,
+   "p": 0.3946,
+   "start": "2027-01-13T22:30:00+00:00",
+   "hash": "c037f8d195e8a3b97da297dc14c85e617189d6501aec50f6e2839d5984f7dcf9"
+  },
+  {
+   "n": 2947,
+   "uid": "st8595985|x|u1.5",
+   "recorded": "2026-12-25T14:01:45+00:00",
+   "match": "Cologne - Borussia Dortmund",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.5,
+   "p": 0.2674,
+   "start": "2027-01-12T22:30:00+00:00",
+   "hash": "8b0eeabbe02b8dd6a0f5bc10f01aec6af05859da9a418d7cef83feebbcdf394c"
+  },
+  {
+   "n": 2948,
+   "uid": "st8595983|x|u1.5",
+   "recorded": "2026-12-25T14:01:45+00:00",
+   "match": "Mayence - Hoffenheim",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.5,
+   "p": 0.2674,
+   "start": "2027-01-12T22:30:00+00:00",
+   "hash": "2c8c795f83fcbe16c91451852e6964b57c2c6b29ee985ca45ad37757bc56d997"
+  },
+  {
+   "n": 2949,
+   "uid": "st8595984|x|dnb2",
+   "recorded": "2026-12-25T14:01:45+00:00",
+   "match": "Union Berlin - SC Paderborn 07",
+   "selection": "SC Paderborn 07 (remboursé si nul)",
+   "odds": 1.85,
+   "p": 0.6282,
+   "start": "2027-01-13T22:30:00+00:00",
+   "hash": "ee33bd4cbb67e7b61977ba6e9406ed172559bdcb0a01aef6fc083eeb53469669"
+  },
+  {
+   "n": 2950,
+   "uid": "st8596110|h2h|Draw",
+   "recorded": "2026-12-25T14:01:45+00:00",
+   "match": "Stuttgart - Augsbourg",
+   "selection": "Match nul",
+   "odds": 4.2,
+   "p": 0.2446,
+   "start": "2027-01-09T17:30:00+00:00",
+   "hash": "ba6db4ce58f77566a81ffcb14848750e0aac8e72047646872336d901448ec408"
+  },
+  {
+   "n": 2951,
+   "uid": "st8739082|h2h|Boston Celtics",
+   "recorded": "2026-12-25T14:01:45+00:00",
+   "match": "Boston Celtics - Miami Heat",
+   "selection": "Victoire Boston Celtics",
+   "odds": 1.45,
+   "p": 0.704,
+   "start": "2026-12-25T19:30:00+00:00",
+   "hash": "9f552fd56a0ef4fe5ec434330aa3dfeb6d06da6a843a6ffa2bcd76d740f2bfcb"
   }
  ],
  "summary": {
-  "updated": "2026-12-25T06:20:17+00:00",
+  "updated": "2026-12-25T14:01:45+00:00",
   "n": 2256,
   "wins": 893,
   "roi": -0.0678,
-  "pending": 647
+  "pending": 654
  }
 }
