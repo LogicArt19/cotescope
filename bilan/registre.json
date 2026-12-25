@@ -37055,13 +37055,46 @@
    "p": 0.704,
    "start": "2026-12-25T19:30:00+00:00",
    "hash": "9f552fd56a0ef4fe5ec434330aa3dfeb6d06da6a843a6ffa2bcd76d740f2bfcb"
+  },
+  {
+   "n": 2952,
+   "uid": "9b2b8f1670af8c1e03edf1e9f5e2e2f7|x|u1.5",
+   "recorded": "2026-12-25T20:03:31+00:00",
+   "match": "Aston Villa - Leeds United",
+   "selection": "Moins de 1,5 buts",
+   "odds": 3.8,
+   "p": 0.2799,
+   "start": "2026-12-26T12:30:00+00:00",
+   "hash": "e8f8af6b545cc41dada354ac6c4f47065d2e894ab467b516993d9ecf9bdf7d43"
+  },
+  {
+   "n": 2953,
+   "uid": "66cb0f1b125af7ca4659af3183762b24|h2h|Draw",
+   "recorded": "2026-12-25T20:03:31+00:00",
+   "match": "Crystal Palace - Arsenal",
+   "selection": "Match nul",
+   "odds": 5.0,
+   "p": 0.2057,
+   "start": "2026-12-27T19:00:00+00:00",
+   "hash": "afe0320bd4e50e57226ab367f27423b2c8923debc1cd11dc85dd2d1d1f685351"
+  },
+  {
+   "n": 2954,
+   "uid": "9b2b8f1670af8c1e03edf1e9f5e2e2f7|totals|Under|2.5",
+   "recorded": "2026-12-25T20:03:31+00:00",
+   "match": "Aston Villa - Leeds United",
+   "selection": "Moins de 2,5 buts",
+   "odds": 1.94,
+   "p": 0.5345,
+   "start": "2026-12-26T12:30:00+00:00",
+   "hash": "060e5c7da4b76280dda2faadd6a224b79d87e8099bfd896c197f902ff71c7fee"
   }
  ],
  "summary": {
-  "updated": "2026-12-25T14:01:45+00:00",
+  "updated": "2026-12-25T20:03:31+00:00",
   "n": 2256,
   "wins": 893,
   "roi": -0.0678,
-  "pending": 654
+  "pending": 657
  }
 }
