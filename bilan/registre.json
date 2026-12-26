@@ -37121,13 +37121,90 @@
    "p": 0.5245,
    "start": "2027-01-15T22:45:00+00:00",
    "hash": "15fc2401c0a29fb20897bc8d5c266940c708487346bd97423d577f3bd79ff811"
+  },
+  {
+   "n": 2958,
+   "uid": "st8741872|h2h|Chicago Bulls",
+   "recorded": "2026-12-26T06:06:28+00:00",
+   "match": "Chicago Bulls - Detroit Pistons",
+   "selection": "Victoire Chicago Bulls",
+   "odds": 2.33,
+   "p": 0.6406,
+   "start": "2026-12-27T04:00:00+00:00",
+   "hash": "933bb2b9be9cef07e22c9945febd61982e06ccf4201c6462566f861629c7dc32"
+  },
+  {
+   "n": 2959,
+   "uid": "st8741874|h2h|LA Clippers",
+   "recorded": "2026-12-26T06:06:28+00:00",
+   "match": "LA Clippers - Memphis Grizzlies",
+   "selection": "Victoire LA Clippers",
+   "odds": 3.65,
+   "p": 0.3654,
+   "start": "2026-12-27T06:30:00+00:00",
+   "hash": "3229d568ca2ea377eb317f7a372b15b3a707d19e3e5b9f62c5daaefc4ffffcd1"
+  },
+  {
+   "n": 2960,
+   "uid": "st8742193|h2h|Charlotte Hornets",
+   "recorded": "2026-12-26T06:06:28+00:00",
+   "match": "Atlanta Hawks - Charlotte Hornets",
+   "selection": "Victoire Charlotte Hornets",
+   "odds": 2.63,
+   "p": 0.4872,
+   "start": "2026-12-26T23:30:00+00:00",
+   "hash": "9d2181e5f973648cecb351ea0c1245991b2b52bc354d709dc4a2af2eb8242715"
+  },
+  {
+   "n": 2961,
+   "uid": "st8741870|h2h|Brooklyn Nets",
+   "recorded": "2026-12-26T06:06:28+00:00",
+   "match": "Brooklyn Nets - New Orleans Pelicans",
+   "selection": "Victoire Brooklyn Nets",
+   "odds": 1.72,
+   "p": 0.715,
+   "start": "2026-12-27T02:00:00+00:00",
+   "hash": "a040e0834db6a2f38fbde3f9d12179ffc536b7ac5d1eff968ae124b7b208d6b4"
+  },
+  {
+   "n": 2962,
+   "uid": "st8741871|h2h|Orlando Magic",
+   "recorded": "2026-12-26T06:06:28+00:00",
+   "match": "Orlando Magic - Toronto Raptors",
+   "selection": "Victoire Orlando Magic",
+   "odds": 1.58,
+   "p": 0.7543,
+   "start": "2026-12-27T03:00:00+00:00",
+   "hash": "d4b949a78ecab1add32d9bc35b0185e27ea6f314d5275f55e8c66a3f9f5a9119"
+  },
+  {
+   "n": 2963,
+   "uid": "st8742194|h2h|Indiana Pacers",
+   "recorded": "2026-12-26T06:06:28+00:00",
+   "match": "Utah Jazz - Indiana Pacers",
+   "selection": "Victoire Indiana Pacers",
+   "odds": 1.65,
+   "p": 0.6613,
+   "start": "2026-12-27T01:00:00+00:00",
+   "hash": "c168ccfe66964df0ffd69d22e1e159a8aa42189d6798a3984f697c513fa47614"
+  },
+  {
+   "n": 2964,
+   "uid": "st8741873|h2h|Dallas Mavericks",
+   "recorded": "2026-12-26T06:06:28+00:00",
+   "match": "Dallas Mavericks - Phoenix Suns",
+   "selection": "Victoire Dallas Mavericks",
+   "odds": 1.59,
+   "p": 0.6613,
+   "start": "2026-12-27T04:00:00+00:00",
+   "hash": "b50d5cde9b3b2ba5f951e51d91a1ba0f0d68b6fab5ede8fb2e5352623ad2b31c"
   }
  ],
  "summary": {
-  "updated": "2026-12-26T00:11:07+00:00",
+  "updated": "2026-12-26T06:06:28+00:00",
   "n": 2256,
   "wins": 893,
   "roi": -0.0678,
-  "pending": 660
+  "pending": 667
  }
 }
