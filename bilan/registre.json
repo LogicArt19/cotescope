@@ -37198,13 +37198,321 @@
    "p": 0.6613,
    "start": "2026-12-27T04:00:00+00:00",
    "hash": "b50d5cde9b3b2ba5f951e51d91a1ba0f0d68b6fab5ede8fb2e5352623ad2b31c"
+  },
+  {
+   "n": 2965,
+   "uid": "7310b32b178552e3140f1a223f4cc683|h2h|Lazio",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Lazio - Inter Milan",
+   "selection": "Victoire Lazio",
+   "odds": 2.7,
+   "p": 0.5472,
+   "start": "2027-01-06T19:45:00+00:00",
+   "hash": "2473d7e1167f5b0d5126ddd945d4b4ac32296760b0d07131963f9bd9639e4a58"
+  },
+  {
+   "n": 2966,
+   "uid": "b124ae60cde9ff40726f7eba2d907def|h2h|Monza",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Genoa - Monza",
+   "selection": "Victoire Monza",
+   "odds": 2.9,
+   "p": 0.4819,
+   "start": "2027-01-05T17:30:00+00:00",
+   "hash": "7451541174101e3641ea716f178be14ec134a70db36d8a2ddcd9d9acfd7e24f9"
+  },
+  {
+   "n": 2967,
+   "uid": "1c1e591f0ac6bf2c661abd7b9fc1de5f|h2h|Draw",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Napoli - Cagliari",
+   "selection": "Match nul",
+   "odds": 4.5,
+   "p": 0.2972,
+   "start": "2027-01-07T19:45:00+00:00",
+   "hash": "a321c467e09e48a710870f5b335c57195062ae3063e8a2db6e33c03ff43af972"
+  },
+  {
+   "n": 2968,
+   "uid": "989d110066ffdff60bb7f6fce7c3df6c|x|o3.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Alavés - Real Sociedad",
+   "selection": "Plus de 3,5 buts",
+   "odds": 2.5,
+   "p": 0.5154,
+   "start": "2027-01-10T13:00:00+00:00",
+   "hash": "38924230f5fa1d98b62dcf94645dcccfadde01a796feb57c1b5e9af02bf0510c"
+  },
+  {
+   "n": 2969,
+   "uid": "989d110066ffdff60bb7f6fce7c3df6c|totals|Over|2.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Alavés - Real Sociedad",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.74,
+   "p": 0.7223,
+   "start": "2027-01-10T13:00:00+00:00",
+   "hash": "04ef429e501603340b08d7629bd08b9114e24f0888cf178ee033140d21004878"
+  },
+  {
+   "n": 2970,
+   "uid": "b124ae60cde9ff40726f7eba2d907def|x|dnb2",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Genoa - Monza",
+   "selection": "Monza (remboursé si nul)",
+   "odds": 1.94,
+   "p": 0.6435,
+   "start": "2027-01-05T17:30:00+00:00",
+   "hash": "4d7485f6af01c236ff3960000d5c8fb4a273d3d471d48719a78c370e0619f641"
+  },
+  {
+   "n": 2971,
+   "uid": "4884d49402c0dbdbce082a080b94d2eb|h2h|Torino",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Juventus - Torino",
+   "selection": "Victoire Torino",
+   "odds": 5.8,
+   "p": 0.2123,
+   "start": "2027-01-06T11:30:00+00:00",
+   "hash": "0ca491fe410e692aeb880bfacf92c3f1fcc2c92ee39d0a10d698802db0bfec97"
+  },
+  {
+   "n": 2972,
+   "uid": "3a22512dccf13c475e6592e80fc898e3|x|u1.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Aston Villa - Liverpool",
+   "selection": "Moins de 1,5 buts",
+   "odds": 5.6,
+   "p": 0.2166,
+   "start": "2026-12-30T20:15:00+00:00",
+   "hash": "70ae6e6fde73d0702f9577389f0e69dd7f75c71c8062e1d64a6211babf9d97e3"
+  },
+  {
+   "n": 2973,
+   "uid": "08cff1d61a4e243b19aa2953d8cae7d2|h2h|Bologna",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Frosinone - Bologna",
+   "selection": "Victoire Bologna",
+   "odds": 2.67,
+   "p": 0.4321,
+   "start": "2027-01-06T14:00:00+00:00",
+   "hash": "a78e4baa74ad790bfea60b27ab501f8d640c4c731b6d1688f9a7ea0ee034696a"
+  },
+  {
+   "n": 2974,
+   "uid": "3a22512dccf13c475e6592e80fc898e3|x|u3.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Aston Villa - Liverpool",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.74,
+   "p": 0.6725,
+   "start": "2026-12-30T20:15:00+00:00",
+   "hash": "c331050971b49ca8ebde1d7a79d380fdcd8bd942e8aff1d3ca188071420f786c"
+  },
+  {
+   "n": 2975,
+   "uid": "2b207bc77eba283e25b2bb032cefe72c|h2h|AC Milan",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "AC Milan - Fiorentina",
+   "selection": "Victoire AC Milan",
+   "odds": 1.7,
+   "p": 0.6708,
+   "start": "2027-01-05T19:45:00+00:00",
+   "hash": "dad4bd3bb87d96b4ccc8f6691e5702850533a8c88c019a264c8d83beabc4d333"
+  },
+  {
+   "n": 2976,
+   "uid": "b742c95cedca6239c2bef06a7f07c182|totals|Over|2.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Sassuolo - Udinese",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.84,
+   "p": 0.6134,
+   "start": "2027-01-07T17:30:00+00:00",
+   "hash": "ce89af52ec6b3229984d59682d87348bf45754e894bd3cda7a961cf8cf1b2515"
+  },
+  {
+   "n": 2977,
+   "uid": "3a22512dccf13c475e6592e80fc898e3|x|bttsN",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Aston Villa - Liverpool",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.67,
+   "p": 0.4314,
+   "start": "2026-12-30T20:15:00+00:00",
+   "hash": "370bc04204a59b216534c866c354877f186cafb25d494a4d2180ebdd87c91894"
+  },
+  {
+   "n": 2978,
+   "uid": "4884d49402c0dbdbce082a080b94d2eb|x|dnb2",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Juventus - Torino",
+   "selection": "Torino (remboursé si nul)",
+   "odds": 4.15,
+   "p": 0.2763,
+   "start": "2027-01-06T11:30:00+00:00",
+   "hash": "be49d46d9c24fec0ee9c4c3c4f71f2fd75cb684fa70712142519d3507e18338c"
+  },
+  {
+   "n": 2979,
+   "uid": "b124ae60cde9ff40726f7eba2d907def|totals|Over|2.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Genoa - Monza",
+   "selection": "Plus de 2,5 buts",
+   "odds": 2.03,
+   "p": 0.5498,
+   "start": "2027-01-05T17:30:00+00:00",
+   "hash": "6bb79ba9c35bde9b3fa76fca65353a18542e9a3fc5d166f10438e0953f73aa5f"
+  },
+  {
+   "n": 2980,
+   "uid": "3a22512dccf13c475e6592e80fc898e3|totals|Under|2.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Aston Villa - Liverpool",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.5,
+   "p": 0.4489,
+   "start": "2026-12-30T20:15:00+00:00",
+   "hash": "c6c6008756c8cb46081cf99d3ce3f84643b7fb3bf9879402f545352a6c6728de"
+  },
+  {
+   "n": 2981,
+   "uid": "291ea6f31719303791854ea42c92d209|totals|Under|2.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Elche CF - Getafe",
+   "selection": "Moins de 2,5 buts",
+   "odds": 1.51,
+   "p": 0.734,
+   "start": "2027-01-08T20:00:00+00:00",
+   "hash": "3c0323fa25e927b933a454c4fffedf48704408063aeade7bf4e263c00ead878f"
+  },
+  {
+   "n": 2982,
+   "uid": "b742c95cedca6239c2bef06a7f07c182|x|o4.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Sassuolo - Udinese",
+   "selection": "Plus de 4,5 buts",
+   "odds": 5.2,
+   "p": 0.2137,
+   "start": "2027-01-07T17:30:00+00:00",
+   "hash": "6f9c03893a7fc9128c8e18f0a588441ce7383254971984e583fae813e0a9bba7"
+  },
+  {
+   "n": 2983,
+   "uid": "1dc6e19e3fd0e539c492534f2d2db5c8|totals|Under|2.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Espanyol - Real Betis",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.03,
+   "p": 0.5382,
+   "start": "2027-01-10T15:15:00+00:00",
+   "hash": "9a155fb5181ab45193958bb4881529e0fc7817531992359d9072b277b290b6b8"
+  },
+  {
+   "n": 2984,
+   "uid": "b124ae60cde9ff40726f7eba2d907def|x|dcN2",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Genoa - Monza",
+   "selection": "Nul ou Monza (N2)",
+   "odds": 1.48,
+   "p": 0.7292,
+   "start": "2027-01-05T17:30:00+00:00",
+   "hash": "523bfa97aab2302081afab98acf1ac9ccb90ec08c2c1519cd1e636a829ae2a8a"
+  },
+  {
+   "n": 2985,
+   "uid": "739cf9c3fce5b48862ad154d767353af|h2h|Parma",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Lecce - Parma",
+   "selection": "Victoire Parma",
+   "odds": 3.5,
+   "p": 0.3091,
+   "start": "2027-01-06T14:00:00+00:00",
+   "hash": "1529f41659e62c2fa4bad915ab706f809a4a294a44fa370a990bd203dc7a0b97"
+  },
+  {
+   "n": 2986,
+   "uid": "4884d49402c0dbdbce082a080b94d2eb|x|bttsY",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Juventus - Torino",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.89,
+   "p": 0.5683,
+   "start": "2027-01-06T11:30:00+00:00",
+   "hash": "0ce568d5c10fbb610b68d3fd0f24ba18bec10edcd98ffd876a2bd3710b8413b8"
+  },
+  {
+   "n": 2987,
+   "uid": "b742c95cedca6239c2bef06a7f07c182|x|o3.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Sassuolo - Udinese",
+   "selection": "Plus de 3,5 buts",
+   "odds": 2.7,
+   "p": 0.3904,
+   "start": "2027-01-07T17:30:00+00:00",
+   "hash": "fc8f6871151138cd7074b93a0bf264aa153a1de09c8aff8fe5a1a251d51beff4"
+  },
+  {
+   "n": 2988,
+   "uid": "2b207bc77eba283e25b2bb032cefe72c|totals|Over|2.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "AC Milan - Fiorentina",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.66,
+   "p": 0.6358,
+   "start": "2027-01-05T19:45:00+00:00",
+   "hash": "87a93590aa8ee77a3c5000132e57a529d229c3af371aad06eb0a79bae7cba007"
+  },
+  {
+   "n": 2989,
+   "uid": "50a4b42d2076075a7c8685b5faa5409d|x|u3.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Venezia - AS Roma",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.51,
+   "p": 0.6832,
+   "start": "2027-01-05T17:30:00+00:00",
+   "hash": "529fb211ad4730ddf74b1b8ba181e2b3d413f260ba69689e2fb6490aaa889604"
+  },
+  {
+   "n": 2990,
+   "uid": "b742c95cedca6239c2bef06a7f07c182|x|bttsY",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Sassuolo - Udinese",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.64,
+   "p": 0.6244,
+   "start": "2027-01-07T17:30:00+00:00",
+   "hash": "fdc375902d0491a14d91e6704c6fbbe80d751585386cf931529b16256d235e11"
+  },
+  {
+   "n": 2991,
+   "uid": "2b207bc77eba283e25b2bb032cefe72c|x|o4.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "AC Milan - Fiorentina",
+   "selection": "Plus de 4,5 buts",
+   "odds": 4.4,
+   "p": 0.2331,
+   "start": "2027-01-05T19:45:00+00:00",
+   "hash": "e269fd839067b379e6a5d2c89dbf3bffd10bf8b9a00719489e9e0548d5d1fbf8"
+  },
+  {
+   "n": 2992,
+   "uid": "cb14a508b51ad0cb8f7682f416f6ad24|x|u3.5",
+   "recorded": "2026-12-26T13:23:42+00:00",
+   "match": "Athletic Bilbao - Villarreal",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.51,
+   "p": 0.6796,
+   "start": "2027-01-10T17:30:00+00:00",
+   "hash": "8158c4ebfeb2b2385053299f32d5dd30da9c5825f3e6a42161d8f951b126d856"
   }
  ],
  "summary": {
-  "updated": "2026-12-26T06:06:28+00:00",
+  "updated": "2026-12-26T13:23:42+00:00",
   "n": 2256,
   "wins": 893,
   "roi": -0.0678,
-  "pending": 667
+  "pending": 695
  }
 }
