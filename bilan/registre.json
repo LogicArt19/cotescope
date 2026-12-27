@@ -37664,13 +37664,244 @@
    "p": 0.5842,
    "start": "2027-01-16T19:45:00+00:00",
    "hash": "ff561df2f90477eeb09315bca9b7578ddf6f65608317d3d34738957929ca0c1b"
+  },
+  {
+   "n": 3001,
+   "uid": "st8741885|h2h|LA Clippers",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "LA Clippers - Philadelphie 76ers",
+   "selection": "Victoire LA Clippers",
+   "odds": 3.83,
+   "p": 0.4936,
+   "start": "2026-12-28T04:00:00+00:00",
+   "hash": "83fe1313972edf1ceefd70be1d183dd347e661b0b2dca1a5ff1ae67947f9ee30"
+  },
+  {
+   "n": 3002,
+   "uid": "65fb374c9824e5fc73c075002d5bf2d9|x|o4.5",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Brentford - Crystal Palace",
+   "selection": "Plus de 4,5 buts",
+   "odds": 4.3,
+   "p": 0.3582,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "8a9a93086de2f8d184144ba744197854280efa4e6bdd9f460db0e3c7585d9eb4"
+  },
+  {
+   "n": 3003,
+   "uid": "65fb374c9824e5fc73c075002d5bf2d9|x|o3.5",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Brentford - Crystal Palace",
+   "selection": "Plus de 3,5 buts",
+   "odds": 2.54,
+   "p": 0.5535,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "bf61fe5d3d77c44fd2469fe0ed8f9b16d4872dd8d28a7400b029f3b028aadc4b"
+  },
+  {
+   "n": 3004,
+   "uid": "6776264263d5e568f589adf3611aea7b|h2h|Newcastle United",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Chelsea - Newcastle United",
+   "selection": "Victoire Newcastle United",
+   "odds": 3.4,
+   "p": 0.4056,
+   "start": "2027-01-03T14:00:00+00:00",
+   "hash": "a1140ca29b38303bc7d37473a5fabfb8e721d8eb033730cfc92f4fba01da6eb8"
+  },
+  {
+   "n": 3005,
+   "uid": "6776264263d5e568f589adf3611aea7b|x|dnb2",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Chelsea - Newcastle United",
+   "selection": "Newcastle United (remboursé si nul)",
+   "odds": 2.32,
+   "p": 0.5368,
+   "start": "2027-01-03T14:00:00+00:00",
+   "hash": "cd8dc4d76e4c219db569695e27f29f4dea555dc19b474829c35c3c984a805d83"
+  },
+  {
+   "n": 3006,
+   "uid": "463e4b62d1ce56e5db8c960ad4543782|h2h|Brighton and Hove Albion",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Brighton and Hove Albion - Manchester United",
+   "selection": "Victoire Brighton and Hove Albion",
+   "odds": 1.69,
+   "p": 0.7322,
+   "start": "2027-01-02T12:30:00+00:00",
+   "hash": "c3d146101ba7d7896576072e4371a9f7400fc1f4981aedc0c979dbbb8b69e8e5"
+  },
+  {
+   "n": 3007,
+   "uid": "st8741884|h2h|Golden State Warriors",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Golden State Warriors - Minnesota Timberwolves",
+   "selection": "Victoire Golden State Warriors",
+   "odds": 2.07,
+   "p": 0.5793,
+   "start": "2026-12-28T03:30:00+00:00",
+   "hash": "1d25576bf6e9931d74455cbc0742955694cf68133c68f1b20e598086c5d9d89c"
+  },
+  {
+   "n": 3008,
+   "uid": "abc1f8407d11fdad443f46c5e26ae3ed|h2h|Aston Villa",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Bournemouth - Aston Villa",
+   "selection": "Victoire Aston Villa",
+   "odds": 2.77,
+   "p": 0.421,
+   "start": "2027-01-02T17:30:00+00:00",
+   "hash": "69e42c43e0772f5c395279a4702f018d5d0293966464914b4a9d55487ffcf99c"
+  },
+  {
+   "n": 3009,
+   "uid": "65fb374c9824e5fc73c075002d5bf2d9|totals|Over|2.5",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Brentford - Crystal Palace",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.55,
+   "p": 0.7521,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "fe91c6fc5de647450fe02d18e3341711c08252b96c1f57a7caa8b15fdbfd3192"
+  },
+  {
+   "n": 3010,
+   "uid": "st8741886|h2h|Memphis Grizzlies",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Los Angeles Lakers - Memphis Grizzlies",
+   "selection": "Victoire Memphis Grizzlies",
+   "odds": 2.15,
+   "p": 0.5446,
+   "start": "2026-12-28T04:00:00+00:00",
+   "hash": "0705ce3413868b8bbf6bad9b0594707c212fbaacd230d1448032ccf554a5e31e"
+  },
+  {
+   "n": 3011,
+   "uid": "463e4b62d1ce56e5db8c960ad4543782|x|bttsN",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Brighton and Hove Albion - Manchester United",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.18,
+   "p": 0.5302,
+   "start": "2027-01-02T12:30:00+00:00",
+   "hash": "191a050520b048d5780e97c28a83a2034c50fecae2b833887bbac64620f385f5"
+  },
+  {
+   "n": 3012,
+   "uid": "abc1f8407d11fdad443f46c5e26ae3ed|x|dnb2",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Bournemouth - Aston Villa",
+   "selection": "Aston Villa (remboursé si nul)",
+   "odds": 1.94,
+   "p": 0.5632,
+   "start": "2027-01-02T17:30:00+00:00",
+   "hash": "674f4901150ade973ad2222b953479e59e4effccb2c6fcbe5a0bf6305aa06701"
+  },
+  {
+   "n": 3013,
+   "uid": "71ae98755d91051c7f0644ef3f811520|x|dnb2",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Manchester City - Tottenham Hotspur",
+   "selection": "Tottenham Hotspur (remboursé si nul)",
+   "odds": 3.45,
+   "p": 0.3202,
+   "start": "2027-01-03T16:30:00+00:00",
+   "hash": "c2bab774440bd9a44ebff6f0e27546ced0b052cf20507b53cf6bf9ca8f6ccf59"
+  },
+  {
+   "n": 3014,
+   "uid": "st8741879|h2h|Orlando Magic",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Orlando Magic - Milwaukee Bucks",
+   "selection": "Victoire Orlando Magic",
+   "odds": 1.31,
+   "p": 0.8335,
+   "start": "2026-12-28T01:00:00+00:00",
+   "hash": "e4e437eaa0c7f4e9e0c9c850650c2d4c5950feb54f256c4bbd563ec908392d6f"
+  },
+  {
+   "n": 3015,
+   "uid": "65fb374c9824e5fc73c075002d5bf2d9|h2h|Brentford",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Brentford - Crystal Palace",
+   "selection": "Victoire Brentford",
+   "odds": 1.52,
+   "p": 0.7013,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "8eb3ccfe17833a9239157cf2b4d3bd9e6a5c4702a6e4ddfa40ad33d5d68ab51c"
+  },
+  {
+   "n": 3016,
+   "uid": "65fb374c9824e5fc73c075002d5bf2d9|x|bttsY",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Brentford - Crystal Palace",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.64,
+   "p": 0.6458,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "c4213968bc8aed51dcb8f59c1ee8d716c4eabd03e6202ea0d57cfd67d01ff0a0"
+  },
+  {
+   "n": 3017,
+   "uid": "b8a1f873d3951ef7d81eac51e422e5e3|x|bttsY",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Arsenal - Ipswich Town",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.99,
+   "p": 0.5181,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "efecb5a56eaf73b535a3ef557649fb26fc12d9efed80a26e6acd63e55748cc76"
+  },
+  {
+   "n": 3018,
+   "uid": "13207f9928ae7f8b9c7649a7cd22d9db|h2h|Leeds United",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Leeds United - Everton",
+   "selection": "Victoire Leeds United",
+   "odds": 1.74,
+   "p": 0.5983,
+   "start": "2027-01-01T20:00:00+00:00",
+   "hash": "ec917908bc10673be188a1f8edb9a239cff193b0ed6f8a5cb6cb11f457eb8735"
+  },
+  {
+   "n": 3019,
+   "uid": "71ae98755d91051c7f0644ef3f811520|h2h|Draw",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Manchester City - Tottenham Hotspur",
+   "selection": "Match nul",
+   "odds": 4.1,
+   "p": 0.2575,
+   "start": "2027-01-03T16:30:00+00:00",
+   "hash": "208ebf4c22852159b7cca85b01e0fdf904d7dd0900939b9da3982f3c07e37bb1"
+  },
+  {
+   "n": 3020,
+   "uid": "st8741880|h2h|Sacramento Kings",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Sacramento Kings - Utah Jazz",
+   "selection": "Victoire Sacramento Kings",
+   "odds": 2.15,
+   "p": 0.4904,
+   "start": "2026-12-28T01:00:00+00:00",
+   "hash": "3cc89413d4be966b8acd3d325a59d285b1bde69fadd9dfe999362893478bb909"
+  },
+  {
+   "n": 3021,
+   "uid": "st8741881|h2h|Detroit Pistons",
+   "recorded": "2026-12-27T09:02:25+00:00",
+   "match": "Detroit Pistons - Portland Trail Blazers",
+   "selection": "Victoire Detroit Pistons",
+   "odds": 1.62,
+   "p": 0.6376,
+   "start": "2026-12-28T02:00:00+00:00",
+   "hash": "3ee7a3c78fe6e40ef4460a4da9d104528231ef544f32d2cca3de46e3b18b141d"
   }
  ],
  "summary": {
-  "updated": "2026-12-27T01:44:29+00:00",
+  "updated": "2026-12-27T09:02:25+00:00",
   "n": 2291,
   "wins": 908,
   "roi": -0.0668,
-  "pending": 668
+  "pending": 689
  }
 }
