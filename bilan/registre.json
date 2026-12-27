@@ -30344,7 +30344,9 @@
    "odds": 3.5,
    "p": 0.3996,
    "start": "2026-12-27T16:30:00+00:00",
-   "hash": "61fa7ef240c064f6678b3377dff69340cf4f4f71fee386cb48f4ffcdb3073335"
+   "hash": "61fa7ef240c064f6678b3377dff69340cf4f4f71fee386cb48f4ffcdb3073335",
+   "status": "lost",
+   "score": "2-0"
   },
   {
    "n": 2368,
@@ -30815,7 +30817,9 @@
    "odds": 1.76,
    "p": 0.6565,
    "start": "2026-12-27T16:30:00+00:00",
-   "hash": "367b90cd5ef484cacdb2b0964d90bb9a4259b035c1637f337b4127b61aa25ead"
+   "hash": "367b90cd5ef484cacdb2b0964d90bb9a4259b035c1637f337b4127b61aa25ead",
+   "status": "lost",
+   "score": "2-0"
   },
   {
    "n": 2407,
@@ -30850,7 +30854,9 @@
    "odds": 2.09,
    "p": 0.5415,
    "start": "2026-12-27T16:30:00+00:00",
-   "hash": "5194f2eb54575c932b4e17d24bbfd0f5ea77a954899d37e4a19d4fcc36692641"
+   "hash": "5194f2eb54575c932b4e17d24bbfd0f5ea77a954899d37e4a19d4fcc36692641",
+   "status": "lost",
+   "score": "2-0"
   },
   {
    "n": 2410,
@@ -37986,13 +37992,123 @@
    "p": 0.3028,
    "start": "2027-01-02T15:00:00+00:00",
    "hash": "9e38219f3c5bf9ed9dca21b3d4081a23f59a27436fb6bb4380b5bf2a3bf0d54a"
+  },
+  {
+   "n": 3029,
+   "uid": "f69bcbb10d453d6a3c5305de798748d5|h2h|Lorient",
+   "recorded": "2026-12-27T20:56:18+00:00",
+   "match": "Lyon - Lorient",
+   "selection": "Victoire Lorient",
+   "odds": 3.9,
+   "p": 0.3599,
+   "start": "2027-01-17T19:45:00+00:00",
+   "hash": "42bb7fd7dcacd5f8b780721dfa643a830ec76cdf2921e6e7265ac483e4140ea0"
+  },
+  {
+   "n": 3030,
+   "uid": "c12d70bdcf91c085276f16d4bcd0e6a1|totals|Under|2.5",
+   "recorded": "2026-12-27T20:56:18+00:00",
+   "match": "Paris FC - Toulouse",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.23,
+   "p": 0.5874,
+   "start": "2027-01-17T14:00:00+00:00",
+   "hash": "a62e817e5212fee4dcbe761727fa9185603775158450ad266bc6c4a096d27663"
+  },
+  {
+   "n": 3031,
+   "uid": "296dabe912818487b898c2d59f082a78|x|dcN2",
+   "recorded": "2026-12-27T20:56:18+00:00",
+   "match": "AS Monaco - Brest",
+   "selection": "Nul ou Brest (N2)",
+   "odds": 2.09,
+   "p": 0.6217,
+   "start": "2027-01-17T16:15:00+00:00",
+   "hash": "e323ee32a468f6ae82e5bfe3c23263ba90064fdcd29d6aa77f973471da03ea46"
+  },
+  {
+   "n": 3032,
+   "uid": "6776264263d5e568f589adf3611aea7b|x|dcN2",
+   "recorded": "2026-12-27T20:56:18+00:00",
+   "match": "Chelsea - Newcastle United",
+   "selection": "Nul ou Newcastle United (N2)",
+   "odds": 1.81,
+   "p": 0.645,
+   "start": "2027-01-03T14:00:00+00:00",
+   "hash": "e04bb291426520eeea0f3e165b79f7875e1e6814a798edc12a9405e59aa178f9"
+  },
+  {
+   "n": 3033,
+   "uid": "c12d70bdcf91c085276f16d4bcd0e6a1|x|u3.5",
+   "recorded": "2026-12-27T20:56:18+00:00",
+   "match": "Paris FC - Toulouse",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.42,
+   "p": 0.7927,
+   "start": "2027-01-17T14:00:00+00:00",
+   "hash": "1c820222d843f0ae408c1227ad18acfed20378e37d864647562c0e54e1cb3836"
+  },
+  {
+   "n": 3034,
+   "uid": "c12d70bdcf91c085276f16d4bcd0e6a1|x|bttsN",
+   "recorded": "2026-12-27T20:56:18+00:00",
+   "match": "Paris FC - Toulouse",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.03,
+   "p": 0.5382,
+   "start": "2027-01-17T14:00:00+00:00",
+   "hash": "fbf9b8c750e9b02adce5c3042cc6a117883729155d2efd7b7a8a3b9fd27d3c87"
+  },
+  {
+   "n": 3035,
+   "uid": "c12d70bdcf91c085276f16d4bcd0e6a1|x|dcN2",
+   "recorded": "2026-12-27T20:56:18+00:00",
+   "match": "Paris FC - Toulouse",
+   "selection": "Nul ou Toulouse (N2)",
+   "odds": 1.99,
+   "p": 0.5408,
+   "start": "2027-01-17T14:00:00+00:00",
+   "hash": "b5a3d1d873221ebcd02b69c244f7ec67d3289c73fb0e2bc072ebcaf8cd474802"
+  },
+  {
+   "n": 3036,
+   "uid": "f69bcbb10d453d6a3c5305de798748d5|h2h|Draw",
+   "recorded": "2026-12-27T20:56:18+00:00",
+   "match": "Lyon - Lorient",
+   "selection": "Match nul",
+   "odds": 3.35,
+   "p": 0.321,
+   "start": "2027-01-17T19:45:00+00:00",
+   "hash": "c6e9575918ca845e171cc8476d732228541f679d45f2bdeeb441995c6a714194"
+  },
+  {
+   "n": 3037,
+   "uid": "13207f9928ae7f8b9c7649a7cd22d9db|x|dnb1",
+   "recorded": "2026-12-27T20:56:18+00:00",
+   "match": "Leeds United - Everton",
+   "selection": "Leeds United (remboursé si nul)",
+   "odds": 1.3,
+   "p": 0.7926,
+   "start": "2027-01-01T20:00:00+00:00",
+   "hash": "d473bd002edc1a6e6428f98c37408b452f539f726419d965f0fbb054d62c7de6"
+  },
+  {
+   "n": 3038,
+   "uid": "71ae98755d91051c7f0644ef3f811520|x|dcN2",
+   "recorded": "2026-12-27T20:56:18+00:00",
+   "match": "Manchester City - Tottenham Hotspur",
+   "selection": "Nul ou Tottenham Hotspur (N2)",
+   "odds": 2.12,
+   "p": 0.4879,
+   "start": "2027-01-03T16:30:00+00:00",
+   "hash": "cfe352527b1eb5529ce9b531bbbb21957a45e7e7d8fa13f0300e8977f0bc2e69"
   }
  ],
  "summary": {
-  "updated": "2026-12-27T16:27:23+00:00",
-  "n": 2298,
+  "updated": "2026-12-27T20:56:18+00:00",
+  "n": 2301,
   "wins": 911,
-  "roi": -0.0673,
-  "pending": 689
+  "roi": -0.0685,
+  "pending": 696
  }
 }
