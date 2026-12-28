@@ -30525,7 +30525,9 @@
    "odds": 4.6,
    "p": 0.2767,
    "start": "2026-12-27T19:00:00+00:00",
-   "hash": "26e266094685b1099ec27e31464c6fb34177f9edebe7913652c0282820bea0dc"
+   "hash": "26e266094685b1099ec27e31464c6fb34177f9edebe7913652c0282820bea0dc",
+   "status": "void",
+   "score": "1-1"
   },
   {
    "n": 2383,
@@ -30734,7 +30736,9 @@
    "odds": 2.78,
    "p": 0.429,
    "start": "2026-12-27T19:00:00+00:00",
-   "hash": "10884bea4c76f6675ddf13da2fd7eaa56f37ed4ed4beb0513f726d3c3ebe7c03"
+   "hash": "10884bea4c76f6675ddf13da2fd7eaa56f37ed4ed4beb0513f726d3c3ebe7c03",
+   "status": "won",
+   "score": "1-1"
   },
   {
    "n": 2400,
@@ -31383,7 +31387,9 @@
    "odds": 1.69,
    "p": 0.6123,
    "start": "2026-12-27T19:00:00+00:00",
-   "hash": "85fbe4af50cb56904bbef167a0fcb0ffc335f427f4349d03ebb7693ab6047b4c"
+   "hash": "85fbe4af50cb56904bbef167a0fcb0ffc335f427f4349d03ebb7693ab6047b4c",
+   "status": "won",
+   "score": "1-1"
   },
   {
    "n": 2453,
@@ -32973,7 +32979,9 @@
    "odds": 4.13,
    "p": 0.273,
    "start": "2026-12-27T19:00:00+00:00",
-   "hash": "9ed38795b4ac0b80a768dc342ed42b9f65eeeaf1d11e3099528687e57031a2c8"
+   "hash": "9ed38795b4ac0b80a768dc342ed42b9f65eeeaf1d11e3099528687e57031a2c8",
+   "status": "lost",
+   "score": "1-1"
   },
   {
    "n": 2585,
@@ -33209,7 +33217,9 @@
    "odds": 1.55,
    "p": 0.6777,
    "start": "2026-12-27T19:00:00+00:00",
-   "hash": "045012fca79c47292d1e82e9cb1d15c4fcf00dc116803c9ac1c5ae45dcdb0495"
+   "hash": "045012fca79c47292d1e82e9cb1d15c4fcf00dc116803c9ac1c5ae45dcdb0495",
+   "status": "lost",
+   "score": "1-1"
   },
   {
    "n": 2605,
@@ -33220,7 +33230,9 @@
    "odds": 2.3,
    "p": 0.4616,
    "start": "2026-12-27T19:00:00+00:00",
-   "hash": "38ac828fe4d191eee314a1da99df886dadbb89e2ef09603e9ff2a9c0c1f90991"
+   "hash": "38ac828fe4d191eee314a1da99df886dadbb89e2ef09603e9ff2a9c0c1f90991",
+   "status": "lost",
+   "score": "1-1"
   },
   {
    "n": 2606,
@@ -36100,7 +36112,9 @@
    "odds": 6.0,
    "p": 0.1768,
    "start": "2026-12-27T19:00:00+00:00",
-   "hash": "abedfe6ca86248182fe184e9deb1249376c230c3afea734c44068aeb846df5f5"
+   "hash": "abedfe6ca86248182fe184e9deb1249376c230c3afea734c44068aeb846df5f5",
+   "status": "lost",
+   "score": "1-1"
   },
   {
    "n": 2858,
@@ -37164,7 +37178,9 @@
    "odds": 5.0,
    "p": 0.2057,
    "start": "2026-12-27T19:00:00+00:00",
-   "hash": "afe0320bd4e50e57226ab367f27423b2c8923debc1cd11dc85dd2d1d1f685351"
+   "hash": "afe0320bd4e50e57226ab367f27423b2c8923debc1cd11dc85dd2d1d1f685351",
+   "status": "won",
+   "score": "1-1"
   },
   {
    "n": 2954,
@@ -38102,13 +38118,46 @@
    "p": 0.4879,
    "start": "2027-01-03T16:30:00+00:00",
    "hash": "cfe352527b1eb5529ce9b531bbbb21957a45e7e7d8fa13f0300e8977f0bc2e69"
+  },
+  {
+   "n": 3039,
+   "uid": "f69bcbb10d453d6a3c5305de798748d5|totals|Under|2.5",
+   "recorded": "2026-12-28T01:24:01+00:00",
+   "match": "Lyon - Lorient",
+   "selection": "Moins de 2,5 buts",
+   "odds": 1.84,
+   "p": 0.6771,
+   "start": "2027-01-17T19:45:00+00:00",
+   "hash": "4e96c92ff23bc8461f093b052a0cdec435bdf2f3c030079e57eb2c8c7221757d"
+  },
+  {
+   "n": 3040,
+   "uid": "f69bcbb10d453d6a3c5305de798748d5|x|dcN2",
+   "recorded": "2026-12-28T01:24:01+00:00",
+   "match": "Lyon - Lorient",
+   "selection": "Nul ou Lorient (N2)",
+   "odds": 1.78,
+   "p": 0.6749,
+   "start": "2027-01-17T19:45:00+00:00",
+   "hash": "ced1e989efd1a8edf5b0b95d7020c81d9cf0d1e49349bd944425f042e9323935"
+  },
+  {
+   "n": 3041,
+   "uid": "f69bcbb10d453d6a3c5305de798748d5|x|bttsN",
+   "recorded": "2026-12-28T01:24:01+00:00",
+   "match": "Lyon - Lorient",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 1.89,
+   "p": 0.6014,
+   "start": "2027-01-17T19:45:00+00:00",
+   "hash": "8f8d58a5ec22b2d6008e499956c138b7a6d2daa17f220b32d34c5f064021ff6e"
   }
  ],
  "summary": {
-  "updated": "2026-12-27T20:56:18+00:00",
-  "n": 2301,
-  "wins": 911,
-  "roi": -0.0685,
-  "pending": 696
+  "updated": "2026-12-28T01:24:01+00:00",
+  "n": 2308,
+  "wins": 914,
+  "roi": -0.0672,
+  "pending": 691
  }
 }
