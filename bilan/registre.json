@@ -38173,13 +38173,101 @@
    "p": 0.4396,
    "start": "2026-12-29T01:30:00+00:00",
    "hash": "55002bf0e8367b79173afe3365a6697913e2492be982c42e7c405addd872f8c0"
+  },
+  {
+   "n": 3044,
+   "uid": "11f8dde7b5944d106be79aee8c88f4db|x|dnb1",
+   "recorded": "2026-12-28T19:18:05+00:00",
+   "match": "Hull City - Leeds United",
+   "selection": "Hull City (remboursé si nul)",
+   "odds": 3.02,
+   "p": 0.5481,
+   "start": "2026-12-29T19:30:00+00:00",
+   "hash": "9cff798837bae52f8660a20bf59ab06c7ae4bc20a2b662abb58593256bb275bb"
+  },
+  {
+   "n": 3045,
+   "uid": "548e3a827dcbe0ca258fc8b87c6cf651|x|o4.5",
+   "recorded": "2026-12-28T19:18:05+00:00",
+   "match": "AS Roma - Frosinone",
+   "selection": "Plus de 4,5 buts",
+   "odds": 2.23,
+   "p": 0.5678,
+   "start": "2027-01-02T17:00:00+00:00",
+   "hash": "95948a5e41d6fa29ff094b0b0138321dcf289b6ae337fe0e6109e74fd5687feb"
+  },
+  {
+   "n": 3046,
+   "uid": "ffc65ae8ead9100f9beb4b2f1733b70f|x|dcN2",
+   "recorded": "2026-12-28T19:18:05+00:00",
+   "match": "Sunderland - Hull City",
+   "selection": "Nul ou Hull City (N2)",
+   "odds": 1.67,
+   "p": 0.7282,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "e6e1a8d0d3df9b917a880f0f4cd1d3527bdf986f8313ef68e4a441e77ddceddc"
+  },
+  {
+   "n": 3047,
+   "uid": "548e3a827dcbe0ca258fc8b87c6cf651|x|o3.5",
+   "recorded": "2026-12-28T19:18:05+00:00",
+   "match": "AS Roma - Frosinone",
+   "selection": "Plus de 3,5 buts",
+   "odds": 1.48,
+   "p": 0.7414,
+   "start": "2027-01-02T17:00:00+00:00",
+   "hash": "91253d550abf2a0754384e11e4c678bf65703cffb6f3066b1f626f0edb9a8b44"
+  },
+  {
+   "n": 3048,
+   "uid": "548e3a827dcbe0ca258fc8b87c6cf651|x|bttsY",
+   "recorded": "2026-12-28T19:18:05+00:00",
+   "match": "AS Roma - Frosinone",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.31,
+   "p": 0.798,
+   "start": "2027-01-02T17:00:00+00:00",
+   "hash": "2f89f9c5c65e11c3ce8c39aed7923cf5f900676ead5bae7ad7da9c6bb642a951"
+  },
+  {
+   "n": 3049,
+   "uid": "st8741890|h2h|Denver Nuggets",
+   "recorded": "2026-12-28T19:18:05+00:00",
+   "match": "Denver Nuggets - Minnesota Timberwolves",
+   "selection": "Victoire Denver Nuggets",
+   "odds": 1.46,
+   "p": 0.7204,
+   "start": "2026-12-29T04:30:00+00:00",
+   "hash": "e80bc2c3ba8f99735b88dbebf1f16f81ff1ffaf1b957db3abf2e5c3febade46d"
+  },
+  {
+   "n": 3050,
+   "uid": "9c2249676e25040a6e28e430b8067ed3|x|dc1N",
+   "recorded": "2026-12-28T19:18:05+00:00",
+   "match": "Ipswich Town - Chelsea",
+   "selection": "Ipswich Town ou nul (1N)",
+   "odds": 2.12,
+   "p": 0.485,
+   "start": "2026-12-30T20:15:00+00:00",
+   "hash": "0251d6271e18d1cadf185982a0da5f017c33b2c23ea532ab33c52b49b1644ba3"
+  },
+  {
+   "n": 3051,
+   "uid": "bcbe960e6a5b39536305f784e72be6c9|h2h|Draw",
+   "recorded": "2026-12-28T19:18:05+00:00",
+   "match": "Everton - Manchester City",
+   "selection": "Match nul",
+   "odds": 4.2,
+   "p": 0.2448,
+   "start": "2026-12-29T20:15:00+00:00",
+   "hash": "9960870932c3d21ee8d86326adf1ebaaeae98b16fe400ca3df763661ce2cccc3"
   }
  ],
  "summary": {
-  "updated": "2026-12-28T08:24:37+00:00",
+  "updated": "2026-12-28T19:18:05+00:00",
   "n": 2308,
   "wins": 914,
   "roi": -0.0672,
-  "pending": 693
+  "pending": 701
  }
 }
