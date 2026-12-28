@@ -38151,13 +38151,35 @@
    "p": 0.6014,
    "start": "2027-01-17T19:45:00+00:00",
    "hash": "8f8d58a5ec22b2d6008e499956c138b7a6d2daa17f220b32d34c5f064021ff6e"
+  },
+  {
+   "n": 3042,
+   "uid": "st8741889|h2h|Golden State Warriors",
+   "recorded": "2026-12-28T08:24:37+00:00",
+   "match": "Phoenix Suns - Golden State Warriors",
+   "selection": "Victoire Golden State Warriors",
+   "odds": 4.05,
+   "p": 0.4586,
+   "start": "2026-12-29T03:00:00+00:00",
+   "hash": "7378c601f2c00dee4ff74eecc82411577b9cd0df3a49a03f23c46ea5df058a1b"
+  },
+  {
+   "n": 3043,
+   "uid": "st8741887|h2h|New Orleans Pelicans",
+   "recorded": "2026-12-28T08:24:37+00:00",
+   "match": "Toronto Raptors - New Orleans Pelicans",
+   "selection": "Victoire New Orleans Pelicans",
+   "odds": 2.52,
+   "p": 0.4396,
+   "start": "2026-12-29T01:30:00+00:00",
+   "hash": "55002bf0e8367b79173afe3365a6697913e2492be982c42e7c405addd872f8c0"
   }
  ],
  "summary": {
-  "updated": "2026-12-28T01:24:01+00:00",
+  "updated": "2026-12-28T08:24:37+00:00",
   "n": 2308,
   "wins": 914,
   "roi": -0.0672,
-  "pending": 691
+  "pending": 693
  }
 }
