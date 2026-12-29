@@ -38679,13 +38679,24 @@
    "p": 0.232,
    "start": "2027-01-06T11:30:00+00:00",
    "hash": "42f8c28c01863f0cf72aef77b27ef47f915b4321f69f7578e5b3d443cc377d84"
+  },
+  {
+   "n": 3090,
+   "uid": "st8595982|h2h|Draw",
+   "recorded": "2026-12-29T19:08:58+00:00",
+   "match": "Augsbourg - Borussia Mönchengladbach",
+   "selection": "Match nul",
+   "odds": 4.2,
+   "p": 0.2468,
+   "start": "2027-01-12T22:30:00+00:00",
+   "hash": "c3e4c4bad4bbde0f689fa933e640ce16796632a2fcf96a4aa5ec2a98d45d1cf1"
   }
  ],
  "summary": {
-  "updated": "2026-12-29T11:17:28+00:00",
+  "updated": "2026-12-29T19:08:58+00:00",
   "n": 2308,
   "wins": 914,
   "roi": -0.0672,
-  "pending": 739
+  "pending": 740
  }
 }
