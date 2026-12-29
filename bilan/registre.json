@@ -38261,13 +38261,178 @@
    "p": 0.2448,
    "start": "2026-12-29T20:15:00+00:00",
    "hash": "9960870932c3d21ee8d86326adf1ebaaeae98b16fe400ca3df763661ce2cccc3"
+  },
+  {
+   "n": 3052,
+   "uid": "ffc65ae8ead9100f9beb4b2f1733b70f|x|dnb2",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Sunderland - Hull City",
+   "selection": "Hull City (remboursé si nul)",
+   "odds": 2.44,
+   "p": 0.5855,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "0e40ee1eaaae7e9141b2318d3be9d6d28aecc6763c3e05386073de1ef5e4b841"
+  },
+  {
+   "n": 3053,
+   "uid": "st8741895|h2h|Memphis Grizzlies",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Memphis Grizzlies - San Antonio Spurs",
+   "selection": "Victoire Memphis Grizzlies",
+   "odds": 2.62,
+   "p": 0.5351,
+   "start": "2026-12-30T01:00:00+00:00",
+   "hash": "7dd1d5a9217f4c326cb5bae548e254705e097b92b559a1661a4ebbc3a751b580"
+  },
+  {
+   "n": 3054,
+   "uid": "st8741894|h2h|Dallas Mavericks",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Dallas Mavericks - Miami Heat",
+   "selection": "Victoire Dallas Mavericks",
+   "odds": 1.97,
+   "p": 0.7013,
+   "start": "2026-12-30T01:00:00+00:00",
+   "hash": "589f89f62577e9f7e681d1d9e5f90a3f08f63844e40de727e94cd726d4e0f166"
+  },
+  {
+   "n": 3055,
+   "uid": "71ae98755d91051c7f0644ef3f811520|x|u1.5",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Manchester City - Tottenham Hotspur",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.7,
+   "p": 0.2751,
+   "start": "2027-01-03T16:30:00+00:00",
+   "hash": "fb5ae5e740a32cdf7866a6a189535ce6ed04be565bb3404f5c5b67f3db12fac0"
+  },
+  {
+   "n": 3056,
+   "uid": "st8741891|h2h|Chicago Bulls",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Atlanta Hawks - Chicago Bulls",
+   "selection": "Victoire Chicago Bulls",
+   "odds": 2.5,
+   "p": 0.4872,
+   "start": "2026-12-30T00:00:00+00:00",
+   "hash": "c08a308eb5c8ee933171330b55f969c50350243c06d9fd06c287419e043ab425"
+  },
+  {
+   "n": 3057,
+   "uid": "71ae98755d91051c7f0644ef3f811520|x|u3.5",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Manchester City - Tottenham Hotspur",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.6,
+   "p": 0.7445,
+   "start": "2027-01-03T16:30:00+00:00",
+   "hash": "11293a59615ecf2c57399a3692adf906fe7f029db50f6b3c25b749b1a67386ae"
+  },
+  {
+   "n": 3058,
+   "uid": "abc1f8407d11fdad443f46c5e26ae3ed|x|dcN2",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Bournemouth - Aston Villa",
+   "selection": "Nul ou Aston Villa (N2)",
+   "odds": 1.52,
+   "p": 0.7339,
+   "start": "2027-01-02T17:30:00+00:00",
+   "hash": "2c5a850f492e9f7d8c17fc4fe1710e031b2fe3167df1520a946c952d6e5aa552"
+  },
+  {
+   "n": 3059,
+   "uid": "st8741893|h2h|Indiana Pacers",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Indiana Pacers - LA Clippers",
+   "selection": "Victoire Indiana Pacers",
+   "odds": 1.33,
+   "p": 0.8315,
+   "start": "2026-12-30T00:00:00+00:00",
+   "hash": "478cc5e50a3f957ff844422ebf8be85232d7406fb6db35f583e38489bd1e21e8"
+  },
+  {
+   "n": 3060,
+   "uid": "38cfbed2cdabbe641819359c89c516a3|x|u3.5",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "RC Lens - Paris Saint Germain",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.66,
+   "p": 0.6416,
+   "start": "2027-01-03T19:45:00+00:00",
+   "hash": "50e58404b0e5ad896e10277a024d9458a6ae72b73696ae77e5f95596a8e28f02"
+  },
+  {
+   "n": 3061,
+   "uid": "abc1f8407d11fdad443f46c5e26ae3ed|x|bttsN",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Bournemouth - Aston Villa",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.42,
+   "p": 0.4382,
+   "start": "2027-01-02T17:30:00+00:00",
+   "hash": "f8f6522d0b739cd785b5327949594ea5b6b6cfe292e36dff6d2500510877ebdd"
+  },
+  {
+   "n": 3062,
+   "uid": "b8a1f873d3951ef7d81eac51e422e5e3|x|dcN2",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Arsenal - Ipswich Town",
+   "selection": "Nul ou Ipswich Town (N2)",
+   "odds": 4.15,
+   "p": 0.2532,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "dc12f6cdf3caf66eaa641d936679de447070957e3d1fe8ca6abc246e9f9a75f2"
+  },
+  {
+   "n": 3063,
+   "uid": "38cfbed2cdabbe641819359c89c516a3|totals|Under|2.5",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "RC Lens - Paris Saint Germain",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.45,
+   "p": 0.4176,
+   "start": "2027-01-03T19:45:00+00:00",
+   "hash": "d4c6c534aa8a155636bf9efd6e5ee0059b1a12f9399bdf991b9a000a2ab42b8f"
+  },
+  {
+   "n": 3064,
+   "uid": "59173e89b34c91bdb63264dfe7bc8d44|x|dnb2",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Coventry City - Brentford",
+   "selection": "Brentford (remboursé si nul)",
+   "odds": 1.31,
+   "p": 0.779,
+   "start": "2026-12-30T19:30:00+00:00",
+   "hash": "a42706069007a0b92a2720e57cf9e17b6b1c228d677bf4d5a7d93bce0aefa648"
+  },
+  {
+   "n": 3065,
+   "uid": "38cfbed2cdabbe641819359c89c516a3|x|bttsN",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "RC Lens - Paris Saint Germain",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.42,
+   "p": 0.4237,
+   "start": "2027-01-03T19:45:00+00:00",
+   "hash": "73a1b4a37a7d15924d2b5c24f6c7df2b105c02a3315befb954df4cf91696eb2b"
+  },
+  {
+   "n": 3066,
+   "uid": "st8741892|h2h|Charlotte Hornets",
+   "recorded": "2026-12-29T02:39:59+00:00",
+   "match": "Charlotte Hornets - Orlando Magic",
+   "selection": "Victoire Charlotte Hornets",
+   "odds": 1.8,
+   "p": 0.5667,
+   "start": "2026-12-30T00:00:00+00:00",
+   "hash": "011ae83a7be67bca07b7dc62e498057f1ba5236aa0d234c9ed19f0cb67195023"
   }
  ],
  "summary": {
-  "updated": "2026-12-28T19:18:05+00:00",
+  "updated": "2026-12-29T02:39:59+00:00",
   "n": 2308,
   "wins": 914,
   "roi": -0.0672,
-  "pending": 701
+  "pending": 716
  }
 }
