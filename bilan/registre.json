@@ -38426,13 +38426,266 @@
    "p": 0.5667,
    "start": "2026-12-30T00:00:00+00:00",
    "hash": "011ae83a7be67bca07b7dc62e498057f1ba5236aa0d234c9ed19f0cb67195023"
+  },
+  {
+   "n": 3067,
+   "uid": "296dabe912818487b898c2d59f082a78|x|dnb2",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "AS Monaco - Brest",
+   "selection": "Brest (remboursé si nul)",
+   "odds": 3.45,
+   "p": 0.4964,
+   "start": "2027-01-17T16:15:00+00:00",
+   "hash": "20bc3c068b769f1ffb8f30d99cee9a5b213f00fa46238c5d559c4d715538bfcf"
+  },
+  {
+   "n": 3068,
+   "uid": "st8741897|h2h|Brooklyn Nets",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Portland Trail Blazers - Brooklyn Nets",
+   "selection": "Victoire Brooklyn Nets",
+   "odds": 3.0,
+   "p": 0.5478,
+   "start": "2026-12-30T03:00:00+00:00",
+   "hash": "27ba25995703e5a20d7a162cc710908392eb3d668dd16b5286ef95710a56c516"
+  },
+  {
+   "n": 3069,
+   "uid": "f69bcbb10d453d6a3c5305de798748d5|x|dnb2",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Lyon - Lorient",
+   "selection": "Lorient (remboursé si nul)",
+   "odds": 2.78,
+   "p": 0.5292,
+   "start": "2027-01-17T19:45:00+00:00",
+   "hash": "f3b6ed97d406353b53be5e413f0ec89ded57963e654c4b58862678ba397cafe0"
+  },
+  {
+   "n": 3070,
+   "uid": "6df3e17649b843389190f5942c98414c|x|dnb2",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Strasbourg - Le Mans FC",
+   "selection": "Le Mans FC (remboursé si nul)",
+   "odds": 3.25,
+   "p": 0.4442,
+   "start": "2027-01-16T19:45:00+00:00",
+   "hash": "e14ad5eefe57e298685727cbc14c61704b1bcf29edaf5db4b454242f2f4e156c"
+  },
+  {
+   "n": 3071,
+   "uid": "4a44ba4af189b53114dec27d2732e98e|x|o4.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Inter Milan - Sassuolo",
+   "selection": "Plus de 4,5 buts",
+   "odds": 2.45,
+   "p": 0.5479,
+   "start": "2027-01-03T11:30:00+00:00",
+   "hash": "fe91aa037066f5a27d9381660c7e4eddc566f090960a8ab92568bcc6b9e59e86"
+  },
+  {
+   "n": 3072,
+   "uid": "st8522253|totals|Over|2.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Bologne - Juventus",
+   "selection": "Plus de 2,5 buts",
+   "odds": 2.13,
+   "p": 0.62,
+   "start": "2027-01-03T21:45:00+00:00",
+   "hash": "8f9f8d98237e19b3c6ed3c3175add3e59ec7cc7bc3de340a7be4bb7250064388"
+  },
+  {
+   "n": 3073,
+   "uid": "4a44ba4af189b53114dec27d2732e98e|x|o3.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Inter Milan - Sassuolo",
+   "selection": "Plus de 3,5 buts",
+   "odds": 1.74,
+   "p": 0.7255,
+   "start": "2027-01-03T11:30:00+00:00",
+   "hash": "5f80fdbd7aacc2b9a1773e300833ab717059c072ba1f3949caa0024cfd186cac"
+  },
+  {
+   "n": 3074,
+   "uid": "fc024ad509a94c943ee4a8f95afbd47a|x|u1.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Real Madrid - Getafe",
+   "selection": "Moins de 1,5 buts",
+   "odds": 6.0,
+   "p": 0.2145,
+   "start": "2027-01-03T15:15:00+00:00",
+   "hash": "86c5e1e02ecd3d19b0d50ce6819513d9e15133d66a2419ad82aee86ec663f5ee"
+  },
+  {
+   "n": 3075,
+   "uid": "4a44ba4af189b53114dec27d2732e98e|x|bttsY",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Inter Milan - Sassuolo",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.69,
+   "p": 0.7453,
+   "start": "2027-01-03T11:30:00+00:00",
+   "hash": "80da6d96d1058274c568d7d85aeebe334140a7b4e927151e5964d4fe09f25f53"
+  },
+  {
+   "n": 3076,
+   "uid": "fc024ad509a94c943ee4a8f95afbd47a|totals|Under|2.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Real Madrid - Getafe",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.8,
+   "p": 0.4458,
+   "start": "2027-01-03T15:15:00+00:00",
+   "hash": "d38e7a470af467c0fd2927b6e4a1e14b0d35937dd6cfa1bcf4a9b106fc767805"
+  },
+  {
+   "n": 3077,
+   "uid": "71ae98755d91051c7f0644ef3f811520|totals|Under|2.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Manchester City - Tottenham Hotspur",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.35,
+   "p": 0.5283,
+   "start": "2027-01-03T16:30:00+00:00",
+   "hash": "802ca3fb9b73827b60621459982b99701cd7c55af71cd3dd6e20dbcfac368688"
+  },
+  {
+   "n": 3078,
+   "uid": "c12d70bdcf91c085276f16d4bcd0e6a1|x|u1.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Paris FC - Toulouse",
+   "selection": "Moins de 1,5 buts",
+   "odds": 3.9,
+   "p": 0.3223,
+   "start": "2027-01-17T14:00:00+00:00",
+   "hash": "bc85c40c309d8de8ff03980692f57a4f18eb21652bb1c2259e43e575db3c48f1"
+  },
+  {
+   "n": 3079,
+   "uid": "fc024ad509a94c943ee4a8f95afbd47a|x|u3.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Real Madrid - Getafe",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.84,
+   "p": 0.6695,
+   "start": "2027-01-03T15:15:00+00:00",
+   "hash": "813e3adad029703ba8f4619b6a346b1b8aa1624cc66b9aa445302ccff5b93683"
+  },
+  {
+   "n": 3080,
+   "uid": "f69bcbb10d453d6a3c5305de798748d5|x|u1.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Lyon - Lorient",
+   "selection": "Moins de 1,5 buts",
+   "odds": 3.0,
+   "p": 0.4045,
+   "start": "2027-01-17T19:45:00+00:00",
+   "hash": "f70c14880a491b0a5e4404217a1b0c9c69887aa81a29cb3ade3dff388aa14bba"
+  },
+  {
+   "n": 3081,
+   "uid": "c12d70bdcf91c085276f16d4bcd0e6a1|x|dnb2",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Paris FC - Toulouse",
+   "selection": "Toulouse (remboursé si nul)",
+   "odds": 3.25,
+   "p": 0.3677,
+   "start": "2027-01-17T14:00:00+00:00",
+   "hash": "b76ce869e4f039a4fdc2c8c56a9ce08cf0facfa2509a6e2c6f56f9e74c0dfd97"
+  },
+  {
+   "n": 3082,
+   "uid": "71ae98755d91051c7f0644ef3f811520|x|bttsN",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Manchester City - Tottenham Hotspur",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 2.3,
+   "p": 0.4976,
+   "start": "2027-01-03T16:30:00+00:00",
+   "hash": "b3898afb2e2a08a257d3c16a45898deb9e857d0dae6c2a5abc26a059e6b272ac"
+  },
+  {
+   "n": 3083,
+   "uid": "fc024ad509a94c943ee4a8f95afbd47a|x|u4.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Real Madrid - Getafe",
+   "selection": "Moins de 4,5 buts",
+   "odds": 1.32,
+   "p": 0.8317,
+   "start": "2027-01-03T15:15:00+00:00",
+   "hash": "64334598c2e7787412a74526aa7b6fd968376c2f9fe2b15d0778d8192eb0a5e0"
+  },
+  {
+   "n": 3084,
+   "uid": "0adfaae378e6b3c226a470a9b771409e|x|u3.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Liverpool - Coventry City",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.84,
+   "p": 0.596,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "f435a31ba5cb37a8288a45648214bb95f70ae2f006a81e5125f7685f27616d3f"
+  },
+  {
+   "n": 3085,
+   "uid": "st8741899|h2h|Los Angeles Lakers",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Los Angeles Lakers - Houston Rockets",
+   "selection": "Victoire Los Angeles Lakers",
+   "odds": 2.2,
+   "p": 0.4872,
+   "start": "2026-12-30T03:30:00+00:00",
+   "hash": "dd781bb8aefab6ee964c30d8fdbea9af06840a30475c21c960f3199450f9759e"
+  },
+  {
+   "n": 3086,
+   "uid": "50a4b42d2076075a7c8685b5faa5409d|totals|Under|2.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Venezia - AS Roma",
+   "selection": "Moins de 2,5 buts",
+   "odds": 2.3,
+   "p": 0.4598,
+   "start": "2027-01-05T17:30:00+00:00",
+   "hash": "6d7332a9c6e12c1878982578067a97c3dce04993b22e3efca5d8714114dabc4d"
+  },
+  {
+   "n": 3087,
+   "uid": "0adfaae378e6b3c226a470a9b771409e|x|u4.5",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Liverpool - Coventry City",
+   "selection": "Moins de 4,5 buts",
+   "odds": 1.35,
+   "p": 0.7754,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "fc4e15839797cc7a17e11f545ff3ee036e84e5542f00cc05fb4360a37e1ff951"
+  },
+  {
+   "n": 3088,
+   "uid": "fc024ad509a94c943ee4a8f95afbd47a|x|bttsN",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Real Madrid - Getafe",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 1.55,
+   "p": 0.6641,
+   "start": "2027-01-03T15:15:00+00:00",
+   "hash": "841c30dd424bdf1bc4fcfbf8c1531f4d215387912402905eb01cfec39e35aaae"
+  },
+  {
+   "n": 3089,
+   "uid": "4884d49402c0dbdbce082a080b94d2eb|h2h|Draw",
+   "recorded": "2026-12-29T11:17:28+00:00",
+   "match": "Juventus - Torino",
+   "selection": "Match nul",
+   "odds": 4.4,
+   "p": 0.232,
+   "start": "2027-01-06T11:30:00+00:00",
+   "hash": "42f8c28c01863f0cf72aef77b27ef47f915b4321f69f7578e5b3d443cc377d84"
   }
  ],
  "summary": {
-  "updated": "2026-12-29T02:39:59+00:00",
+  "updated": "2026-12-29T11:17:28+00:00",
   "n": 2308,
   "wins": 914,
   "roi": -0.0672,
-  "pending": 716
+  "pending": 739
  }
 }
