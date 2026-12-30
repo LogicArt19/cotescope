@@ -39085,13 +39085,123 @@
    "p": 0.27,
    "start": "2027-01-19T19:45:00+00:00",
    "hash": "d1660470f20fe72a9c1948c7a3949ae6201abc3bea9437b3957e5f204151f13e"
+  },
+  {
+   "n": 3122,
+   "uid": "st8741902|h2h|Chicago Bulls",
+   "recorded": "2026-12-30T08:12:08+00:00",
+   "match": "Chicago Bulls - Boston Celtics",
+   "selection": "Victoire Chicago Bulls",
+   "odds": 5.1,
+   "p": 0.4052,
+   "start": "2026-12-31T03:00:00+00:00",
+   "hash": "2e04d84d48f83ec1df7236e2620a52a0bc2552a3a6decd927efcd0056820a44d"
+  },
+  {
+   "n": 3123,
+   "uid": "ff7f5706ece834d34fbff341d9cbc04e|x|o4.5",
+   "recorded": "2026-12-30T08:12:08+00:00",
+   "match": "Rennes - RC Lens",
+   "selection": "Plus de 4,5 buts",
+   "odds": 3.4,
+   "p": 0.458,
+   "start": "2027-01-16T19:45:00+00:00",
+   "hash": "9f2651269105f404a3c2b578694f5977ecfe55cdb975dc1464997921e25b7a8b"
+  },
+  {
+   "n": 3124,
+   "uid": "st8741904|h2h|Utah Jazz",
+   "recorded": "2026-12-30T08:12:08+00:00",
+   "match": "Utah Jazz - New York Knicks",
+   "selection": "Victoire Utah Jazz",
+   "odds": 2.7,
+   "p": 0.5382,
+   "start": "2026-12-31T04:00:00+00:00",
+   "hash": "39dc3187902f0f016a628f16acbb7ca54572448c189719a57d56869e3f0ab24b"
+  },
+  {
+   "n": 3125,
+   "uid": "st8741901|h2h|Washington Wizards",
+   "recorded": "2026-12-30T08:12:08+00:00",
+   "match": "Toronto Raptors - Washington Wizards",
+   "selection": "Victoire Washington Wizards",
+   "odds": 3.4,
+   "p": 0.4207,
+   "start": "2026-12-31T02:30:00+00:00",
+   "hash": "4a052008edfcb01856c897506adb3eb75fa149512ed3b5fa54fef2fa5ff41892"
+  },
+  {
+   "n": 3126,
+   "uid": "st8741905|h2h|Golden State Warriors",
+   "recorded": "2026-12-30T08:12:08+00:00",
+   "match": "Golden State Warriors - Houston Rockets",
+   "selection": "Victoire Golden State Warriors",
+   "odds": 3.2,
+   "p": 0.427,
+   "start": "2026-12-31T05:00:00+00:00",
+   "hash": "cad659f34e42cc2b1da92b066eb7c5a76f845b001ddab110543ffb6f5fc6eb67"
+  },
+  {
+   "n": 3127,
+   "uid": "st8741900|h2h|New Orleans Pelicans",
+   "recorded": "2026-12-30T08:12:08+00:00",
+   "match": "Detroit Pistons - New Orleans Pelicans",
+   "selection": "Victoire New Orleans Pelicans",
+   "odds": 3.9,
+   "p": 0.3358,
+   "start": "2026-12-31T02:00:00+00:00",
+   "hash": "2d64af64328f4dc1675f67ac5464e78194744e981ad076e843d25882cef3dcae"
+  },
+  {
+   "n": 3128,
+   "uid": "ff7f5706ece834d34fbff341d9cbc04e|totals|Over|2.5",
+   "recorded": "2026-12-30T08:12:08+00:00",
+   "match": "Rennes - RC Lens",
+   "selection": "Plus de 2,5 buts",
+   "odds": 1.42,
+   "p": 0.8205,
+   "start": "2027-01-16T19:45:00+00:00",
+   "hash": "e0aad88eae857e8e57f66e4f2cd7bfce25dd49dd9993bc8b64599f2ed7927992"
+  },
+  {
+   "n": 3129,
+   "uid": "ff7f5706ece834d34fbff341d9cbc04e|x|bttsY",
+   "recorded": "2026-12-30T08:12:08+00:00",
+   "match": "Rennes - RC Lens",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 1.44,
+   "p": 0.794,
+   "start": "2027-01-16T19:45:00+00:00",
+   "hash": "e458cb0b955419719a22919d430909672d230ebc5496a3b80a50507c80772abc"
+  },
+  {
+   "n": 3130,
+   "uid": "3a22512dccf13c475e6592e80fc898e3|x|u4.5",
+   "recorded": "2026-12-30T08:12:08+00:00",
+   "match": "Aston Villa - Liverpool",
+   "selection": "Moins de 4,5 buts",
+   "odds": 1.31,
+   "p": 0.8451,
+   "start": "2026-12-30T20:15:00+00:00",
+   "hash": "b2b70ae2f77ce2c3a8da017da8632b507580f46c7276f679dd94d344dc14dbfb"
+  },
+  {
+   "n": 3131,
+   "uid": "st8741903|h2h|Phoenix Suns",
+   "recorded": "2026-12-30T08:12:08+00:00",
+   "match": "Phoenix Suns - Philadelphie 76ers",
+   "selection": "Victoire Phoenix Suns",
+   "odds": 1.6,
+   "p": 0.6642,
+   "start": "2026-12-31T04:00:00+00:00",
+   "hash": "0460b10cbaec5752ed1487c9632811d274b341ad246b4f12445596de128f1dc8"
   }
  ],
  "summary": {
-  "updated": "2026-12-30T00:55:26+00:00",
+  "updated": "2026-12-30T08:12:08+00:00",
   "n": 2332,
   "wins": 924,
   "roi": -0.0669,
-  "pending": 744
+  "pending": 754
  }
 }
