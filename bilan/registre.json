@@ -41174,13 +41174,134 @@
    "p": 0.736,
    "start": "2027-01-21T20:45:00+00:00",
    "hash": "0f1093ec0bcf5c8b924e900d0d408f17e426d51b35b5a871bb350595899d70d5"
+  },
+  {
+   "n": 3299,
+   "uid": "st8741918|h2h|Milwaukee Bucks",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Milwaukee Bucks - Philadelphie 76ers",
+   "selection": "Victoire Milwaukee Bucks",
+   "odds": 5.4,
+   "p": 0.399,
+   "start": "2027-01-02T03:00:00+00:00",
+   "hash": "7f0e9b7b20ff06e5d60dff4e5c87cf5125c69c129d7224c2191f380d697de002"
+  },
+  {
+   "n": 3300,
+   "uid": "st8741916|h2h|Orlando Magic",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Detroit Pistons - Orlando Magic",
+   "selection": "Victoire Orlando Magic",
+   "odds": 2.98,
+   "p": 0.5255,
+   "start": "2027-01-02T02:30:00+00:00",
+   "hash": "7cfacc549be6dd86bf8cb48bf69272c05a6b23776c0663659ac9325e260b7145"
+  },
+  {
+   "n": 3301,
+   "uid": "ff7f5706ece834d34fbff341d9cbc04e|x|o3.5",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Rennes - RC Lens",
+   "selection": "Plus de 3,5 buts",
+   "odds": 2.23,
+   "p": 0.6452,
+   "start": "2027-01-16T19:45:00+00:00",
+   "hash": "963ee31441f1bf0d0f8a58419f6e702793c241b2c842f4e38dfee1aa77cb28a0"
+  },
+  {
+   "n": 3302,
+   "uid": "st8787069|h2h|Torreense",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Lech Poznań - Torreense",
+   "selection": "Victoire Torreense",
+   "odds": 5.7,
+   "p": 0.2433,
+   "start": "2027-01-21T23:00:00+00:00",
+   "hash": "6bd78acfc57eddd3e6774bc006642b70de60498c81294f8d5f11e16b1518d6a5"
+  },
+  {
+   "n": 3303,
+   "uid": "st8787069|h2h|Draw",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Lech Poznań - Torreense",
+   "selection": "Match nul",
+   "odds": 4.9,
+   "p": 0.27,
+   "start": "2027-01-21T23:00:00+00:00",
+   "hash": "9ba463724257d05036165b75909241bfd86f4185da9b3f1d3784246fc6500023"
+  },
+  {
+   "n": 3304,
+   "uid": "st8741917|h2h|LA Clippers",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Toronto Raptors - LA Clippers",
+   "selection": "Victoire LA Clippers",
+   "odds": 3.6,
+   "p": 0.3271,
+   "start": "2027-01-02T02:30:00+00:00",
+   "hash": "ca6cb0e0e8449d3c5f6589bbbddab604ec2d5682a591f7a9874c2c4deb768077"
+  },
+  {
+   "n": 3305,
+   "uid": "st8787069|x|u1.5",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Lech Poznań - Torreense",
+   "selection": "Moins de 1,5 buts",
+   "odds": 4.5,
+   "p": 0.2674,
+   "start": "2027-01-21T23:00:00+00:00",
+   "hash": "7274dd0de285f108a0b9cc7df5cc967238d72574bf21f069e5915b6631577c49"
+  },
+  {
+   "n": 3306,
+   "uid": "st8586587|totals|Over|2.5",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Levante - Valence",
+   "selection": "Plus de 2,5 buts",
+   "odds": 2.03,
+   "p": 0.56,
+   "start": "2027-01-02T17:15:00+00:00",
+   "hash": "28ee3510407b663fc08022f2043eb9eccfc7dc9f2b2307cca87aa1c25f0c2202"
+  },
+  {
+   "n": 3307,
+   "uid": "st8787069|x|u3.5",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Lech Poznań - Torreense",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.52,
+   "p": 0.736,
+   "start": "2027-01-21T23:00:00+00:00",
+   "hash": "1948e024f01e4913e49257a37ad40b53e4398d67daadd7c1755248f217d3aca3"
+  },
+  {
+   "n": 3308,
+   "uid": "st8787069|x|bttsN",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Lech Poznań - Torreense",
+   "selection": "Les 2 équipes marquent : Non",
+   "odds": 1.9,
+   "p": 0.5602,
+   "start": "2027-01-21T23:00:00+00:00",
+   "hash": "665e07fc8661246aef57ccff4d8db83fbea9a88b4aa2b6b7bdc1923ca6a3b931"
+  },
+  {
+   "n": 3309,
+   "uid": "af77ba575e7ab544baf7f063b89d1d3c|totals|Under|2.5",
+   "recorded": "2027-01-01T08:45:04+00:00",
+   "match": "Cagliari - Genoa",
+   "selection": "Moins de 2,5 buts",
+   "odds": 1.48,
+   "p": 0.6911,
+   "start": "2027-01-02T11:30:00+00:00",
+   "hash": "bca0b1c54e2a7f5ce185d4cde3c6a75b004d3519643a45b32623160cc24c140b"
   }
  ],
  "summary": {
-  "updated": "2027-01-01T01:00:08+00:00",
+  "updated": "2027-01-01T08:45:04+00:00",
   "n": 2402,
   "wins": 935,
   "roi": -0.0861,
-  "pending": 850
+  "pending": 861
  }
 }
