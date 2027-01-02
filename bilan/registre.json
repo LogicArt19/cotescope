@@ -41554,13 +41554,321 @@
    "p": 0.4089,
    "start": "2027-01-12T19:30:00+00:00",
    "hash": "07b3eecf31b684d98ad19a2e83506f243e7c957a251f96a184efc592dade2093"
+  },
+  {
+   "n": 3333,
+   "uid": "75c97460d6ed0fafc38f640b2cee35ff|h2h|Hull City",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Nottingham Forest - Hull City",
+   "selection": "Victoire Hull City",
+   "odds": 5.45,
+   "p": 0.3838,
+   "start": "2027-01-05T19:30:00+00:00",
+   "hash": "4b089e68b7aaba7c6fda4fd39939428e9636f4e71c28d291e88c700a299c7dd1"
+  },
+  {
+   "n": 3334,
+   "uid": "st8741928|h2h|Brooklyn Nets",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Golden State Warriors - Brooklyn Nets",
+   "selection": "Victoire Brooklyn Nets",
+   "odds": 3.6,
+   "p": 0.5096,
+   "start": "2027-01-03T04:30:00+00:00",
+   "hash": "54496737a4eff4fdb2b3fcc069f7387f9afac6a31b65af29a3bf2fa4c1da49f2"
+  },
+  {
+   "n": 3335,
+   "uid": "st8741924|h2h|New Orleans Pelicans",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "New Orleans Pelicans - Miami Heat",
+   "selection": "Victoire New Orleans Pelicans",
+   "odds": 2.9,
+   "p": 0.5541,
+   "start": "2027-01-03T03:00:00+00:00",
+   "hash": "1598d8d3521528fbffd2b5f83ca28164b46310c541405e5eb0d0296c52a22688"
+  },
+  {
+   "n": 3336,
+   "uid": "st8741921|h2h|Charlotte Hornets",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Charlotte Hornets - Cleveland Cavaliers",
+   "selection": "Victoire Charlotte Hornets",
+   "odds": 2.18,
+   "p": 0.6316,
+   "start": "2027-01-02T21:00:00+00:00",
+   "hash": "e6e12ad688ffa50a0be68260e272a450fcd43628748c1d485a48882f42cbdda5"
+  },
+  {
+   "n": 3337,
+   "uid": "st8741923|h2h|Indiana Pacers",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Indiana Pacers - Minnesota Timberwolves",
+   "selection": "Victoire Indiana Pacers",
+   "odds": 2.22,
+   "p": 0.6194,
+   "start": "2027-01-03T03:00:00+00:00",
+   "hash": "ab02f80937ecbef68930a38d1734bd05a13773614fe09e5e5fbf32f4bb55a507"
+  },
+  {
+   "n": 3338,
+   "uid": "b26692ad46335f7642e4b2f472207ab9|h2h|Coventry City",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Ipswich Town - Coventry City",
+   "selection": "Victoire Coventry City",
+   "odds": 3.15,
+   "p": 0.4189,
+   "start": "2027-01-06T19:30:00+00:00",
+   "hash": "c8fa10df7d1a3c22ff9c37b6850843652ed966611917044ad49eaa61410ac760"
+  },
+  {
+   "n": 3339,
+   "uid": "st8741927|h2h|Utah Jazz",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Oklahoma City Thunder - Utah Jazz",
+   "selection": "Victoire Utah Jazz",
+   "odds": 5.1,
+   "p": 0.2559,
+   "start": "2027-01-03T04:00:00+00:00",
+   "hash": "5d10504174b6e24d629e087b76055995bb50bca3cebb32d93c79eb5dc58b8b14"
+  },
+  {
+   "n": 3340,
+   "uid": "st8741930|h2h|Boston Celtics",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Portland Trail Blazers - Boston Celtics",
+   "selection": "Victoire Boston Celtics",
+   "odds": 1.74,
+   "p": 0.7389,
+   "start": "2027-01-03T06:00:00+00:00",
+   "hash": "4be2db1b1ccc87082cbc2c268e07fbf086dddfe5e0aa270118df36aaecc3741c"
+  },
+  {
+   "n": 3341,
+   "uid": "st9448649|h2h|Kimberly Birrell",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Ashlyn Krueger - Kimberly Birrell",
+   "selection": "Victoire Kimberly Birrell",
+   "odds": 2.54,
+   "p": 0.483,
+   "start": "2027-01-03T02:00:00+00:00",
+   "hash": "f6b34abd0385a3a6438af6f62757b60c3d121f205e168ad6b6deb8bca7cf5b86"
+  },
+  {
+   "n": 3342,
+   "uid": "b26692ad46335f7642e4b2f472207ab9|x|dnb2",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Ipswich Town - Coventry City",
+   "selection": "Coventry City (remboursé si nul)",
+   "odds": 2.1,
+   "p": 0.5598,
+   "start": "2027-01-06T19:30:00+00:00",
+   "hash": "969b70a287b1874653750b9ddff9c04611d48fa5a4db56ad4ddbc03c8229c59c"
+  },
+  {
+   "n": 3343,
+   "uid": "st8741922|h2h|Denver Nuggets",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Denver Nuggets - New York Knicks",
+   "selection": "Victoire Denver Nuggets",
+   "odds": 1.49,
+   "p": 0.7568,
+   "start": "2027-01-03T01:00:00+00:00",
+   "hash": "efbd82eac4ea140935bf812a1a6cf6273904652f6de5c39fcb215af8e5ab3ea6"
+  },
+  {
+   "n": 3344,
+   "uid": "st8786702|x|u4.5",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Inter Milan - Liverpool",
+   "selection": "Moins de 4,5 buts",
+   "odds": 1.3,
+   "p": 0.8774,
+   "start": "2027-01-19T22:00:00+00:00",
+   "hash": "985ac540128ff78fe2735a4b297aa1379f9218da3faa6a0f4e4577c1bd37736f"
+  },
+  {
+   "n": 3345,
+   "uid": "st9448650|h2h|Alycia Parks",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Alycia Parks - Elena Gabriela Ruse",
+   "selection": "Victoire Alycia Parks",
+   "odds": 2.13,
+   "p": 0.52,
+   "start": "2027-01-03T02:00:00+00:00",
+   "hash": "a6c960c31208291797f1f20bf78ae8a48ef090a426b3a230f3291cbb410d0028"
+  },
+  {
+   "n": 3346,
+   "uid": "cada5c8a52a62c6c13d3afe23ca1b4c5|h2h|Fulham",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Nottingham Forest - Fulham",
+   "selection": "Victoire Fulham",
+   "odds": 4.45,
+   "p": 0.2492,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "5877c4b5b1e9b3c89bfac7ca479644e1ade60da30a0abb98c60e7fb10ffcc5cc"
+  },
+  {
+   "n": 3347,
+   "uid": "6776264263d5e568f589adf3611aea7b|x|o4.5",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Chelsea - Newcastle United",
+   "selection": "Plus de 4,5 buts",
+   "odds": 4.13,
+   "p": 0.2658,
+   "start": "2027-01-03T14:00:00+00:00",
+   "hash": "acc9427c9c7354fadc4de6623a18cd186adcc2c10163dc17c951c36f9b8d8bbe"
+  },
+  {
+   "n": 3348,
+   "uid": "463e4b62d1ce56e5db8c960ad4543782|x|u3.5",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Brighton and Hove Albion - Manchester United",
+   "selection": "Moins de 3,5 buts",
+   "odds": 1.64,
+   "p": 0.6533,
+   "start": "2027-01-02T12:30:00+00:00",
+   "hash": "d2d3308cb72197839e3dabe8e8d2853073dd3b394700677e0189c44a001da3fb"
+  },
+  {
+   "n": 3349,
+   "uid": "ff08e916069f446df13d7d0f27d89022|h2h|Rayo Vallecano",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Rayo Vallecano - Atlético Madrid",
+   "selection": "Victoire Rayo Vallecano",
+   "odds": 4.9,
+   "p": 0.2185,
+   "start": "2027-01-02T13:00:00+00:00",
+   "hash": "cf0eece93ffc670bfd6868a5ce1240337d02ded29b8eca6f2d5cfcbb2fa6bd04"
+  },
+  {
+   "n": 3350,
+   "uid": "b26692ad46335f7642e4b2f472207ab9|x|dcN2",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Ipswich Town - Coventry City",
+   "selection": "Nul ou Coventry City (N2)",
+   "odds": 1.56,
+   "p": 0.6658,
+   "start": "2027-01-06T19:30:00+00:00",
+   "hash": "edfe9786a8b41f6ed63d2424d8cb5afabe25b92938a0d8dfe9b0974464ae107d"
+  },
+  {
+   "n": 3351,
+   "uid": "st8741929|h2h|Sacramento Kings",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Phoenix Suns - Sacramento Kings",
+   "selection": "Victoire Sacramento Kings",
+   "odds": 5.6,
+   "p": 0.1873,
+   "start": "2027-01-03T05:00:00+00:00",
+   "hash": "95549d72a9999683086c79c4ad7677b2de565027d60d916ac452e920e5c8f50e"
+  },
+  {
+   "n": 3352,
+   "uid": "6776264263d5e568f589adf3611aea7b|x|o3.5",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Chelsea - Newcastle United",
+   "selection": "Plus de 3,5 buts",
+   "odds": 2.3,
+   "p": 0.4533,
+   "start": "2027-01-03T14:00:00+00:00",
+   "hash": "08b017812cc1a8ade87ba1ce2ddb5d33f9561f5aef71c482b2b447643ac6cd24"
+  },
+  {
+   "n": 3353,
+   "uid": "ffc65ae8ead9100f9beb4b2f1733b70f|x|bttsY",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Sunderland - Hull City",
+   "selection": "Les 2 équipes marquent : Oui",
+   "odds": 2.13,
+   "p": 0.4899,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "2d7b4fc62abd1ec6a35340b7df1a25da132c6a3bc9e6607724393de42f897e67"
+  },
+  {
+   "n": 3354,
+   "uid": "ffc65ae8ead9100f9beb4b2f1733b70f|x|o1.5",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Sunderland - Hull City",
+   "selection": "Plus de 1,5 buts",
+   "odds": 1.5,
+   "p": 0.6971,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "f92d90218d67869a361c7391de4f39d512095540e29e9dac454169789ea25c1a"
+  },
+  {
+   "n": 3355,
+   "uid": "65fb374c9824e5fc73c075002d5bf2d9|h2h|Crystal Palace",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Brentford - Crystal Palace",
+   "selection": "Victoire Crystal Palace",
+   "odds": 5.85,
+   "p": 0.1783,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "97281f4777b306017283bf6e4fe00eefc159040c3a3317335d9af9d8778e9027"
+  },
+  {
+   "n": 3356,
+   "uid": "5c4b83fbb411571b645096c98ebeffb2|h2h|Draw",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Brighton and Hove Albion - Bournemouth",
+   "selection": "Match nul",
+   "odds": 3.83,
+   "p": 0.2694,
+   "start": "2027-01-05T19:30:00+00:00",
+   "hash": "c2cdaf7e76d0025648b19b521012a8cbcb295daaf2156e582f9857a6a9dee8ef"
+  },
+  {
+   "n": 3357,
+   "uid": "65fb374c9824e5fc73c075002d5bf2d9|x|dnb2",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Brentford - Crystal Palace",
+   "selection": "Crystal Palace (remboursé si nul)",
+   "odds": 4.6,
+   "p": 0.2253,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "7d01862ef81aeedfff4b12b0208e53d80fee0b5f12f4860bba7a68d3b6fccab5"
+  },
+  {
+   "n": 3358,
+   "uid": "ffc65ae8ead9100f9beb4b2f1733b70f|totals|Over|2.5",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Sunderland - Hull City",
+   "selection": "Plus de 2,5 buts",
+   "odds": 2.35,
+   "p": 0.437,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "64432d1c96500f6dec9cc63e20b6823abd7718e90462c3ccb525ade9bf2601f3"
+  },
+  {
+   "n": 3359,
+   "uid": "cada5c8a52a62c6c13d3afe23ca1b4c5|x|dnb2",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Nottingham Forest - Fulham",
+   "selection": "Fulham (remboursé si nul)",
+   "odds": 3.02,
+   "p": 0.3393,
+   "start": "2027-01-02T15:00:00+00:00",
+   "hash": "d11371bd2b8005018fc11d2c87c2234e41b647af582cea08589feff1e10b0f12"
+  },
+  {
+   "n": 3360,
+   "uid": "st9448657|h2h|Peyton Stearns",
+   "recorded": "2027-01-02T06:52:43+00:00",
+   "match": "Peyton Stearns - Zeynep Sonmez",
+   "selection": "Victoire Peyton Stearns",
+   "odds": 1.84,
+   "p": 0.556,
+   "start": "2027-01-03T02:00:00+00:00",
+   "hash": "4ce6ee6522fbd9c92ac09c7da453bc553ae85b3a26437e2a2259b42001744867"
   }
  ],
  "summary": {
-  "updated": "2027-01-01T23:58:14+00:00",
+  "updated": "2027-01-02T06:52:43+00:00",
   "n": 2405,
   "wins": 937,
   "roi": -0.0859,
-  "pending": 881
+  "pending": 909
  }
 }
